@@ -1,0 +1,50 @@
+# Busca as vagas sozinho 2x por dia e publica o painel (GitHub Pages).
+name: Buscar vagas
+
+on:
+  schedule:
+    - cron: "0 10,21 * * *"   # 7h e 18h no horario de Brasilia
+  workflow_dispatch:            # botao "Run workflow" para buscar na hora
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: buscar-vagas
+  cancel-in-progress: false
+
+jobs:
+  buscar:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.publicar.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Buscar vagas
+        run: python coletor.py
+
+      - name: Guardar a lista (para saber quais vagas sao novas)
+        run: |
+          git config user.name "rastreador-vagas"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/vagas.json
+          git diff --cached --quiet || (git commit -m "Vagas atualizadas" && git push)
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: docs
+
+      - id: publicar
+        uses: actions/deploy-pages@v4

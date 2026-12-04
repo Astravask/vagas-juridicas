@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1f3a5f">
+<title>Vagas Jurídicas</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icone-192.png">
+<style>
+  :root{--azul:#1f3a5f;--azul2:#2d5a8e;--fundo:#f3f5f8;--card:#fff;--texto:#1c2430;--cinza:#5f6b7a;--linha:#dde3ea;
+        --verde:#1e7a46;--amarelo:#b7791f;--vermelho:#b42318;--novo:#fff4d6}
+  *{box-sizing:border-box}
+  body{margin:0;font:16px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--fundo);color:var(--texto)}
+  header{background:var(--azul);color:#fff;padding:14px 16px 10px;position:sticky;top:0;z-index:5}
+  header h1{margin:0;font-size:20px}
+  header .sub{font-size:13px;opacity:.85;margin-top:2px}
+  nav{display:flex;gap:4px;margin-top:10px}
+  nav button{flex:1;background:transparent;border:0;color:#fff;opacity:.75;font-size:14px;padding:8px 2px;border-bottom:3px solid transparent}
+  nav button.ativo{opacity:1;border-bottom-color:#fff;font-weight:600}
+  main{padding:12px;max-width:760px;margin:0 auto}
+  .aviso{background:var(--novo);border:1px solid #f0d58a;border-radius:10px;padding:10px 12px;margin-bottom:10px;font-size:15px}
+  .aviso button{margin-top:6px}
+  .erro{background:#fdecea;border-color:#f5b5ae}
+  .filtros{background:var(--card);border:1px solid var(--linha);border-radius:12px;padding:10px;margin-bottom:10px}
+  .chips{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px}
+  .chip{border:1px solid var(--linha);background:#fff;border-radius:20px;padding:7px 12px;font-size:14px}
+  .chip.ativo{background:var(--azul2);color:#fff;border-color:var(--azul2)}
+  .grade{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  label{font-size:12px;color:var(--cinza);display:block}
+  select,input[type=search],input[type=text]{width:100%;font-size:15px;padding:8px;border:1px solid var(--linha);border-radius:8px;background:#fff;color:var(--texto)}
+  .total{font-size:14px;color:var(--cinza);margin:6px 2px 8px}
+  .vaga{background:var(--card);border:1px solid var(--linha);border-radius:12px;padding:12px;margin-bottom:10px}
+  .vaga.nova{background:var(--novo);border-color:#f0d58a}
+  .vaga.descartada{opacity:.55}
+  .vaga h2{font-size:17px;margin:0 0 4px}
+  .etq{display:inline-block;font-size:12px;border-radius:6px;padding:2px 7px;margin:0 4px 4px 0;background:#e8eef6;color:var(--azul)}
+  .etq.novo{background:#f5a524;color:#fff;font-weight:700}
+  .etq.trainee{background:#efe3fb;color:#5b2a86}
+  .etq.estagio{background:#e0f3ea;color:var(--verde)}
+  .info{font-size:14px;color:var(--cinza);margin:2px 0}
+  .info b{color:var(--texto);font-weight:600}
+  .acoes{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+  .btn{border:1px solid var(--linha);background:#fff;border-radius:8px;padding:8px 10px;font-size:14px;color:var(--texto);text-decoration:none;display:inline-block}
+  .btn.abrir{background:var(--azul2);color:#fff;border-color:var(--azul2);font-weight:600}
+  .btn.on-interessante{background:#fff4d6;border-color:var(--amarelo);color:var(--amarelo);font-weight:600}
+  .btn.on-candidatei{background:#e0f3ea;border-color:var(--verde);color:var(--verde);font-weight:600}
+  .btn.on-descartada{background:#fdecea;border-color:var(--vermelho);color:var(--vermelho);font-weight:600}
+  .mais{width:100%;padding:12px;font-size:15px}
+  .atalho{background:var(--card);border:1px solid var(--linha);border-radius:12px;padding:12px;margin-bottom:10px}
+  .atalho h3{margin:0 0 2px;font-size:16px}
+  .atalho .motivo{font-size:12px;color:var(--cinza);margin-bottom:8px}
+  .atalho .acoes a{font-size:13px}
+  .texto{background:var(--card);border:1px solid var(--linha);border-radius:12px;padding:12px 14px;margin-bottom:10px;font-size:15px}
+  .texto h3{margin:4px 0 6px;font-size:16px}
+  .ok{color:var(--verde);font-weight:600}.falha{color:var(--vermelho);font-weight:600}
+  .escondido{display:none}
+  .vazio{text-align:center;color:var(--cinza);padding:30px 10px}
+</style>
+</head>
+<body>
+<header>
+  <h1>⚖️ Vagas Jurídicas</h1>
+  <div class="sub" id="sub">Carregando…</div>
+  <nav>
+    <button data-aba="vagas" class="ativo">Vagas</button>
+    <button data-aba="minhas">Minhas</button>
+    <button data-aba="atalhos">Outros sites</button>
+    <button data-aba="sobre">Ajuda</button>
+  </nav>
+</header>
+
+<main>
+  <!-- ABA VAGAS -->
+  <section id="aba-vagas">
+    <div id="avisos"></div>
+    <div class="filtros">
+      <div class="chips" id="chips-tipo">
+        <button class="chip ativo" data-tipo="">Todos</button>
+        <button class="chip" data-tipo="trainee">Trainee</button>
+        <button class="chip" data-tipo="estagio">Estágio</button>
+        <button class="chip" data-tipo="emprego">Emprego</button>
+      </div>
+      <div class="grade">
+        <div><label>Palavra-chave</label><select id="f-palavra"><option value="">Todas</option></select></div>
+        <div><label>Mostrar</label>
+          <select id="f-mostrar">
+            <option value="ativas">Todas (menos descartadas)</option>
+            <option value="novas">Só as novas</option>
+            <option value="sem">Sem marcação</option>
+            <option value="interessante">⭐ Interessantes</option>
+            <option value="candidatei">✅ Candidatei</option>
+            <option value="descartada">✖ Descartadas</option>
+          </select></div>
+        <div><label>Estado</label><select id="f-uf"><option value="">Todos</option></select></div>
+        <div><label>Modalidade</label>
+          <select id="f-modalidade"><option value="">Todas</option><option>Remoto</option><option>Híbrido</option><option>Presencial</option><option>Não informada</option></select></div>
+        <div style="grid-column:1/3"><label>Cidade, cargo ou empresa</label><input type="search" id="f-texto" placeholder="Ex.: Curitiba, contencioso, banco…"></div>
+      </div>
+    </div>
+    <div class="total" id="total"></div>
+    <div id="lista"></div>
+    <button class="btn mais escondido" id="btn-mais">Mostrar mais vagas</button>
+  </section>
+
+  <!-- ABA MINHAS -->
+  <section id="aba-minhas" class="escondido">
+    <div class="texto">Aqui ficam as vagas que você marcou. Elas continuam aqui mesmo depois que saem do ar.</div>
+    <div id="lista-minhas"></div>
+  </section>
+
+  <!-- ABA ATALHOS -->
+  <section id="aba-atalhos" class="escondido">
+    <div class="texto">Estes sites <b>não permitem busca automática</b>, então o app não lê as vagas deles.
+      Toque num botão para abrir a busca já pronta no navegador.</div>
+    <div id="lista-atalhos"></div>
+  </section>
+
+  <!-- ABA AJUDA -->
+  <section id="aba-sobre" class="escondido">
+    <div class="texto">
+      <h3>Como usar</h3>
+      <p>• A lista se atualiza <b>sozinha 2 vezes por dia</b> (por volta das 7h e das 18h).</p>
+      <p>• Vagas com fundo amarelo e a etiqueta <b>NOVA</b> apareceram desde a sua última visita.</p>
+      <p>• Em cada vaga, toque em <b>⭐ Interessante</b>, <b>✅ Candidatei</b> ou <b>✖ Descartar</b>. Tocar de novo desmarca.</p>
+      <p>• As marcações ficam guardadas <b>só neste celular, neste navegador</b>. Se limpar os dados do navegador, elas somem. Por isso, faça um backup de vez em quando:</p>
+      <div class="acoes"><button class="btn" id="btn-exportar">💾 Salvar backup</button>
+        <label class="btn" style="font-size:14px;color:var(--texto)">📂 Restaurar backup<input type="file" id="arq-importar" accept=".json,application/json" hidden></label></div>
+    </div>
+    <div class="texto"><h3>De onde vêm as vagas</h3><div id="fontes"></div></div>
+  </section>
+</main>
+
+<script>
+"use strict";
+const NOMES_TIPO = {trainee:"Trainee", estagio:"Estágio", emprego:"Emprego"};
+const ROTULO = {interessante:"⭐ Interessante", candidatei:"✅ Candidatei", descartada:"✖ Descartar"};
+const POR_PAGINA = 40;
+let dados = {vagas:[], fontes:[], atalhos:[]};
+let novas = new Set();
+let primeiraVisita = false;
+let filtro = {tipo:"", palavra:"", mostrar:"ativas", uf:"", modalidade:"", texto:""};
+let limite = POR_PAGINA;
+
+// ---------- armazenamento no celular ----------
+function ler(chave, padrao){ try{ const v = localStorage.getItem(chave); return v ? JSON.parse(v) : padrao; }catch(e){ return padrao; } }
+function gravar(chave, valor){ try{ localStorage.setItem(chave, JSON.stringify(valor)); }catch(e){} }
+let marcas = ler("rv_marcas", {});   // id -> {status, em, vaga}
+
+function esc(t){ return String(t ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])); }
+function semAcento(t){ return String(t||"").normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase(); }
+function linkSeguro(u){ return /^https:\/\//i.test(u||"") ? u : "#"; }
+function dataBR(iso){
+  if(!iso) return "não informada";
+  const [a,m,d] = iso.slice(0,10).split("-").map(Number);
+  const dia = new Date(a, m-1, d), hoje = new Date(); hoje.setHours(0,0,0,0);
+  const dif = Math.round((hoje - dia)/86400000);
+  const txt = String(d).padStart(2,"0")+"/"+String(m).padStart(2,"0")+"/"+a;
+  if(dif === 0) return txt+" (hoje)";
+  if(dif === 1) return txt+" (ontem)";
+  if(dif > 1 && dif < 31) return txt+" (há "+dif+" dias)";
+  return txt;
+}
+function local(v){ return [v.cidade, v.uf].filter(Boolean).join(" - ") || "Local não informado"; }
+
+// ---------- carregar ----------
+async function carregar(){
+  try{
+    const r = await fetch("vagas.json?t=" + Date.now(), {cache:"no-store"});
+    if(!r.ok) throw new Error("HTTP " + r.status);
+    dados = await r.json();
+  }catch(e){
+    document.getElementById("avisos").innerHTML = '<div class="aviso erro">Não consegui carregar a lista de vagas. Confira a internet e puxe a tela para baixo para tentar de novo.</div>';
+    document.getElementById("sub").textContent = "Sem conexão";
+    return;
+  }
+  const vistas = ler("rv_vistas", null);
+  if(vistas === null){ primeiraVisita = true; }
+  else { const s = new Set(vistas); dados.vagas.forEach(v => { if(!s.has(v.id)) novas.add(v.id); }); }
+  const quando = new Date(dados.atualizado_em);
+  document.getElementById("sub").textContent = dados.vagas.length + " vagas · atualizado em " +
+    quando.toLocaleDateString("pt-BR") + " às " + quando.toLocaleTimeString("pt-BR",{hour:"2-digit",minute:"2-digit"});
+  montarFiltros(); avisos(); desenhar(); desenharAtalhos(); desenharFontes();
+}
+
+function guardarVistas(){
+  if(!dados.vagas.length) return;
+  const s = new Set(ler("rv_vistas", []));
+  dados.vagas.forEach(v => s.add(v.id));
+  const atuais = new Set(dados.vagas.map(v => v.id));
+  gravar("rv_vistas", [...s].filter(id => atuais.has(id)));   // so guarda as que ainda existem
+}
+document.addEventListener("visibilitychange", () => { if(document.visibilityState === "hidden") guardarVistas(); });
+window.addEventListener("pagehide", guardarVistas);
+
+function avisos(){
+  const caixa = document.getElementById("avisos");
+  let h = "";
+  if(primeiraVisita){
+    h += '<div class="aviso">👋 Bem-vindo! A partir da próxima visita, as vagas que surgirem aparecem com fundo amarelo e a etiqueta <b>NOVA</b>.</div>';
+  }else if(novas.size){
+    h += '<div class="aviso">🔔 <b>' + novas.size + (novas.size === 1 ? ' vaga nova' : ' vagas novas') + '</b> desde a sua última visita.' +
+         '<br><button class="btn" id="ver-novas">Ver só as novas</button> <button class="btn" id="ja-vi">Já vi, tirar destaque</button></div>';
+  }
+  const falhas = (dados.fontes||[]).filter(f => !f.ok);
+  if(falhas.length) h += '<div class="aviso erro">⚠️ Na última atualização não consegui ler: ' + falhas.map(f => esc(f.nome)).join(", ") + '. As vagas dessa fonte são da busca anterior.</div>';
+  caixa.innerHTML = h;
+  const vn = document.getElementById("ver-novas");
+  if(vn) vn.onclick = () => { document.getElementById("f-mostrar").value = "novas"; filtro.mostrar = "novas"; limite = POR_PAGINA; desenhar(); };
+  const jv = document.getElementById("ja-vi");
+  if(jv) jv.onclick = () => { guardarVistas(); novas.clear(); avisos(); if(filtro.mostrar === "novas"){ filtro.mostrar = "ativas"; document.getElementById("f-mostrar").value = "ativas"; } desenhar(); };
+}
+
+function montarFiltros(){
+  const palavras = [...new Set(dados.vagas.flatMap(v => v.palavras))].sort();
+  document.getElementById("f-palavra").innerHTML = '<option value="">Todas</option>' + palavras.map(p => '<option>' + esc(p) + '</option>').join("");
+  const ufs = [...new Set(dados.vagas.map(v => v.uf).filter(Boolean))].sort();
+  document.getElementById("f-uf").innerHTML = '<option value="">Todos</option>' + ufs.map(u => '<option>' + esc(u) + '</option>').join("");
+}
+
+// ---------- filtrar e desenhar ----------
+function passa(v){
+  const st = marcas[v.id]?.status || "";
+  if(filtro.tipo && v.tipo !== filtro.tipo) return false;
+  if(filtro.palavra && !v.palavras.includes(filtro.palavra)) return false;
+  if(filtro.uf && v.uf !== filtro.uf) return false;
+  if(filtro.modalidade && v.modalidade !== filtro.modalidade) return false;
+  if(filtro.mostrar === "ativas" && st === "descartada") return false;
+  if(filtro.mostrar === "novas" && (!novas.has(v.id) || st === "descartada")) return false;
+  if(filtro.mostrar === "sem" && st) return false;
+  if(["interessante","candidatei","descartada"].includes(filtro.mostrar) && st !== filtro.mostrar) return false;
+  if(filtro.texto){
+    const alvo = semAcento([v.titulo, v.empresa, v.cidade, v.uf, v.subtipo].join(" "));
+    if(!semAcento(filtro.texto).split(/\s+/).filter(Boolean).every(p => alvo.includes(p))) return false;
+  }
+  return true;
+}
+
+function cartao(v, deMinhas){
+  const st = marcas[v.id]?.status || "";
+  const nova = novas.has(v.id) && !deMinhas;
+  const outros = (v.outros_links||[]).map(o => '<a class="btn" target="_blank" rel="noopener" href="' + esc(linkSeguro(o.link)) + '">Ver no ' + esc(o.fonte) + '</a>').join("");
+  return '<article class="vaga' + (nova ? ' nova' : '') + (st === 'descartada' ? ' descartada' : '') + '" data-id="' + esc(v.id) + '">' +
+    (nova ? '<span class="etq novo">NOVA</span>' : '') +
+    '<span class="etq ' + esc(v.tipo) + '">' + esc(NOMES_TIPO[v.tipo] || v.tipo) + (v.subtipo && v.subtipo !== NOMES_TIPO[v.tipo] ? ' · ' + esc(v.subtipo) : '') + '</span>' +
+    (v.palavras||[]).map(p => '<span class="etq">' + esc(p) + '</span>').join("") +
+    '<h2>' + esc(v.titulo) + '</h2>' +
+    '<div class="info">🏢 <b>' + esc(v.empresa) + '</b></div>' +
+    '<div class="info">📍 ' + esc(local(v)) + ' · ' + esc(v.modalidade || "Modalidade não informada") + '</div>' +
+    '<div class="info">📅 Publicada: ' + esc(dataBR(v.publicada)) + (v.prazo ? ' · inscrições até ' + esc(dataBR(v.prazo).split(" ")[0]) : '') + '</div>' +
+    '<div class="info">🔎 Fonte: ' + esc(v.fonte) + (deMinhas && marcas[v.id]?.em ? ' · marcada em ' + esc(new Date(marcas[v.id].em).toLocaleDateString("pt-BR")) : '') + '</div>' +
+    '<div class="acoes"><a class="btn abrir" target="_blank" rel="noopener" href="' + esc(linkSeguro(v.link)) + '">Abrir vaga ↗</a>' + outros + '</div>' +
+    '<div class="acoes">' + ["interessante","candidatei","descartada"].map(s =>
+        '<button class="btn' + (st === s ? ' on-' + s : '') + '" data-marca="' + s + '">' + ROTULO[s] + '</button>').join("") + '</div>' +
+    '</article>';
+}
+
+function desenhar(){
+  const lista = dados.vagas.filter(passa);
+  document.getElementById("total").textContent = lista.length === 1 ? "1 vaga encontrada" : lista.length + " vagas encontradas";
+  document.getElementById("lista").innerHTML = lista.length
+    ? lista.slice(0, limite).map(v => cartao(v, false)).join("")
+    : '<div class="vazio">Nenhuma vaga com esses filtros.</div>';
+  document.getElementById("btn-mais").classList.toggle("escondido", lista.length <= limite);
+  desenharMinhas();
+}
+
+function desenharMinhas(){
+  const atuais = new Map(dados.vagas.map(v => [v.id, v]));
+  const ordem = {candidatei:0, interessante:1, descartada:2};
+  const itens = Object.entries(marcas)
+    .map(([id, m]) => ({...(m.vaga || {}), ...(atuais.get(id) || {}), id, _st:m.status, _em:m.em || ""}))
+    .sort((a, b) => (ordem[a._st] - ordem[b._st]) || b._em.localeCompare(a._em));
+  document.getElementById("lista-minhas").innerHTML = itens.length
+    ? itens.map(v => (atuais.has(v.id) ? '' : '<div class="info" style="margin:0 2px 4px">⚠️ Esta vaga não aparece mais nas buscas (pode ter sido encerrada).</div>') + cartao(v, true)).join("")
+    : '<div class="vazio">Você ainda não marcou nenhuma vaga.</div>';
+}
+
+function marcar(id, status){
+  const v = dados.vagas.find(x => x.id === id) || marcas[id]?.vaga;
+  if(marcas[id]?.status === status) delete marcas[id];
+  else marcas[id] = {status, em: new Date().toISOString(),
+    vaga: v ? {titulo:v.titulo, empresa:v.empresa, cidade:v.cidade, uf:v.uf, modalidade:v.modalidade, tipo:v.tipo,
+               subtipo:v.subtipo, publicada:v.publicada, prazo:v.prazo, link:v.link, fonte:v.fonte, palavras:v.palavras} : null};
+  gravar("rv_marcas", marcas);
+  desenhar();
+}
+
+document.addEventListener("click", e => {
+  const b = e.target.closest("[data-marca]");
+  if(b){ marcar(b.closest("[data-id]").dataset.id, b.dataset.marca); }
+});
+
+// ---------- atalhos e fontes ----------
+function desenharAtalhos(){
+  document.getElementById("lista-atalhos").innerHTML = (dados.atalhos||[]).map(a =>
+    '<div class="atalho"><h3>' + esc(a.site) + '</h3><div class="motivo">' + esc(a.motivo) + '</div><div class="acoes">' +
+    a.links.map(l => '<a class="btn" target="_blank" rel="noopener" href="' + esc(linkSeguro(l.url)) + '">' + esc(l.palavra) + ' ↗</a>').join("") +
+    '</div></div>').join("");
+}
+function desenharFontes(){
+  const auto = (dados.fontes||[]).map(f => '<p>• <b>' + esc(f.nome) + '</b>: busca automática — ' +
+    (f.ok ? '<span class="ok">funcionando</span> (' + f.qtd + ' vagas na última busca)' : '<span class="falha">falhou na última busca</span> (' + esc(f.erro) + ')') + '</p>').join("");
+  const atal = (dados.atalhos||[]).map(a => esc(a.site)).join(", ");
+  document.getElementById("fontes").innerHTML = auto + '<p>• <b>Só atalho</b> (abrem a busca pronta, aba "Outros sites"): ' + atal + '.</p>' +
+    '<p style="font-size:13px;color:var(--cinza)">Vagas iguais que aparecem em mais de uma busca ou site são mostradas uma vez só.</p>';
+}
+
+// ---------- backup ----------
+document.getElementById("btn-exportar").onclick = () => {
+  const blob = new Blob([JSON.stringify({marcas, vistas: ler("rv_vistas", [])}, null, 1)], {type:"application/json"});
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "backup-vagas-" + new Date().toISOString().slice(0,10) + ".json";
+  document.body.appendChild(a); a.click(); a.remove();
+};
+document.getElementById("arq-importar").onchange = async e => {
+  const arq = e.target.files[0]; if(!arq) return;
+  try{
+    const b = JSON.parse(await arq.text());
+    if(!b || typeof b.marcas !== "object") throw new Error();
+    marcas = Object.assign({}, b.marcas, marcas); gravar("rv_marcas", marcas);
+    alert("Backup restaurado: " + Object.keys(b.marcas).length + " marcações.");
+    desenhar();
+  }catch(_){ alert("Este arquivo não é um backup válido do app."); }
+  e.target.value = "";
+};
+
+// ---------- abas e filtros ----------
+document.querySelectorAll("nav button").forEach(b => b.onclick = () => {
+  document.querySelectorAll("nav button").forEach(x => x.classList.toggle("ativo", x === b));
+  document.querySelectorAll("main > section").forEach(s => s.classList.toggle("escondido", s.id !== "aba-" + b.dataset.aba));
+  window.scrollTo(0, 0);
+});
+document.querySelectorAll("#chips-tipo .chip").forEach(c => c.onclick = () => {
+  document.querySelectorAll("#chips-tipo .chip").forEach(x => x.classList.toggle("ativo", x === c));
+  filtro.tipo = c.dataset.tipo; limite = POR_PAGINA; desenhar();
+});
+[["f-palavra","palavra"],["f-mostrar","mostrar"],["f-uf","uf"],["f-modalidade","modalidade"],["f-texto","texto"]].forEach(([id, k]) => {
+  document.getElementById(id).addEventListener("input", e => { filtro[k] = e.target.value; limite = POR_PAGINA; desenhar(); });
+});
+document.getElementById("btn-mais").onclick = () => { limite += POR_PAGINA; desenhar(); };
+
+carregar();
+</script>
+</body>
+</html>

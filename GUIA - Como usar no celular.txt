@@ -1,0 +1,82 @@
+=====================================================================
+  RASTREADOR DE VAGAS JURÍDICAS - GUIA RÁPIDO
+  (assistente jurídico, advogado, compliance + estágio/trainee em Direito)
+=====================================================================
+
+ENDEREÇO DO APP (abra no celular):
+
+    https://astravask.github.io/vagas-juridicas/
+
+---------------------------------------------------------------------
+1) COLOCAR O ÍCONE NA TELA DO CELULAR (só uma vez)
+---------------------------------------------------------------------
+  1. No moto g22, abra o Chrome e digite o endereço acima.
+  2. Toque nos 3 pontinhos (canto de cima, à direita).
+  3. Toque em "Adicionar à tela inicial" (ou "Instalar app").
+  4. Confirme. Vai aparecer o ícone azul "Vagas" junto dos seus apps.
+
+---------------------------------------------------------------------
+2) USAR NO DIA A DIA
+---------------------------------------------------------------------
+  - A lista se atualiza SOZINHA 2 vezes por dia (por volta das 7h e
+    das 18h). Não precisa fazer nada, nem deixar o computador ligado.
+  - Vagas com FUNDO AMARELO e etiqueta "NOVA" apareceram desde a sua
+    última visita.
+  - Use os botões do alto para filtrar: Trainee / Estágio / Emprego,
+    palavra-chave, estado, modalidade (remoto, híbrido, presencial)
+    e o campo de texto (cidade, cargo ou empresa).
+  - Toque em "Abrir vaga" para ir à página original e se candidatar.
+  - Em cada vaga, marque:
+        ⭐ Interessante   ✅ Candidatei   ✖ Descartar
+    (tocar de novo desmarca). Vagas descartadas somem da lista.
+  - A aba "Minhas" mostra tudo o que você marcou, mesmo depois que a
+    vaga sai do ar.
+  - A aba "Outros sites" tem botões que abrem a busca pronta no
+    LinkedIn, Indeed, Catho, InfoJobs, BNE, Sólides, Glassdoor,
+    Google Vagas, CIEE e Nube.
+
+---------------------------------------------------------------------
+3) IMPORTANTE: SUAS MARCAÇÕES FICAM SÓ NO CELULAR
+---------------------------------------------------------------------
+  As marcações (interessante, candidatei, descartada) ficam guardadas
+  no navegador do celular. Se você limpar os dados do Chrome ou trocar
+  de celular, elas somem. De vez em quando:
+      aba "Ajuda" > "Salvar backup"  (salva um arquivo no celular)
+  Para trazer de volta: aba "Ajuda" > "Restaurar backup".
+
+---------------------------------------------------------------------
+4) DE ONDE VÊM AS VAGAS
+---------------------------------------------------------------------
+  BUSCA AUTOMÁTICA (o app lê as vagas sozinho):
+    - Gupy (portal.gupy.io): a maior fonte. Permite robôs.
+    - Vagas.com.br: as páginas de busca são liberadas para robôs.
+
+  SÓ ATALHO (o app só abre a busca pronta, porque o site não permite
+  robôs ou exige login):
+    - LinkedIn, Indeed, Glassdoor: proíbem coleta automática.
+    - InfoJobs e BNE: os termos de uso proíbem robôs.
+    - Catho: bloqueia robôs na busca.
+    - Sólides: a lista só carrega dentro do navegador.
+    - CIEE e Nube (estágio): exigem cadastro para buscar.
+
+---------------------------------------------------------------------
+5) QUERO BUSCAR AGORA, SEM ESPERAR O HORÁRIO
+---------------------------------------------------------------------
+  1. Entre em https://github.com/Astravask/vagas-juridicas/actions
+  2. Toque em "Buscar vagas" e depois em "Run workflow" (botão verde).
+  3. Em uns 2 minutos a lista nova aparece no app (puxe a tela para
+     baixo para recarregar).
+
+---------------------------------------------------------------------
+6) SE ALGO PARAR DE FUNCIONAR
+---------------------------------------------------------------------
+  - Na aba "Ajuda" do app aparece se cada fonte está "funcionando"
+    ou "falhou na última busca".
+  - Se o GitHub mandar e-mail dizendo que a busca automática foi
+    desativada (acontece se a conta ficar 60 dias sem atividade),
+    entre no link do item 5 e clique em "Enable workflow".
+  - Para mudar as palavras-chave: arquivo coletor.py, lista PALAVRAS
+    (peça ajuda ao Claude).
+
+Os arquivos do programa estão em D:\rastreador-vagas e também na sua
+conta do GitHub (repositório "vagas-juridicas").
