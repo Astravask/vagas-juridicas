@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-04T17:42:41Z",
+ "atualizado_em": "2026-12-04T18:37:28Z",
  "fontes": [
   {
    "nome": "Gupy",
    "ok": true,
-   "qtd": 549,
+   "qtd": 548,
    "erro": ""
   },
   {
    "nome": "Vagas.com.br",
    "ok": true,
-   "qtd": 35,
+   "qtd": 36,
    "erro": ""
   }
  ],
@@ -245,6 +245,25 @@
   }
  ],
  "vagas": [
+  {
+   "id": "vagascom-2845906",
+   "titulo": "Advogado Sr - Especialista Tributário",
+   "empresa": "Grupo empresarial - Infraestrutura",
+   "cidade": "Curitiba",
+   "uf": "PR",
+   "modalidade": "Não informada",
+   "tipo": "emprego",
+   "subtipo": "Sênior",
+   "publicada": "2026-12-04",
+   "prazo": "",
+   "link": "https://www.vagas.com.br/vagas/v2845906/advogado-sr-especialista-tributario",
+   "fonte": "Vagas.com.br",
+   "palavras": [
+    "advogado"
+   ],
+   "outros_links": [],
+   "primeira_vez": "2026-12-04T18:37:28Z"
+  },
   {
    "id": "gupy-12980895",
    "titulo": "ASSISTENTE JURIDICO",
@@ -5825,25 +5844,6 @@
    "publicada": "2026-11-05",
    "prazo": "2027-01-31",
    "link": "https://maxsearch.gupy.io/job/eyJqb2JJZCI6MTI4Mzk5NTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
-   "id": "gupy-12837750",
-   "titulo": "Advogado | Advogada  Pleno (Contencioso)",
-   "empresa": "Alupar",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "modalidade": "Híbrido",
-   "tipo": "emprego",
-   "subtipo": "Efetivo",
-   "publicada": "2026-11-04",
-   "prazo": "2027-01-03",
-   "link": "https://alupar.gupy.io/job/eyJqb2JJZCI6MTI4Mzc3NTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
    "fonte": "Gupy",
    "palavras": [
     "advogado"
