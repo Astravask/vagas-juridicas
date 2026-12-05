@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-05T02:45:04Z",
+ "atualizado_em": "2026-12-05T18:36:06Z",
  "fontes": [
   {
    "nome": "Gupy",
@@ -10,7 +10,7 @@
   {
    "nome": "Vagas.com.br",
    "ok": true,
-   "qtd": 36,
+   "qtd": 34,
    "erro": ""
   }
  ],
@@ -812,44 +812,6 @@
    "fonte": "Gupy",
    "palavras": [
     "estágio/trainee em Direito"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
-   "id": "vagascom-2845747",
-   "titulo": "Advogado de Contencioso",
-   "empresa": "Kasznar Leonardos",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "modalidade": "Não informada",
-   "tipo": "emprego",
-   "subtipo": "Júnior/Trainee",
-   "publicada": "2026-12-03",
-   "prazo": "",
-   "link": "https://www.vagas.com.br/vagas/v2845747/advogado-de-contencioso",
-   "fonte": "Vagas.com.br",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
-   "id": "vagascom-2844931",
-   "titulo": "Advogada Plena",
-   "empresa": "BELINGER INC.",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "modalidade": "Não informada",
-   "tipo": "emprego",
-   "subtipo": "Pleno",
-   "publicada": "2026-12-03",
-   "prazo": "",
-   "link": "https://www.vagas.com.br/vagas/v2844931/advogada-plena",
-   "fonte": "Vagas.com.br",
-   "palavras": [
-    "advogado"
    ],
    "outros_links": [],
    "primeira_vez": "2026-12-04T17:39:06Z"
@@ -2382,6 +2344,30 @@
     "compliance"
    ],
    "outros_links": [],
+   "primeira_vez": "2026-12-04T17:39:06Z"
+  },
+  {
+   "id": "vagascom-2844932",
+   "titulo": "Estágio em Direito | Negociação",
+   "empresa": "Kasznar Leonardos",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "modalidade": "Não informada",
+   "tipo": "estagio",
+   "subtipo": "Estágio",
+   "publicada": "2026-11-27",
+   "prazo": "",
+   "link": "https://www.vagas.com.br/vagas/v2844932/estagio-em-direito-negociacao",
+   "fonte": "Vagas.com.br",
+   "palavras": [
+    "estágio/trainee em Direito"
+   ],
+   "outros_links": [
+    {
+     "fonte": "Vagas.com.br (outra vaga igual)",
+     "link": "https://www.vagas.com.br/vagas/v2843456/estagio-em-direito-negociacao"
+    }
+   ],
    "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
@@ -4550,30 +4536,6 @@
    "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
-   "id": "vagascom-2844932",
-   "titulo": "Estágio em Direito | Negociação",
-   "empresa": "Kasznar Leonardos",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "modalidade": "Não informada",
-   "tipo": "estagio",
-   "subtipo": "Estágio",
-   "publicada": "2026-11-16",
-   "prazo": "",
-   "link": "https://www.vagas.com.br/vagas/v2844932/estagio-em-direito-negociacao",
-   "fonte": "Vagas.com.br",
-   "palavras": [
-    "estágio/trainee em Direito"
-   ],
-   "outros_links": [
-    {
-     "fonte": "Vagas.com.br (outra vaga igual)",
-     "link": "https://www.vagas.com.br/vagas/v2843456/estagio-em-direito-negociacao"
-    }
-   ],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
    "id": "gupy-12892536",
    "titulo": "Advogado(a) Júnior - Contencioso de Volume",
    "empresa": "Campos Mello Advogados",
@@ -5024,25 +4986,6 @@
    "fonte": "Gupy",
    "palavras": [
     "compliance"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
-   "id": "vagascom-2843006",
-   "titulo": "Estágio em Direito - 85576",
-   "empresa": "Confidencial",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "modalidade": "Não informada",
-   "tipo": "estagio",
-   "subtipo": "Estágio",
-   "publicada": "2026-11-12",
-   "prazo": "",
-   "link": "https://www.vagas.com.br/vagas/v2843006/estagio-em-direito-85576",
-   "fonte": "Vagas.com.br",
-   "palavras": [
-    "estágio/trainee em Direito"
    ],
    "outros_links": [],
    "primeira_vez": "2026-12-04T17:39:06Z"
@@ -9947,6 +9890,44 @@
    "prazo": "2027-12-31",
    "link": "https://daniel-ip.gupy.io/job/eyJqb2JJZCI6NTU5ODUyLCJzb3VyY2UiOiJndXB5X3BvcnRhbCJ9?jobBoardSource=gupy_portal",
    "fonte": "Gupy",
+   "palavras": [
+    "advogado"
+   ],
+   "outros_links": [],
+   "primeira_vez": "2026-12-04T17:39:06Z"
+  },
+  {
+   "id": "vagascom-2844931",
+   "titulo": "Advogada Plena",
+   "empresa": "BELINGER INC.",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "modalidade": "Não informada",
+   "tipo": "emprego",
+   "subtipo": "Pleno",
+   "publicada": "",
+   "prazo": "",
+   "link": "https://www.vagas.com.br/vagas/v2844931/advogada-plena",
+   "fonte": "Vagas.com.br",
+   "palavras": [
+    "advogado"
+   ],
+   "outros_links": [],
+   "primeira_vez": "2026-12-04T17:39:06Z"
+  },
+  {
+   "id": "vagascom-2845747",
+   "titulo": "Advogado de Contencioso",
+   "empresa": "Kasznar Leonardos",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "modalidade": "Não informada",
+   "tipo": "emprego",
+   "subtipo": "Júnior/Trainee",
+   "publicada": "",
+   "prazo": "",
+   "link": "https://www.vagas.com.br/vagas/v2845747/advogado-de-contencioso",
+   "fonte": "Vagas.com.br",
    "palavras": [
     "advogado"
    ],
