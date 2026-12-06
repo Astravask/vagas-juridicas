@@ -1,10 +1,10 @@
 {
- "atualizado_em": "2026-12-05T18:36:06Z",
+ "atualizado_em": "2026-12-06T02:02:01Z",
  "fontes": [
   {
    "nome": "Gupy",
    "ok": true,
-   "qtd": 536,
+   "qtd": 529,
    "erro": ""
   },
   {
@@ -653,7 +653,7 @@
    "tipo": "emprego",
    "subtipo": "Efetivo",
    "publicada": "2026-12-03",
-   "prazo": "2026-12-06",
+   "prazo": "2026-12-07",
    "link": "https://iphac.gupy.io/job/eyJqb2JJZCI6MTI5ODAyMTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
    "fonte": "Gupy",
    "palavras": [
@@ -2778,25 +2778,6 @@
    "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
-   "id": "gupy-12945045",
-   "titulo": "Advogado I",
-   "empresa": "Solví Essencis Ambiental",
-   "cidade": "Caieiras",
-   "uf": "SP",
-   "modalidade": "Presencial",
-   "tipo": "emprego",
-   "subtipo": "PJ",
-   "publicada": "2026-11-25",
-   "prazo": "2026-12-05",
-   "link": "https://vagassolvi.gupy.io/job/eyJqb2JJZCI6MTI5NDUwNDUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
    "id": "gupy-12937532",
    "titulo": "PESSOA ADVOGADA JR - CONTENCIOSO TRABALHISTA",
    "empresa": "Cogna Educação",
@@ -4669,25 +4650,6 @@
    "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
-   "id": "gupy-1000019922",
-   "titulo": "Advogado Cível",
-   "empresa": "Empresa Confidencial",
-   "cidade": "Porto Alegre",
-   "uf": "RS",
-   "modalidade": "Presencial",
-   "tipo": "emprego",
-   "subtipo": "PJ",
-   "publicada": "2026-11-13",
-   "prazo": "2026-12-13",
-   "link": "https://vaga-ja.com/vagas/c/V77TD6YNWM?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
    "id": "gupy-1000019925",
    "titulo": "Advogado(a) Societário(a)",
    "empresa": "AURO RUSCHEL ADVOGADOS ASSOCIADOS",
@@ -4699,6 +4661,25 @@
    "publicada": "2026-11-13",
    "prazo": "2026-12-13",
    "link": "https://vaga-ja.com/vagas/auro-ruschel-advogados-associados/advogadoa-societarioa?jobBoardSource=gupy_portal",
+   "fonte": "Gupy",
+   "palavras": [
+    "advogado"
+   ],
+   "outros_links": [],
+   "primeira_vez": "2026-12-04T17:39:06Z"
+  },
+  {
+   "id": "gupy-1000019922",
+   "titulo": "Advogado Cível",
+   "empresa": "Empresa Confidencial",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "modalidade": "Presencial",
+   "tipo": "emprego",
+   "subtipo": "PJ",
+   "publicada": "2026-11-13",
+   "prazo": "2026-12-13",
+   "link": "https://vaga-ja.com/vagas/c/V77TD6YNWM?jobBoardSource=gupy_portal",
    "fonte": "Gupy",
    "palavras": [
     "advogado"
@@ -5063,12 +5044,7 @@
    "palavras": [
     "advogado"
    ],
-   "outros_links": [
-    {
-     "fonte": "Gupy (outra vaga igual)",
-     "link": "https://vlmadv.gupy.io/job/eyJqb2JJZCI6MTI2ODIxMzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-    }
-   ],
+   "outros_links": [],
    "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
@@ -5591,25 +5567,6 @@
    "publicada": "2026-11-06",
    "prazo": "2026-12-07",
    "link": "https://jobszurichairportbrasil.gupy.io/job/eyJqb2JJZCI6MTI4NDk3ODgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
-   "id": "gupy-12848796",
-   "titulo": "Advogada Especialista",
-   "empresa": "Bellinati Perez",
-   "cidade": "Curitiba",
-   "uf": "PR",
-   "modalidade": "Presencial",
-   "tipo": "emprego",
-   "subtipo": "Efetivo",
-   "publicada": "2026-11-06",
-   "prazo": "2026-12-05",
-   "link": "https://bellinatiperez.gupy.io/job/eyJqb2JJZCI6MTI4NDg3OTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
    "fonte": "Gupy",
    "palavras": [
     "advogado"
@@ -7164,12 +7121,7 @@
    "palavras": [
     "advogado"
    ],
-   "outros_links": [
-    {
-     "fonte": "Gupy (outra vaga igual)",
-     "link": "https://skillconsultoria.gupy.io/job/eyJqb2JJZCI6MTI2ODQyMjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-    }
-   ],
+   "outros_links": [],
    "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
@@ -8002,44 +7954,6 @@
    "publicada": "2026-10-06",
    "prazo": "2027-01-31",
    "link": "https://jhsf.gupy.io/job/eyJqb2JJZCI6MTI2ODc5MjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
-   "id": "gupy-12687988",
-   "titulo": "HÍBRIDO | Advogado Júnior – Contencioso Cível de Massa | Belo Horizonte/MG",
-   "empresa": "Skill Consultoria Empresarial",
-   "cidade": "Belo Horizonte",
-   "uf": "MG",
-   "modalidade": "Híbrido",
-   "tipo": "emprego",
-   "subtipo": "Efetivo",
-   "publicada": "2026-10-06",
-   "prazo": "2026-12-05",
-   "link": "https://skillconsultoria.gupy.io/job/eyJqb2JJZCI6MTI2ODc5ODgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
-   "id": "gupy-12686191",
-   "titulo": "Advogado(a)",
-   "empresa": "Grupo Equatorial",
-   "cidade": "Belém",
-   "uf": "PA",
-   "modalidade": "Presencial",
-   "tipo": "emprego",
-   "subtipo": "Efetivo",
-   "publicada": "2026-10-06",
-   "prazo": "2026-12-05",
-   "link": "https://equatorialenergia.gupy.io/job/eyJqb2JJZCI6MTI2ODYxOTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
    "fonte": "Gupy",
    "palavras": [
     "advogado"
@@ -9270,25 +9184,6 @@
    "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
-   "id": "gupy-9971534",
-   "titulo": "Especialista de Compliance",
-   "empresa": "Cibra",
-   "cidade": "",
-   "uf": "",
-   "modalidade": "Remoto",
-   "tipo": "emprego",
-   "subtipo": "Efetivo",
-   "publicada": "2025-09-26",
-   "prazo": "2026-12-05",
-   "link": "https://cibra.gupy.io/job/eyJqb2JJZCI6OTk3MTUzNCwic291cmNlIjoiZ3VweV9wb3J0YWwifQ==?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "compliance"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
    "id": "gupy-9004006",
    "titulo": "Banco de Estágio Daniel Advogados - São Paulo",
    "empresa": "DANIEL",
@@ -9897,25 +9792,6 @@
    "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
-   "id": "vagascom-2844931",
-   "titulo": "Advogada Plena",
-   "empresa": "BELINGER INC.",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "modalidade": "Não informada",
-   "tipo": "emprego",
-   "subtipo": "Pleno",
-   "publicada": "",
-   "prazo": "",
-   "link": "https://www.vagas.com.br/vagas/v2844931/advogada-plena",
-   "fonte": "Vagas.com.br",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
    "id": "vagascom-2845747",
    "titulo": "Advogado de Contencioso",
    "empresa": "Kasznar Leonardos",
@@ -9927,6 +9803,25 @@
    "publicada": "",
    "prazo": "",
    "link": "https://www.vagas.com.br/vagas/v2845747/advogado-de-contencioso",
+   "fonte": "Vagas.com.br",
+   "palavras": [
+    "advogado"
+   ],
+   "outros_links": [],
+   "primeira_vez": "2026-12-04T17:39:06Z"
+  },
+  {
+   "id": "vagascom-2844931",
+   "titulo": "Advogada Plena",
+   "empresa": "BELINGER INC.",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "modalidade": "Não informada",
+   "tipo": "emprego",
+   "subtipo": "Pleno",
+   "publicada": "",
+   "prazo": "",
+   "link": "https://www.vagas.com.br/vagas/v2844931/advogada-plena",
    "fonte": "Vagas.com.br",
    "palavras": [
     "advogado"
