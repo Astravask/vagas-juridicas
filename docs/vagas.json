@@ -1,10 +1,10 @@
 {
- "atualizado_em": "2026-12-06T02:02:01Z",
+ "atualizado_em": "2026-12-06T18:29:16Z",
  "fontes": [
   {
    "nome": "Gupy",
    "ok": true,
-   "qtd": 529,
+   "qtd": 528,
    "erro": ""
   },
   {
@@ -396,25 +396,6 @@
    "primeira_vez": "2026-12-05T02:45:04Z"
   },
   {
-   "id": "vagascom-2845906",
-   "titulo": "Advogado Sr - Especialista Tributário",
-   "empresa": "Grupo empresarial - Infraestrutura",
-   "cidade": "Curitiba",
-   "uf": "PR",
-   "modalidade": "Não informada",
-   "tipo": "emprego",
-   "subtipo": "Sênior",
-   "publicada": "2026-12-04",
-   "prazo": "",
-   "link": "https://www.vagas.com.br/vagas/v2845906/advogado-sr-especialista-tributario",
-   "fonte": "Vagas.com.br",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T18:37:28Z"
-  },
-  {
    "id": "gupy-12980895",
    "titulo": "ASSISTENTE JURIDICO",
    "empresa": "Stefanini Group",
@@ -641,25 +622,6 @@
      "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTI3ODU3NjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
     }
    ],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
-   "id": "gupy-12980212",
-   "titulo": "Advogado(a) - Processo Seletivo SDS Viamão/RS",
-   "empresa": "IPHAC - Instituto Promover",
-   "cidade": "Viamão",
-   "uf": "RS",
-   "modalidade": "Presencial",
-   "tipo": "emprego",
-   "subtipo": "Efetivo",
-   "publicada": "2026-12-03",
-   "prazo": "2026-12-07",
-   "link": "https://iphac.gupy.io/job/eyJqb2JJZCI6MTI5ODAyMTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
    "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
@@ -9792,23 +9754,23 @@
    "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
-   "id": "vagascom-2845747",
-   "titulo": "Advogado de Contencioso",
-   "empresa": "Kasznar Leonardos",
-   "cidade": "São Paulo",
-   "uf": "SP",
+   "id": "vagascom-2845906",
+   "titulo": "Advogado Sr - Especialista Tributário",
+   "empresa": "Grupo empresarial - Infraestrutura",
+   "cidade": "Curitiba",
+   "uf": "PR",
    "modalidade": "Não informada",
    "tipo": "emprego",
-   "subtipo": "Júnior/Trainee",
+   "subtipo": "Sênior",
    "publicada": "",
    "prazo": "",
-   "link": "https://www.vagas.com.br/vagas/v2845747/advogado-de-contencioso",
+   "link": "https://www.vagas.com.br/vagas/v2845906/advogado-sr-especialista-tributario",
    "fonte": "Vagas.com.br",
    "palavras": [
     "advogado"
    ],
    "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
+   "primeira_vez": "2026-12-04T18:37:28Z"
   },
   {
    "id": "vagascom-2844931",
@@ -9830,17 +9792,17 @@
    "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
-   "id": "vagascom-2845290",
-   "titulo": "Advogado Senior (tributario/Civil)",
-   "empresa": "União Química Farmacêutica Nacional S/A",
+   "id": "vagascom-2845747",
+   "titulo": "Advogado de Contencioso",
+   "empresa": "Kasznar Leonardos",
    "cidade": "São Paulo",
    "uf": "SP",
    "modalidade": "Não informada",
    "tipo": "emprego",
-   "subtipo": "Sênior",
+   "subtipo": "Júnior/Trainee",
    "publicada": "",
    "prazo": "",
-   "link": "https://www.vagas.com.br/vagas/v2845290/advogado-senior-tributario-civil",
+   "link": "https://www.vagas.com.br/vagas/v2845747/advogado-de-contencioso",
    "fonte": "Vagas.com.br",
    "palavras": [
     "advogado"
@@ -9860,6 +9822,25 @@
    "publicada": "",
    "prazo": "",
    "link": "https://www.vagas.com.br/vagas/v2845347/advogado-a-socio-a-de-servico-area-de-direito-administrativo",
+   "fonte": "Vagas.com.br",
+   "palavras": [
+    "advogado"
+   ],
+   "outros_links": [],
+   "primeira_vez": "2026-12-04T17:39:06Z"
+  },
+  {
+   "id": "vagascom-2845290",
+   "titulo": "Advogado Senior (tributario/Civil)",
+   "empresa": "União Química Farmacêutica Nacional S/A",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "modalidade": "Não informada",
+   "tipo": "emprego",
+   "subtipo": "Sênior",
+   "publicada": "",
+   "prazo": "",
+   "link": "https://www.vagas.com.br/vagas/v2845290/advogado-senior-tributario-civil",
    "fonte": "Vagas.com.br",
    "palavras": [
     "advogado"
