@@ -1,10 +1,10 @@
 {
- "atualizado_em": "2026-12-06T18:29:16Z",
+ "atualizado_em": "2026-12-07T02:13:55Z",
  "fontes": [
   {
    "nome": "Gupy",
    "ok": true,
-   "qtd": 528,
+   "qtd": 518,
    "erro": ""
   },
   {
@@ -713,10 +713,6 @@
     {
      "fonte": "Gupy (outra vaga igual)",
      "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTI3NjM5NDYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-    },
-    {
-     "fonte": "Gupy (outra vaga igual)",
-     "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTI2OTUzNjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
     }
    ],
    "primeira_vez": "2026-12-04T17:39:06Z"
@@ -733,44 +729,6 @@
    "publicada": "2026-12-03",
    "prazo": "2027-01-04",
    "link": "https://soutocorrea.gupy.io/job/eyJqb2JJZCI6MTI5ODE0NjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "estágio/trainee em Direito"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
-   "id": "gupy-12980038",
-   "titulo": "Estágio em Direito",
-   "empresa": "Detran/SE",
-   "cidade": "Aracaju",
-   "uf": "SE",
-   "modalidade": "Presencial",
-   "tipo": "estagio",
-   "subtipo": "Estágio",
-   "publicada": "2026-12-03",
-   "prazo": "2026-12-06",
-   "link": "https://detranse.gupy.io/job/eyJqb2JJZCI6MTI5ODAwMzgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "estágio/trainee em Direito"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
-   "id": "gupy-12979972",
-   "titulo": "Estágio em Direito",
-   "empresa": "Detran/SE",
-   "cidade": "Nossa Senhora das Dores",
-   "uf": "SE",
-   "modalidade": "Presencial",
-   "tipo": "estagio",
-   "subtipo": "Estágio",
-   "publicada": "2026-12-03",
-   "prazo": "2026-12-06",
-   "link": "https://detranse.gupy.io/job/eyJqb2JJZCI6MTI5Nzk5NzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
    "fonte": "Gupy",
    "palavras": [
     "estágio/trainee em Direito"
@@ -5575,25 +5533,6 @@
    "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
-   "id": "gupy-1000019582",
-   "titulo": "Advogado(a) Especialista em Direito Médico e Planos de Saúde",
-   "empresa": "MARGARETH FREITAS SOCIEDADE INDIVIDUAL DE ADVOCACIA",
-   "cidade": "Goiania",
-   "uf": "GO",
-   "modalidade": "Presencial",
-   "tipo": "emprego",
-   "subtipo": "Efetivo",
-   "publicada": "2026-11-06",
-   "prazo": "2026-12-06",
-   "link": "https://vaga-ja.com/vagas/margareth-freitas-sociedade-individual-de-advocacia/advogadoa-especialista-em-direito-medico-e-planos-de-saude?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
    "id": "gupy-12845451",
    "titulo": "Advogado(a) Júnior Governança Corporativa",
    "empresa": "Lazzo Secondment",
@@ -5936,25 +5875,6 @@
    "fonte": "Vagas.com.br",
    "palavras": [
     "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
-   "id": "gupy-12694325",
-   "titulo": "Estágio Financeiro (Compliance e Operações de Cartão)",
-   "empresa": "Baterias Moura",
-   "cidade": "Recife",
-   "uf": "PE",
-   "modalidade": "Híbrido",
-   "tipo": "estagio",
-   "subtipo": "Estágio",
-   "publicada": "2026-11-02",
-   "prazo": "2026-12-06",
-   "link": "https://redemoura.gupy.io/job/eyJqb2JJZCI6MTI2OTQzMjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "compliance"
    ],
    "outros_links": [],
    "primeira_vez": "2026-12-04T17:39:06Z"
@@ -6954,25 +6874,6 @@
    "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
-   "id": "gupy-12694508",
-   "titulo": "Assistente Financeiro (Compliance e Operações de Cartão)",
-   "empresa": "Baterias Moura",
-   "cidade": "Recife",
-   "uf": "PE",
-   "modalidade": "Presencial",
-   "tipo": "emprego",
-   "subtipo": "Efetivo",
-   "publicada": "2026-10-21",
-   "prazo": "2026-12-06",
-   "link": "https://redemoura.gupy.io/job/eyJqb2JJZCI6MTI2OTQ1MDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "compliance"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
    "id": "gupy-12755477",
    "titulo": "Assistente Administrativo - Apoio ao Jurídico (Retomados)",
    "empresa": "Bellinati Perez",
@@ -7307,25 +7208,6 @@
    "publicada": "2026-10-14",
    "prazo": "2026-12-31",
    "link": "https://juridico.gupy.io/job/eyJqb2JJZCI6MTI3MjUxMjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
-   "id": "gupy-12691732",
-   "titulo": "Advogado(a) Associado - Controladoria Jurídica -Tributário Teses",
-   "empresa": "NWADV",
-   "cidade": "",
-   "uf": "",
-   "modalidade": "Remoto",
-   "tipo": "emprego",
-   "subtipo": "Associado",
-   "publicada": "2026-10-14",
-   "prazo": "2026-12-06",
-   "link": "https://nwadv.gupy.io/job/eyJqb2JJZCI6MTI2OTE3MzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
    "fonte": "Gupy",
    "palavras": [
     "advogado"
@@ -7886,25 +7768,6 @@
    "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
-   "id": "gupy-12695015",
-   "titulo": "Gerente de Compliance (Cadastro)",
-   "empresa": "Galapagos Capital",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "modalidade": "Presencial",
-   "tipo": "emprego",
-   "subtipo": "Efetivo",
-   "publicada": "2026-10-07",
-   "prazo": "2026-12-06",
-   "link": "https://galapagoscapital.gupy.io/job/eyJqb2JJZCI6MTI2OTUwMTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "compliance"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
    "id": "gupy-12687928",
    "titulo": "Advogado(a) Contratos Júnior | Holding",
    "empresa": "JHSF | Holding",
@@ -8377,30 +8240,6 @@
     "estágio/trainee em Direito"
    ],
    "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
-   "id": "gupy-12420142",
-   "titulo": "ADVOGADO SR",
-   "empresa": "Stefanini Group",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "modalidade": "Presencial",
-   "tipo": "emprego",
-   "subtipo": "Efetivo",
-   "publicada": "2026-09-10",
-   "prazo": "2026-12-07",
-   "link": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI0MjAxNDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [
-    {
-     "fonte": "Gupy (outra vaga igual)",
-     "link": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI0MjAxNDYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-    }
-   ],
    "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
@@ -9811,25 +9650,6 @@
    "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
-   "id": "vagascom-2845347",
-   "titulo": "Advogado(a) - Sócio(a) de Serviço Área de Direito Administrativo",
-   "empresa": "Pironti e Moura Advogados Associados",
-   "cidade": "Curitiba",
-   "uf": "PR",
-   "modalidade": "Não informada",
-   "tipo": "emprego",
-   "subtipo": "Pleno",
-   "publicada": "",
-   "prazo": "",
-   "link": "https://www.vagas.com.br/vagas/v2845347/advogado-a-socio-a-de-servico-area-de-direito-administrativo",
-   "fonte": "Vagas.com.br",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
    "id": "vagascom-2845290",
    "titulo": "Advogado Senior (tributario/Civil)",
    "empresa": "União Química Farmacêutica Nacional S/A",
@@ -9841,6 +9661,25 @@
    "publicada": "",
    "prazo": "",
    "link": "https://www.vagas.com.br/vagas/v2845290/advogado-senior-tributario-civil",
+   "fonte": "Vagas.com.br",
+   "palavras": [
+    "advogado"
+   ],
+   "outros_links": [],
+   "primeira_vez": "2026-12-04T17:39:06Z"
+  },
+  {
+   "id": "vagascom-2845347",
+   "titulo": "Advogado(a) - Sócio(a) de Serviço Área de Direito Administrativo",
+   "empresa": "Pironti e Moura Advogados Associados",
+   "cidade": "Curitiba",
+   "uf": "PR",
+   "modalidade": "Não informada",
+   "tipo": "emprego",
+   "subtipo": "Pleno",
+   "publicada": "",
+   "prazo": "",
+   "link": "https://www.vagas.com.br/vagas/v2845347/advogado-a-socio-a-de-servico-area-de-direito-administrativo",
    "fonte": "Vagas.com.br",
    "palavras": [
     "advogado"
