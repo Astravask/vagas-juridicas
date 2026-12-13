@@ -1,10 +1,10 @@
 {
- "atualizado_em": "2026-12-12T03:00:39Z",
+ "atualizado_em": "2026-12-13T01:46:31Z",
  "fontes": [
   {
    "nome": "Gupy",
    "ok": true,
-   "qtd": 509,
+   "qtd": 501,
    "erro": ""
   },
   {
@@ -4772,14 +4772,6 @@
     {
      "fonte": "Gupy (outra vaga igual)",
      "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTI3MjA0NDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-    },
-    {
-     "fonte": "Gupy (outra vaga igual)",
-     "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTI3MTM0NzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-    },
-    {
-     "fonte": "Gupy (outra vaga igual)",
-     "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTI3MTM0NzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
     }
    ],
    "primeira_vez": "2026-12-04T17:39:06Z"
@@ -5955,12 +5947,7 @@
    "palavras": [
     "advogado"
    ],
-   "outros_links": [
-    {
-     "fonte": "Gupy (outra vaga igual)",
-     "link": "https://skillconsultoria.gupy.io/job/eyJqb2JJZCI6MTI3MTYwMjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-    }
-   ],
+   "outros_links": [],
    "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
@@ -7373,44 +7360,6 @@
    "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
-   "id": "gupy-12713467",
-   "titulo": "Assistente Jurídico | Consumidor",
-   "empresa": "QCA",
-   "cidade": "João Pessoa",
-   "uf": "PB",
-   "modalidade": "Híbrido",
-   "tipo": "emprego",
-   "subtipo": "Efetivo",
-   "publicada": "2026-10-13",
-   "prazo": "2026-12-12",
-   "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTI3MTM0NjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "assistente jurídico"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
-   "id": "gupy-12720076",
-   "titulo": "Advogado(a) Contratos Júnior | JHSF Malls",
-   "empresa": "JHSF | Holding",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "modalidade": "Presencial",
-   "tipo": "emprego",
-   "subtipo": "Efetivo",
-   "publicada": "2026-10-13",
-   "prazo": "2026-12-12",
-   "link": "https://jhsf.gupy.io/job/eyJqb2JJZCI6MTI3MjAwNzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
    "id": "gupy-12716738",
    "titulo": "Advogado(a) Revisor(a) – Direito Tributário",
    "empresa": "GrupoVillela | Gestão de Carreiras",
@@ -7425,25 +7374,6 @@
    "fonte": "Gupy",
    "palavras": [
     "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
-   "id": "gupy-12718203",
-   "titulo": "Estágio em Direito | Jurídico",
-   "empresa": "Pashal Locadora de Equipamentos",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "modalidade": "Presencial",
-   "tipo": "estagio",
-   "subtipo": "Estágio",
-   "publicada": "2026-10-13",
-   "prazo": "2026-12-12",
-   "link": "https://pashal.gupy.io/job/eyJqb2JJZCI6MTI3MTgyMDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "estágio/trainee em Direito"
    ],
    "outros_links": [],
    "primeira_vez": "2026-12-04T17:39:06Z"
@@ -7923,25 +7853,6 @@
    ],
    "outros_links": [],
    "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
-   "id": "gupy-12621960",
-   "titulo": "Advogado(a) Pleno - Societário e M&A",
-   "empresa": "KLA Advogados",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "modalidade": "Híbrido",
-   "tipo": "emprego",
-   "subtipo": "Associado",
-   "publicada": "2026-09-28",
-   "prazo": "2026-12-12",
-   "link": "https://kla.gupy.io/job/eyJqb2JJZCI6MTI2MjE5NjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-08T21:42:13Z"
   },
   {
    "id": "gupy-12498409",
