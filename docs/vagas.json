@@ -1,10 +1,10 @@
 {
- "atualizado_em": "2026-12-13T01:46:31Z",
+ "atualizado_em": "2026-12-14T01:32:54Z",
  "fontes": [
   {
    "nome": "Gupy",
    "ok": true,
-   "qtd": 501,
+   "qtd": 490,
    "erro": ""
   },
   {
@@ -245,6 +245,44 @@
   }
  ],
  "vagas": [
+  {
+   "id": "gupy-13022420",
+   "titulo": "Hering | Advogado(a) Trabalhista (Blumenau/SC)",
+   "empresa": "Cia. Hering",
+   "cidade": "Blumenau",
+   "uf": "SC",
+   "modalidade": "Híbrido",
+   "tipo": "emprego",
+   "subtipo": "Efetivo",
+   "publicada": "2026-12-13",
+   "prazo": "2027-02-09",
+   "link": "https://ciahering.gupy.io/job/eyJqb2JJZCI6MTMwMjI0MjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+   "fonte": "Gupy",
+   "palavras": [
+    "advogado"
+   ],
+   "outros_links": [],
+   "primeira_vez": "2026-12-14T01:32:54Z"
+  },
+  {
+   "id": "gupy-13022355",
+   "titulo": "Hering | Advogado(a) Cível (Blumenau/SC)",
+   "empresa": "Cia. Hering",
+   "cidade": "Blumenau",
+   "uf": "SC",
+   "modalidade": "Híbrido",
+   "tipo": "emprego",
+   "subtipo": "Efetivo",
+   "publicada": "2026-12-13",
+   "prazo": "2027-02-09",
+   "link": "https://ciahering.gupy.io/job/eyJqb2JJZCI6MTMwMjIzNTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+   "fonte": "Gupy",
+   "palavras": [
+    "advogado"
+   ],
+   "outros_links": [],
+   "primeira_vez": "2026-12-14T01:32:54Z"
+  },
   {
    "id": "gupy-13024582",
    "titulo": "Assistente Jurídico (a) | Consumidor",
@@ -578,10 +616,6 @@
     },
     {
      "fonte": "Gupy (outra vaga igual)",
-     "link": "https://vlmadv.gupy.io/job/eyJqb2JJZCI6MTI4ODEyNTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-    },
-    {
-     "fonte": "Gupy (outra vaga igual)",
      "link": "https://vlmadv.gupy.io/job/eyJqb2JJZCI6MTI4NDM1NzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
     }
    ],
@@ -683,44 +717,6 @@
    "fonte": "Gupy",
    "palavras": [
     "estágio/trainee em Direito"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-12T03:00:39Z"
-  },
-  {
-   "id": "vagascom-2846633",
-   "titulo": "Advogado Jr.",
-   "empresa": "SANTHER - FABRICA DE PAPEL SANTA THEREZINHA",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "modalidade": "Não informada",
-   "tipo": "emprego",
-   "subtipo": "Júnior/Trainee",
-   "publicada": "2026-12-11",
-   "prazo": "",
-   "link": "https://www.vagas.com.br/vagas/v2846633/advogado-jr",
-   "fonte": "Vagas.com.br",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-12T03:00:39Z"
-  },
-  {
-   "id": "vagascom-2844886",
-   "titulo": "Advogado Sênior - Contencioso Corporativo",
-   "empresa": "Norte Energia SA",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "modalidade": "Não informada",
-   "tipo": "emprego",
-   "subtipo": "Sênior",
-   "publicada": "2026-12-11",
-   "prazo": "",
-   "link": "https://www.vagas.com.br/vagas/v2844886/advogado-senior-contencioso-corporativo",
-   "fonte": "Vagas.com.br",
-   "palavras": [
-    "advogado"
    ],
    "outros_links": [],
    "primeira_vez": "2026-12-12T03:00:39Z"
@@ -1464,25 +1460,6 @@
    "publicada": "2026-12-07",
    "prazo": "2027-01-31",
    "link": "https://spdmpais.gupy.io/job/eyJqb2JJZCI6MTI5OTkzNjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "compliance"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-07T23:32:15Z"
-  },
-  {
-   "id": "gupy-12994387",
-   "titulo": "Estágio | Compliance",
-   "empresa": "#QueroSerMercantil",
-   "cidade": "Belo Horizonte",
-   "uf": "MG",
-   "modalidade": "Híbrido",
-   "tipo": "estagio",
-   "subtipo": "Estágio",
-   "publicada": "2026-12-07",
-   "prazo": "2026-12-13",
-   "link": "https://estagiomercantil.gupy.io/job/eyJqb2JJZCI6MTI5OTQzODcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
    "fonte": "Gupy",
    "palavras": [
     "compliance"
@@ -4302,25 +4279,6 @@
    "primeira_vez": "2026-12-12T03:00:39Z"
   },
   {
-   "id": "gupy-12921781",
-   "titulo": "ADVOGADO(A) JUNIOR",
-   "empresa": "SURF TELECOM",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "modalidade": "Presencial",
-   "tipo": "emprego",
-   "subtipo": "Efetivo",
-   "publicada": "2026-11-19",
-   "prazo": "2026-12-13",
-   "link": "https://vagassurftelecom.gupy.io/job/eyJqb2JJZCI6MTI5MjE3ODEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-07T23:32:15Z"
-  },
-  {
    "id": "gupy-12851417",
    "titulo": "[ Programa de Estágio ] Jurídico Banco Comercial",
    "empresa": "Quem somos",
@@ -4768,10 +4726,6 @@
     {
      "fonte": "Gupy (outra vaga igual)",
      "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTI4ODEzNDYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-    },
-    {
-     "fonte": "Gupy (outra vaga igual)",
-     "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTI3MjA0NDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
     }
    ],
    "primeira_vez": "2026-12-04T17:39:06Z"
@@ -5158,44 +5112,6 @@
    "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
-   "id": "gupy-1000019925",
-   "titulo": "Advogado(a) Societário(a)",
-   "empresa": "AURO RUSCHEL ADVOGADOS ASSOCIADOS",
-   "cidade": "Porto Alegre",
-   "uf": "RS",
-   "modalidade": "Presencial",
-   "tipo": "emprego",
-   "subtipo": "PJ",
-   "publicada": "2026-11-13",
-   "prazo": "2026-12-13",
-   "link": "https://vaga-ja.com/vagas/auro-ruschel-advogados-associados/advogadoa-societarioa?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
-   "id": "gupy-1000019921",
-   "titulo": "Advogado(a) Trabalhista Sênior",
-   "empresa": "AURO RUSCHEL ADVOGADOS ASSOCIADOS",
-   "cidade": "Porto Alegre",
-   "uf": "RS",
-   "modalidade": "Presencial",
-   "tipo": "emprego",
-   "subtipo": "PJ",
-   "publicada": "2026-11-13",
-   "prazo": "2026-12-13",
-   "link": "https://vaga-ja.com/vagas/auro-ruschel-advogados-associados/advogadoa-trabalhista-senior?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
    "id": "gupy-12892678",
    "titulo": "Analista de RH - Relações Trabalhistas e Compliance",
    "empresa": "Positivo Tecnologia",
@@ -5226,25 +5142,6 @@
    "publicada": "2026-11-13",
    "prazo": "2027-01-31",
    "link": "https://unidas.gupy.io/job/eyJqb2JJZCI6MTI4ODk4OTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "compliance"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
-   "id": "gupy-12889209",
-   "titulo": "Analista Compliance Técnico PL",
-   "empresa": "Cimed",
-   "cidade": "Pouso Alegre",
-   "uf": "MG",
-   "modalidade": "Presencial",
-   "tipo": "emprego",
-   "subtipo": "Efetivo",
-   "publicada": "2026-11-13",
-   "prazo": "2026-12-13",
-   "link": "https://cimed.gupy.io/job/eyJqb2JJZCI6MTI4ODkyMDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
    "fonte": "Gupy",
    "palavras": [
     "compliance"
@@ -6852,12 +6749,7 @@
    "palavras": [
     "advogado"
    ],
-   "outros_links": [
-    {
-     "fonte": "Gupy (outra vaga igual)",
-     "link": "https://skillconsultoria.gupy.io/job/eyJqb2JJZCI6MTI3MjM4MTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-    }
-   ],
+   "outros_links": [],
    "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
@@ -7034,25 +6926,6 @@
      "link": "https://programaestagiosolvi.gupy.io/job/eyJqb2JJZCI6MTI3NjY3MTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
     }
    ],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
-   "id": "gupy-12726663",
-   "titulo": "Advogado(a) Associado – Contencioso Cível Massificado – Execução de Honorários de Sucumbência",
-   "empresa": "NWADV",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "modalidade": "Remoto",
-   "tipo": "emprego",
-   "subtipo": "Efetivo",
-   "publicada": "2026-10-21",
-   "prazo": "2026-12-13",
-   "link": "https://nwadv.gupy.io/job/eyJqb2JJZCI6MTI3MjY2NjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
    "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
@@ -7303,25 +7176,6 @@
    "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
-   "id": "gupy-12724504",
-   "titulo": "Assistente Jurídico",
-   "empresa": "Bellinati Perez",
-   "cidade": "Curitiba",
-   "uf": "PR",
-   "modalidade": "Presencial",
-   "tipo": "emprego",
-   "subtipo": "Efetivo",
-   "publicada": "2026-10-14",
-   "prazo": "2026-12-13",
-   "link": "https://bellinatiperez.gupy.io/job/eyJqb2JJZCI6MTI3MjQ1MDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "assistente jurídico"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
    "id": "gupy-12725123",
    "titulo": "Advogado(a) - Contencioso Estratégico em  Família e Sucessões.",
    "empresa": "Confidencial",
@@ -7336,25 +7190,6 @@
    "fonte": "Gupy",
    "palavras": [
     "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
-   "id": "gupy-12721840",
-   "titulo": "Analista de Compliance",
-   "empresa": "Powerchina International Group Limited do Brasil",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "modalidade": "Presencial",
-   "tipo": "emprego",
-   "subtipo": "Efetivo",
-   "publicada": "2026-10-14",
-   "prazo": "2026-12-13",
-   "link": "https://powerchina.gupy.io/job/eyJqb2JJZCI6MTI3MjE4NDAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "compliance"
    ],
    "outros_links": [],
    "primeira_vez": "2026-12-04T17:39:06Z"
@@ -7583,26 +7418,6 @@
    "fonte": "Gupy",
    "palavras": [
     "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
-   "id": "gupy-12446316",
-   "titulo": "Advogado(a) Junior_ Atuação: Compliance & Contratos",
-   "empresa": "Nitro",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "modalidade": "Híbrido",
-   "tipo": "emprego",
-   "subtipo": "Efetivo",
-   "publicada": "2026-10-07",
-   "prazo": "2026-12-13",
-   "link": "https://nitro.gupy.io/job/eyJqb2JJZCI6MTI0NDYzMTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "advogado",
-    "compliance"
    ],
    "outros_links": [],
    "primeira_vez": "2026-12-04T17:39:06Z"
@@ -9393,6 +9208,44 @@
    ],
    "outros_links": [],
    "primeira_vez": "2026-12-04T17:39:06Z"
+  },
+  {
+   "id": "vagascom-2846633",
+   "titulo": "Advogado Jr.",
+   "empresa": "SANTHER - FABRICA DE PAPEL SANTA THEREZINHA",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "modalidade": "Não informada",
+   "tipo": "emprego",
+   "subtipo": "Júnior/Trainee",
+   "publicada": "",
+   "prazo": "",
+   "link": "https://www.vagas.com.br/vagas/v2846633/advogado-jr",
+   "fonte": "Vagas.com.br",
+   "palavras": [
+    "advogado"
+   ],
+   "outros_links": [],
+   "primeira_vez": "2026-12-12T03:00:39Z"
+  },
+  {
+   "id": "vagascom-2844886",
+   "titulo": "Advogado Sênior - Contencioso Corporativo",
+   "empresa": "Norte Energia SA",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "modalidade": "Não informada",
+   "tipo": "emprego",
+   "subtipo": "Sênior",
+   "publicada": "",
+   "prazo": "",
+   "link": "https://www.vagas.com.br/vagas/v2844886/advogado-senior-contencioso-corporativo",
+   "fonte": "Vagas.com.br",
+   "palavras": [
+    "advogado"
+   ],
+   "outros_links": [],
+   "primeira_vez": "2026-12-12T03:00:39Z"
   },
   {
    "id": "vagascom-2846572",
