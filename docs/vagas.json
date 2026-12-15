@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-14T01:32:54Z",
+ "atualizado_em": "2026-12-15T07:17:14Z",
  "fontes": [
   {
    "nome": "Gupy",
    "ok": true,
-   "qtd": 490,
+   "qtd": 483,
    "erro": ""
   },
   {
    "nome": "Vagas.com.br",
    "ok": true,
-   "qtd": 31,
+   "qtd": 30,
    "erro": ""
   }
  ],
@@ -246,6 +246,296 @@
  ],
  "vagas": [
   {
+   "id": "gupy-13031081",
+   "titulo": "Assistente Jurídico (a) | Bancário",
+   "empresa": "QCA",
+   "cidade": "João Pessoa",
+   "uf": "PB",
+   "modalidade": "Híbrido",
+   "tipo": "emprego",
+   "subtipo": "Efetivo",
+   "publicada": "2026-12-14",
+   "prazo": "2027-02-12",
+   "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTMwMzEwODEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+   "fonte": "Gupy",
+   "palavras": [
+    "assistente jurídico"
+   ],
+   "outros_links": [
+    {
+     "fonte": "Gupy (outra vaga igual)",
+     "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTMwMjMwMjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+    },
+    {
+     "fonte": "Gupy (outra vaga igual)",
+     "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTI5OTE1MTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+    },
+    {
+     "fonte": "Gupy (outra vaga igual)",
+     "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTI5NjI2NDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+    },
+    {
+     "fonte": "Gupy (outra vaga igual)",
+     "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTI5MjQ2NDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+    },
+    {
+     "fonte": "Gupy (outra vaga igual)",
+     "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTI4OTg5NjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+    }
+   ],
+   "primeira_vez": "2026-12-15T07:17:14Z"
+  },
+  {
+   "id": "gupy-12882708",
+   "titulo": "Assistente Jurídico",
+   "empresa": "Sanchez e Sanchez Sociedade de Advogados",
+   "cidade": "Ribeirão Preto",
+   "uf": "SP",
+   "modalidade": "Presencial",
+   "tipo": "emprego",
+   "subtipo": "Efetivo",
+   "publicada": "2026-12-14",
+   "prazo": "2027-02-28",
+   "link": "https://sanchezadv.gupy.io/job/eyJqb2JJZCI6MTI4ODI3MDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+   "fonte": "Gupy",
+   "palavras": [
+    "assistente jurídico"
+   ],
+   "outros_links": [
+    {
+     "fonte": "Gupy (outra vaga igual)",
+     "link": "https://sanchezadv.gupy.io/job/eyJqb2JJZCI6MTI5NTA3NTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+    },
+    {
+     "fonte": "Gupy (outra vaga igual)",
+     "link": "https://sanchezadv.gupy.io/job/eyJqb2JJZCI6MTI5OTEwNTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+    },
+    {
+     "fonte": "Gupy (outra vaga igual)",
+     "link": "https://sanchezadv.gupy.io/job/eyJqb2JJZCI6MTI5NTAxNzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+    },
+    {
+     "fonte": "Gupy (outra vaga igual)",
+     "link": "https://sanchezadv.gupy.io/job/eyJqb2JJZCI6MTIyNjE5NjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+    }
+   ],
+   "primeira_vez": "2026-12-15T07:17:14Z"
+  },
+  {
+   "id": "gupy-13031361",
+   "titulo": "Advogado(a) Sênior | Contencioso Cível Estratégico | Modelo Presencial",
+   "empresa": "NAUS Recrutamento e Consultoria",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "modalidade": "Presencial",
+   "tipo": "emprego",
+   "subtipo": "Associado",
+   "publicada": "2026-12-14",
+   "prazo": "2027-02-28",
+   "link": "https://nausconsultoria.gupy.io/job/eyJqb2JJZCI6MTMwMzEzNjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+   "fonte": "Gupy",
+   "palavras": [
+    "advogado"
+   ],
+   "outros_links": [],
+   "primeira_vez": "2026-12-15T07:17:14Z"
+  },
+  {
+   "id": "gupy-13031284",
+   "titulo": "Advogado(a) | Securitário",
+   "empresa": "QCA",
+   "cidade": "João Pessoa",
+   "uf": "PB",
+   "modalidade": "Híbrido",
+   "tipo": "emprego",
+   "subtipo": "Efetivo",
+   "publicada": "2026-12-14",
+   "prazo": "2027-02-12",
+   "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTMwMzEyODQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+   "fonte": "Gupy",
+   "palavras": [
+    "advogado"
+   ],
+   "outros_links": [],
+   "primeira_vez": "2026-12-15T07:17:14Z"
+  },
+  {
+   "id": "gupy-12898655",
+   "titulo": "Advogado Pleno",
+   "empresa": "Digio",
+   "cidade": "Barueri",
+   "uf": "SP",
+   "modalidade": "Híbrido",
+   "tipo": "emprego",
+   "subtipo": "Efetivo",
+   "publicada": "2026-12-14",
+   "prazo": "2027-01-26",
+   "link": "https://digio.gupy.io/job/eyJqb2JJZCI6MTI4OTg2NTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+   "fonte": "Gupy",
+   "palavras": [
+    "advogado"
+   ],
+   "outros_links": [],
+   "primeira_vez": "2026-12-15T07:17:14Z"
+  },
+  {
+   "id": "gupy-13029987",
+   "titulo": "Advogado(a) PL",
+   "empresa": "Ipiranga",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "modalidade": "Híbrido",
+   "tipo": "emprego",
+   "subtipo": "Efetivo",
+   "publicada": "2026-12-14",
+   "prazo": "2026-12-27",
+   "link": "https://ipiranga.gupy.io/job/eyJqb2JJZCI6MTMwMjk5ODcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+   "fonte": "Gupy",
+   "palavras": [
+    "advogado"
+   ],
+   "outros_links": [],
+   "primeira_vez": "2026-12-15T07:17:14Z"
+  },
+  {
+   "id": "gupy-13029941",
+   "titulo": "Advogado(a) Sócio(a) de Serviço - Trabalhista",
+   "empresa": "vezzilapolla.legal",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "modalidade": "Híbrido",
+   "tipo": "emprego",
+   "subtipo": "Sócio/parceiro",
+   "publicada": "2026-12-14",
+   "prazo": "2027-01-29",
+   "link": "https://vlmadv.gupy.io/job/eyJqb2JJZCI6MTMwMjk5NDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+   "fonte": "Gupy",
+   "palavras": [
+    "advogado"
+   ],
+   "outros_links": [
+    {
+     "fonte": "Gupy (outra vaga igual)",
+     "link": "https://vlmadv.gupy.io/job/eyJqb2JJZCI6MTMwMTI5MTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+    }
+   ],
+   "primeira_vez": "2026-12-15T07:17:14Z"
+  },
+  {
+   "id": "gupy-12999097",
+   "titulo": "Advogado Júnior - Contratos de Comercialização de Energia",
+   "empresa": "Minerva Foods",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "modalidade": "Presencial",
+   "tipo": "emprego",
+   "subtipo": "Efetivo",
+   "publicada": "2026-12-14",
+   "prazo": "2027-02-05",
+   "link": "https://minervafoods.gupy.io/job/eyJqb2JJZCI6MTI5OTkwOTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+   "fonte": "Gupy",
+   "palavras": [
+    "advogado"
+   ],
+   "outros_links": [],
+   "primeira_vez": "2026-12-15T07:17:14Z"
+  },
+  {
+   "id": "gupy-13026389",
+   "titulo": "ADVOGADO(A) SÊNIOR – DIREITO IMOBILIÁRIO",
+   "empresa": "Confidencial",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "modalidade": "Presencial",
+   "tipo": "emprego",
+   "subtipo": "Efetivo",
+   "publicada": "2026-12-14",
+   "prazo": "2027-02-12",
+   "link": "https://atracaodetalentosconfidencial.gupy.io/job/eyJqb2JJZCI6MTMwMjYzODksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+   "fonte": "Gupy",
+   "palavras": [
+    "advogado"
+   ],
+   "outros_links": [],
+   "primeira_vez": "2026-12-15T07:17:14Z"
+  },
+  {
+   "id": "gupy-12959684",
+   "titulo": "Advogado - Ações Ativas",
+   "empresa": "Reis Advogados",
+   "cidade": "Bebedouro",
+   "uf": "SP",
+   "modalidade": "Híbrido",
+   "tipo": "emprego",
+   "subtipo": "Efetivo",
+   "publicada": "2026-12-14",
+   "prazo": "2027-01-29",
+   "link": "https://reisadvogados.gupy.io/job/eyJqb2JJZCI6MTI5NTk2ODQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+   "fonte": "Gupy",
+   "palavras": [
+    "advogado"
+   ],
+   "outros_links": [],
+   "primeira_vez": "2026-12-15T07:17:14Z"
+  },
+  {
+   "id": "gupy-1000020977",
+   "titulo": "Advogado(a) Pleno(a) – Direito Tributário",
+   "empresa": "GRECO, RODRIGUES, VIZENTIM ADVOGADOS ASSOCIADOS",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "modalidade": "Híbrido",
+   "tipo": "emprego",
+   "subtipo": "Freelancer",
+   "publicada": "2026-12-14",
+   "prazo": "2027-01-13",
+   "link": "https://vaga-ja.com/vagas/greco-rodrigues-vizentim-advogados-associados/advogadoa-plenoa-direito-tributario?jobBoardSource=gupy_portal",
+   "fonte": "Gupy",
+   "palavras": [
+    "advogado"
+   ],
+   "outros_links": [],
+   "primeira_vez": "2026-12-15T07:17:14Z"
+  },
+  {
+   "id": "gupy-1000020963",
+   "titulo": "Advogado(a) Pleno — Direito Creditório e Liquidação de Sentença",
+   "empresa": "COTA REAL",
+   "cidade": "Camboriu",
+   "uf": "SC",
+   "modalidade": "Presencial",
+   "tipo": "emprego",
+   "subtipo": "Efetivo",
+   "publicada": "2026-12-14",
+   "prazo": "2027-01-13",
+   "link": "https://vaga-ja.com/vagas/cota-real/advogadoa-pleno-direito-creditorio-e-liquidacao-de-sentenca?jobBoardSource=gupy_portal",
+   "fonte": "Gupy",
+   "palavras": [
+    "advogado"
+   ],
+   "outros_links": [],
+   "primeira_vez": "2026-12-15T07:17:14Z"
+  },
+  {
+   "id": "gupy-12987919",
+   "titulo": "ANALISTA SÊNIOR DE COMPLIANCE | INVESTIGAÇÕES CORPORATIVAS E FORENSES",
+   "empresa": "Localiza&Co",
+   "cidade": "Belo Horizonte",
+   "uf": "MG",
+   "modalidade": "Híbrido",
+   "tipo": "emprego",
+   "subtipo": "Efetivo",
+   "publicada": "2026-12-14",
+   "prazo": "2027-01-10",
+   "link": "https://localiza.gupy.io/job/eyJqb2JJZCI6MTI5ODc5MTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+   "fonte": "Gupy",
+   "palavras": [
+    "compliance"
+   ],
+   "outros_links": [],
+   "primeira_vez": "2026-12-15T07:17:14Z"
+  },
+  {
    "id": "gupy-13022420",
    "titulo": "Hering | Advogado(a) Trabalhista (Blumenau/SC)",
    "empresa": "Cia. Hering",
@@ -303,78 +593,6 @@
     {
      "fonte": "Gupy (outra vaga igual)",
      "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTIxNDA4NjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-    }
-   ],
-   "primeira_vez": "2026-12-12T03:00:39Z"
-  },
-  {
-   "id": "gupy-12950759",
-   "titulo": "Assistente Jurídico",
-   "empresa": "Sanchez e Sanchez Sociedade de Advogados",
-   "cidade": "Ribeirão Preto",
-   "uf": "SP",
-   "modalidade": "Presencial",
-   "tipo": "emprego",
-   "subtipo": "Efetivo",
-   "publicada": "2026-12-11",
-   "prazo": "2027-02-01",
-   "link": "https://sanchezadv.gupy.io/job/eyJqb2JJZCI6MTI5NTA3NTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "assistente jurídico"
-   ],
-   "outros_links": [
-    {
-     "fonte": "Gupy (outra vaga igual)",
-     "link": "https://sanchezadv.gupy.io/job/eyJqb2JJZCI6MTI5OTEwNTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-    },
-    {
-     "fonte": "Gupy (outra vaga igual)",
-     "link": "https://sanchezadv.gupy.io/job/eyJqb2JJZCI6MTI5NTAxNzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-    },
-    {
-     "fonte": "Gupy (outra vaga igual)",
-     "link": "https://sanchezadv.gupy.io/job/eyJqb2JJZCI6MTIyNjE5NjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-    }
-   ],
-   "primeira_vez": "2026-12-12T03:00:39Z"
-  },
-  {
-   "id": "gupy-13023021",
-   "titulo": "Assistente Jurídico (a) | Bancário",
-   "empresa": "QCA",
-   "cidade": "João Pessoa",
-   "uf": "PB",
-   "modalidade": "Híbrido",
-   "tipo": "emprego",
-   "subtipo": "Efetivo",
-   "publicada": "2026-12-11",
-   "prazo": "2027-02-09",
-   "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTMwMjMwMjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "assistente jurídico"
-   ],
-   "outros_links": [
-    {
-     "fonte": "Gupy (outra vaga igual)",
-     "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTI5OTE1MTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-    },
-    {
-     "fonte": "Gupy (outra vaga igual)",
-     "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTI5NjI2NDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-    },
-    {
-     "fonte": "Gupy (outra vaga igual)",
-     "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTI5MzM3MzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-    },
-    {
-     "fonte": "Gupy (outra vaga igual)",
-     "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTI5MjQ2NDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-    },
-    {
-     "fonte": "Gupy (outra vaga igual)",
-     "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTI4OTg5NjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
     }
    ],
    "primeira_vez": "2026-12-12T03:00:39Z"
@@ -452,12 +670,7 @@
    "palavras": [
     "advogado"
    ],
-   "outros_links": [
-    {
-     "fonte": "Gupy (outra vaga igual)",
-     "link": "https://vlmadv.gupy.io/job/eyJqb2JJZCI6MTI3NzI0NTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-    }
-   ],
+   "outros_links": [],
    "primeira_vez": "2026-12-12T03:00:39Z"
   },
   {
@@ -893,6 +1106,25 @@
    "primeira_vez": "2026-12-11T03:00:45Z"
   },
   {
+   "id": "gupy-13009049",
+   "titulo": "Advogado(a) | Securitário (Estratégico)",
+   "empresa": "QCA",
+   "cidade": "Recife",
+   "uf": "PE",
+   "modalidade": "Híbrido",
+   "tipo": "emprego",
+   "subtipo": "Efetivo",
+   "publicada": "2026-12-09",
+   "prazo": "2027-02-07",
+   "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTMwMDkwNDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+   "fonte": "Gupy",
+   "palavras": [
+    "advogado"
+   ],
+   "outros_links": [],
+   "primeira_vez": "2026-12-15T07:17:14Z"
+  },
+  {
    "id": "gupy-13009455",
    "titulo": "Advogado(a) II - Contratos e Imobiliário",
    "empresa": "Solar Coca-Cola",
@@ -1018,25 +1250,6 @@
    "publicada": "2026-12-09",
    "prazo": "2027-01-23",
    "link": "https://soutocorrea.gupy.io/job/eyJqb2JJZCI6MTI5Mzc2NzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-10T00:32:55Z"
-  },
-  {
-   "id": "gupy-13012914",
-   "titulo": "Advogado(a) Sócio(a) de Serviço - Trabalhista",
-   "empresa": "vezzilapolla.legal",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "modalidade": "Híbrido",
-   "tipo": "emprego",
-   "subtipo": "Sócio/parceiro",
-   "publicada": "2026-12-09",
-   "prazo": "2027-01-08",
-   "link": "https://vlmadv.gupy.io/job/eyJqb2JJZCI6MTMwMTI5MTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
    "fonte": "Gupy",
    "palavras": [
     "advogado"
@@ -1463,6 +1676,44 @@
    "fonte": "Gupy",
    "palavras": [
     "compliance"
+   ],
+   "outros_links": [],
+   "primeira_vez": "2026-12-07T23:32:15Z"
+  },
+  {
+   "id": "vagascom-2846195",
+   "titulo": "Pessoa Advogado(a) | Vaga Exclusiva Pcd",
+   "empresa": "Rio Mais Saneamento",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "modalidade": "Não informada",
+   "tipo": "emprego",
+   "subtipo": "Pleno",
+   "publicada": "2026-12-07",
+   "prazo": "",
+   "link": "https://www.vagas.com.br/vagas/v2846195/pessoa-advogado-a-vaga-exclusiva-pcd",
+   "fonte": "Vagas.com.br",
+   "palavras": [
+    "advogado"
+   ],
+   "outros_links": [],
+   "primeira_vez": "2026-12-07T23:32:15Z"
+  },
+  {
+   "id": "vagascom-2846016",
+   "titulo": "Advogado(a)",
+   "empresa": "Synchro",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "modalidade": "Não informada",
+   "tipo": "emprego",
+   "subtipo": "Júnior/Trainee",
+   "publicada": "2026-12-07",
+   "prazo": "",
+   "link": "https://www.vagas.com.br/vagas/v2846016/advogado-a",
+   "fonte": "Vagas.com.br",
+   "palavras": [
+    "advogado"
    ],
    "outros_links": [],
    "primeira_vez": "2026-12-07T23:32:15Z"
@@ -2313,25 +2564,6 @@
    "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
-   "id": "gupy-12968759",
-   "titulo": "Advogado(a) Pleno",
-   "empresa": "Shoulder",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "modalidade": "Presencial",
-   "tipo": "emprego",
-   "subtipo": "Efetivo",
-   "publicada": "2026-12-01",
-   "prazo": "2026-12-14",
-   "link": "https://shoulder.gupy.io/job/eyJqb2JJZCI6MTI5Njg3NTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
    "id": "gupy-12968852",
    "titulo": "Advogado(a) Júnior - Contencioso em Saúde Suplementar",
    "empresa": "Villemor Amaral Advogados",
@@ -2504,7 +2736,7 @@
   },
   {
    "id": "gupy-12891105",
-   "titulo": "#AProximaGeracao - Estágio - Direito Ambiental",
+   "titulo": "#AProximaGeracao | Estágio - Direito Ambiental",
    "empresa": "Quero ser #APróximaGeração Machado Meyer",
    "cidade": "São Paulo",
    "uf": "SP",
@@ -2774,25 +3006,6 @@
    "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
-   "id": "gupy-12956598",
-   "titulo": "Pessoa Advogada Pleno | Distribuição e Afiliadas - Vaga exclusiva para pessoas negras ✊🏾",
-   "empresa": "Globo",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "modalidade": "Híbrido",
-   "tipo": "emprego",
-   "subtipo": "Efetivo",
-   "publicada": "2026-11-30",
-   "prazo": "2026-12-14",
-   "link": "https://globo.gupy.io/job/eyJqb2JJZCI6MTI5NTY1OTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
    "id": "gupy-12959379",
    "titulo": "Advogado(a) Júnior | Contencioso Bancário",
    "empresa": "PG Advogados",
@@ -2861,25 +3074,6 @@
    "publicada": "2026-11-30",
    "prazo": "2027-01-29",
    "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTI5NjE5NzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "estágio/trainee em Direito"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
-   "id": "gupy-12946252",
-   "titulo": "Estágio em Direito | Contencioso | São Paulo",
-   "empresa": "Tegra Incorporadora",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "modalidade": "Presencial",
-   "tipo": "estagio",
-   "subtipo": "Estágio",
-   "publicada": "2026-11-30",
-   "prazo": "2026-12-14",
-   "link": "https://tegraincorporadora.gupy.io/job/eyJqb2JJZCI6MTI5NDYyNTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
    "fonte": "Gupy",
    "palavras": [
     "estágio/trainee em Direito"
@@ -3075,25 +3269,6 @@
    "publicada": "2026-11-27",
    "prazo": "2027-01-26",
    "link": "https://deciofreireadv.gupy.io/job/eyJqb2JJZCI6MTI5NTQ0MjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
-   "id": "gupy-12926251",
-   "titulo": "ADVOGADO PL -  Contratos e Consultivo",
-   "empresa": "JSL",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "modalidade": "Presencial",
-   "tipo": "emprego",
-   "subtipo": "Efetivo",
-   "publicada": "2026-11-27",
-   "prazo": "2026-12-14",
-   "link": "https://jsl.gupy.io/job/eyJqb2JJZCI6MTI5MjYyNTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
    "fonte": "Gupy",
    "palavras": [
     "advogado"
@@ -3397,34 +3572,6 @@
    "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
-   "id": "gupy-12938099",
-   "titulo": "Advogado(a) Trabalhista",
-   "empresa": "Fragata e Antunes Advogados",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "modalidade": "Híbrido",
-   "tipo": "emprego",
-   "subtipo": "Associado",
-   "publicada": "2026-11-26",
-   "prazo": "2027-01-23",
-   "link": "https://fragataeantunes.gupy.io/job/eyJqb2JJZCI6MTI5MzgwOTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [
-    {
-     "fonte": "Gupy (outra vaga igual)",
-     "link": "https://fragataeantunes.gupy.io/job/eyJqb2JJZCI6MTI5MjA3NTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-    },
-    {
-     "fonte": "Gupy (outra vaga igual)",
-     "link": "https://fragataeantunes.gupy.io/job/eyJqb2JJZCI6MTI3ODkxNDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-    }
-   ],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
    "id": "gupy-12950307",
    "titulo": "Advogado Pleno",
    "empresa": "Grupo Panvel",
@@ -3666,25 +3813,6 @@
    "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
-   "id": "gupy-12943950",
-   "titulo": "Advogado(a) Junior Contencioso Cível e Direito Digital",
-   "empresa": "LBCA - Lee, Brock, Camargo Advogados",
-   "cidade": "",
-   "uf": "",
-   "modalidade": "Remoto",
-   "tipo": "emprego",
-   "subtipo": "Efetivo",
-   "publicada": "2026-11-25",
-   "prazo": "2026-12-14",
-   "link": "https://lbca.gupy.io/job/eyJqb2JJZCI6MTI5NDM5NTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
    "id": "gupy-12942452",
    "titulo": "Advogado Cível - Recuperação de Crédito",
    "empresa": "Faça parte do Time CMMM.",
@@ -3818,25 +3946,6 @@
    "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
-   "id": "gupy-12943976",
-   "titulo": "Estágio em Direito - Cível",
-   "empresa": "Faça parte do Time CMMM.",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "modalidade": "Presencial",
-   "tipo": "estagio",
-   "subtipo": "Estágio",
-   "publicada": "2026-11-25",
-   "prazo": "2026-12-14",
-   "link": "https://cmmm.gupy.io/job/eyJqb2JJZCI6MTI5NDM5NzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "estágio/trainee em Direito"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
    "id": "gupy-12943027",
    "titulo": "Estágio Jurídico | Contencioso Cível",
    "empresa": "Dannemann",
@@ -3856,23 +3965,28 @@
    "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
-   "id": "gupy-12942402",
-   "titulo": "Pessoa Estagiária - Jurídica (Vaga Afirmativa para pessoas Pretas e Pardas) [Morumbi/SP] (CÓPIA)",
-   "empresa": "Grupo L'Occitane",
+   "id": "gupy-12920755",
+   "titulo": "Advogado(a) Trabalhista",
+   "empresa": "Fragata e Antunes Advogados",
    "cidade": "São Paulo",
    "uf": "SP",
    "modalidade": "Híbrido",
-   "tipo": "estagio",
-   "subtipo": "Estágio",
-   "publicada": "2026-11-25",
-   "prazo": "2027-01-24",
-   "link": "https://sejaloccitane.gupy.io/job/eyJqb2JJZCI6MTI5NDI0MDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+   "tipo": "emprego",
+   "subtipo": "Associado",
+   "publicada": "2026-11-24",
+   "prazo": "2027-01-18",
+   "link": "https://fragataeantunes.gupy.io/job/eyJqb2JJZCI6MTI5MjA3NTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
    "fonte": "Gupy",
    "palavras": [
-    "estágio/trainee em Direito"
+    "advogado"
    ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
+   "outros_links": [
+    {
+     "fonte": "Gupy (outra vaga igual)",
+     "link": "https://fragataeantunes.gupy.io/job/eyJqb2JJZCI6MTI3ODkxNDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+    }
+   ],
+   "primeira_vez": "2026-12-15T07:17:14Z"
   },
   {
    "id": "gupy-12939981",
@@ -3899,7 +4013,7 @@
    "empresa": "Qualicorp",
    "cidade": "São Paulo",
    "uf": "SP",
-   "modalidade": "Presencial",
+   "modalidade": "Híbrido",
    "tipo": "emprego",
    "subtipo": "Efetivo",
    "publicada": "2026-11-24",
@@ -4119,25 +4233,6 @@
    "publicada": "2026-11-23",
    "prazo": "2027-01-31",
    "link": "https://cvccorp.gupy.io/job/eyJqb2JJZCI6MTI4NzU1MTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
-   "id": "gupy-12927301",
-   "titulo": "Advogado(a) Pleno/Sênior Contencioso Cível e Direito Digital",
-   "empresa": "LBCA - Lee, Brock, Camargo Advogados",
-   "cidade": "",
-   "uf": "",
-   "modalidade": "Remoto",
-   "tipo": "emprego",
-   "subtipo": "Efetivo",
-   "publicada": "2026-11-23",
-   "prazo": "2026-12-14",
-   "link": "https://lbca.gupy.io/job/eyJqb2JJZCI6MTI5MjczMDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
    "fonte": "Gupy",
    "palavras": [
     "advogado"
@@ -4371,25 +4466,6 @@
    "publicada": "2026-11-19",
    "prazo": "2027-01-18",
    "link": "https://soutocorrea.gupy.io/job/eyJqb2JJZCI6MTI5MjQwOTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
-   "id": "gupy-12922010",
-   "titulo": "Advogado(a) - Foco em Recuperação Extrajudicial - Regional Minas Gerais",
-   "empresa": "Montreal | Tecnologia e Inovação",
-   "cidade": "Belo Horizonte",
-   "uf": "MG",
-   "modalidade": "Híbrido",
-   "tipo": "emprego",
-   "subtipo": "Efetivo",
-   "publicada": "2026-11-19",
-   "prazo": "2026-12-14",
-   "link": "https://montreal.gupy.io/job/eyJqb2JJZCI6MTI5MjIwMTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
    "fonte": "Gupy",
    "palavras": [
     "advogado"
@@ -4731,44 +4807,6 @@
    "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
-   "id": "gupy-12785011",
-   "titulo": "ADVOGADO(A) JR. - NITERÓI",
-   "empresa": "Leve Saúde",
-   "cidade": "Niterói",
-   "uf": "RJ",
-   "modalidade": "Presencial",
-   "tipo": "emprego",
-   "subtipo": "Efetivo",
-   "publicada": "2026-11-17",
-   "prazo": "2026-12-31",
-   "link": "https://levesaude.gupy.io/job/eyJqb2JJZCI6MTI3ODUwMTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
-   "id": "gupy-12851813",
-   "titulo": "Advogado(a) Contencioso Pleno",
-   "empresa": "Echoenergia",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "modalidade": "Híbrido",
-   "tipo": "emprego",
-   "subtipo": "Efetivo",
-   "publicada": "2026-11-17",
-   "prazo": "2027-01-05",
-   "link": "https://echo.gupy.io/job/eyJqb2JJZCI6MTI4NTE4MTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
    "id": "gupy-12903227",
    "titulo": "BANCO DE TALENTOS - ADVOGADO NPJ  - ESTÁCIO JUAZEIRO DO NORTE",
    "empresa": "Estácio",
@@ -4799,25 +4837,6 @@
    "publicada": "2026-11-17",
    "prazo": "2027-01-15",
    "link": "https://autoglassadministrativo.gupy.io/job/eyJqb2JJZCI6MTI4OTk5NzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "compliance"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
-   "id": "gupy-12902392",
-   "titulo": "Analista de Compliance Pleno - 100% Presencial",
-   "empresa": "J&F Investimentos",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "modalidade": "Presencial",
-   "tipo": "emprego",
-   "subtipo": "Efetivo",
-   "publicada": "2026-11-17",
-   "prazo": "2027-01-16",
-   "link": "https://j-f.gupy.io/job/eyJqb2JJZCI6MTI5MDIzOTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
    "fonte": "Gupy",
    "palavras": [
     "compliance"
@@ -5169,25 +5188,6 @@
    "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
-   "id": "vagascom-2843243",
-   "titulo": "Advogado Imobiliário",
-   "empresa": "Confidencial",
-   "cidade": "Belo Horizonte",
-   "uf": "MG",
-   "modalidade": "Não informada",
-   "tipo": "emprego",
-   "subtipo": "Pleno",
-   "publicada": "2026-11-13",
-   "prazo": "",
-   "link": "https://www.vagas.com.br/vagas/v2843243/advogado-imobiliario",
-   "fonte": "Vagas.com.br",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
    "id": "gupy-12873283",
    "titulo": "Advogada (o) Pleno - Contencioso Tributário e Previdenciário",
    "empresa": "Dexco",
@@ -5283,25 +5283,6 @@
    "primeira_vez": "2026-12-10T00:32:55Z"
   },
   {
-   "id": "gupy-12873679",
-   "titulo": "Advogado Pleno - Consultivo Tributário",
-   "empresa": "Faça parte do time Vieira Rezende Advogados!",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "modalidade": "Híbrido",
-   "tipo": "emprego",
-   "subtipo": "Associado",
-   "publicada": "2026-11-11",
-   "prazo": "2027-01-10",
-   "link": "https://vieirarezendeadv.gupy.io/job/eyJqb2JJZCI6MTI4NzM2NzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
    "id": "gupy-12862437",
    "titulo": "Advogado Pleno - Imobiliário",
    "empresa": "Faça parte do nosso time",
@@ -5313,25 +5294,6 @@
    "publicada": "2026-11-11",
    "prazo": "2027-01-09",
    "link": "https://vagasbrasil26.gupy.io/job/eyJqb2JJZCI6MTI4NjI0MzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
-   "id": "gupy-12871009",
-   "titulo": "Advogado(a) Sênior Especialista em Direito Cível",
-   "empresa": "LBCA - Lee, Brock, Camargo Advogados",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "modalidade": "Híbrido",
-   "tipo": "emprego",
-   "subtipo": "Sócio/parceiro",
-   "publicada": "2026-11-11",
-   "prazo": "2026-12-14",
-   "link": "https://lbca.gupy.io/job/eyJqb2JJZCI6MTI4NzEwMDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
    "fonte": "Gupy",
    "palavras": [
     "advogado"
@@ -5551,10 +5513,6 @@
     "advogado"
    ],
    "outros_links": [
-    {
-     "fonte": "Gupy (outra vaga igual)",
-     "link": "https://bichara-advogados.gupy.io/job/eyJqb2JJZCI6MTI3MzQzNjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-    },
     {
      "fonte": "Gupy (outra vaga igual)",
      "link": "https://bichara-advogados.gupy.io/job/eyJqb2JJZCI6MTI3Mzc1OTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
@@ -6595,6 +6553,25 @@
    "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
+   "id": "gupy-12784158",
+   "titulo": "ADVOGADO PLENO - Foco em Concessões Públicas",
+   "empresa": "CS INFRA",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "modalidade": "Presencial",
+   "tipo": "emprego",
+   "subtipo": "PJ",
+   "publicada": "2026-10-26",
+   "prazo": "2027-01-14",
+   "link": "https://csinfra.gupy.io/job/eyJqb2JJZCI6MTI3ODQxNTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+   "fonte": "Gupy",
+   "palavras": [
+    "advogado"
+   ],
+   "outros_links": [],
+   "primeira_vez": "2026-12-15T07:17:14Z"
+  },
+  {
    "id": "vagascom-2840962",
    "titulo": "Advogado de Marcas",
    "empresa": "Kasznar Leonardos",
@@ -6753,25 +6730,6 @@
    "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
-   "id": "gupy-12777761",
-   "titulo": "ADVOGADO JR IV/ PLENO I",
-   "empresa": "Aramis",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "modalidade": "Híbrido",
-   "tipo": "emprego",
-   "subtipo": "Efetivo",
-   "publicada": "2026-10-23",
-   "prazo": "2026-12-22",
-   "link": "https://aramis.gupy.io/job/eyJqb2JJZCI6MTI3Nzc3NjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
    "id": "gupy-12774432",
    "titulo": "Advogado(a) Sênior | Jurídico Corporativo",
    "empresa": "Ibitu Energia",
@@ -6824,25 +6782,6 @@
    "fonte": "Gupy",
    "palavras": [
     "assistente jurídico"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
-   "id": "gupy-12770258",
-   "titulo": "Advogado Controller",
-   "empresa": "GVC SOLUÇÕES EM COBRANÇA",
-   "cidade": "São José do Rio Preto",
-   "uf": "SP",
-   "modalidade": "Presencial",
-   "tipo": "emprego",
-   "subtipo": "Efetivo",
-   "publicada": "2026-10-22",
-   "prazo": "2026-12-31",
-   "link": "https://gvcsolucoes.gupy.io/job/eyJqb2JJZCI6MTI3NzAyNTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "advogado"
    ],
    "outros_links": [],
    "primeira_vez": "2026-12-04T17:39:06Z"
@@ -6986,44 +6925,6 @@
    "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
-   "id": "gupy-12755977",
-   "titulo": "Advogado(a)",
-   "empresa": "Grupo Mendes",
-   "cidade": "Santos",
-   "uf": "SP",
-   "modalidade": "Presencial",
-   "tipo": "emprego",
-   "subtipo": "PJ",
-   "publicada": "2026-10-20",
-   "prazo": "2027-01-31",
-   "link": "https://grupomendes.gupy.io/job/eyJqb2JJZCI6MTI3NTU5NzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
-   "id": "gupy-12715697",
-   "titulo": "Advogado",
-   "empresa": "Reis Advogados",
-   "cidade": "Bebedouro",
-   "uf": "SP",
-   "modalidade": "Híbrido",
-   "tipo": "emprego",
-   "subtipo": "Efetivo",
-   "publicada": "2026-10-20",
-   "prazo": "2026-12-31",
-   "link": "https://reisadvogados.gupy.io/job/eyJqb2JJZCI6MTI3MTU2OTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
    "id": "gupy-12747593",
    "titulo": "Advogado Júnior | Negociação e Acordos Judiciais - Híbrido",
    "empresa": "Skill Consultoria Empresarial",
@@ -7035,44 +6936,6 @@
    "publicada": "2026-10-19",
    "prazo": "2026-12-18",
    "link": "https://skillconsultoria.gupy.io/job/eyJqb2JJZCI6MTI3NDc1OTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
-   "id": "gupy-12740377",
-   "titulo": "Advogado(a) – Cumprimento de Decisões Judiciais | TEA",
-   "empresa": "Almeida Santos Advogados",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "modalidade": "Híbrido",
-   "tipo": "emprego",
-   "subtipo": "Associado",
-   "publicada": "2026-10-16",
-   "prazo": "2026-12-14",
-   "link": "https://almeidasantos.gupy.io/job/eyJqb2JJZCI6MTI3NDAzNzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-07T23:32:15Z"
-  },
-  {
-   "id": "gupy-12740653",
-   "titulo": "Advogado(a) Júnior - Contencioso & Arbitragem",
-   "empresa": "Faça parte do time Vieira Rezende Advogados!",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "modalidade": "Híbrido",
-   "tipo": "emprego",
-   "subtipo": "Associado",
-   "publicada": "2026-10-16",
-   "prazo": "2026-12-15",
-   "link": "https://vieirarezendeadv.gupy.io/job/eyJqb2JJZCI6MTI3NDA2NTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
    "fonte": "Gupy",
    "palavras": [
     "advogado"
@@ -7176,6 +7039,25 @@
    "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
+   "id": "vagascom-2830944",
+   "titulo": "Advogado(a) Contratual & Societário",
+   "empresa": "Confidencial",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "modalidade": "Não informada",
+   "tipo": "emprego",
+   "subtipo": "Pleno",
+   "publicada": "2026-10-14",
+   "prazo": "",
+   "link": "https://www.vagas.com.br/vagas/v2830944/advogado-a-contratual-societario",
+   "fonte": "Vagas.com.br",
+   "palavras": [
+    "advogado"
+   ],
+   "outros_links": [],
+   "primeira_vez": "2026-12-15T07:17:14Z"
+  },
+  {
    "id": "gupy-12725123",
    "titulo": "Advogado(a) - Contencioso Estratégico em  Família e Sucessões.",
    "empresa": "Confidencial",
@@ -7187,25 +7069,6 @@
    "publicada": "2026-10-14",
    "prazo": "2027-01-18",
    "link": "https://juridico.gupy.io/job/eyJqb2JJZCI6MTI3MjUxMjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
-   "id": "gupy-12716738",
-   "titulo": "Advogado(a) Revisor(a) – Direito Tributário",
-   "empresa": "GrupoVillela | Gestão de Carreiras",
-   "cidade": "Porto Alegre",
-   "uf": "RS",
-   "modalidade": "Presencial",
-   "tipo": "emprego",
-   "subtipo": "PJ",
-   "publicada": "2026-10-13",
-   "prazo": "2026-12-14",
-   "link": "https://villelabrasilbank.gupy.io/job/eyJqb2JJZCI6MTI3MTY3MzgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
    "fonte": "Gupy",
    "palavras": [
     "advogado"
@@ -7231,6 +7094,25 @@
    ],
    "outros_links": [],
    "primeira_vez": "2026-12-04T17:39:06Z"
+  },
+  {
+   "id": "gupy-12706632",
+   "titulo": "Pessoa Especialista em Compliance",
+   "empresa": "credsystem",
+   "cidade": "Barueri",
+   "uf": "SP",
+   "modalidade": "Híbrido",
+   "tipo": "emprego",
+   "subtipo": "Efetivo",
+   "publicada": "2026-10-09",
+   "prazo": "2027-01-31",
+   "link": "https://credsystem.gupy.io/job/eyJqb2JJZCI6MTI3MDY2MzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+   "fonte": "Gupy",
+   "palavras": [
+    "compliance"
+   ],
+   "outros_links": [],
+   "primeira_vez": "2026-12-15T07:17:14Z"
   },
   {
    "id": "gupy-12484595",
@@ -7269,6 +7151,25 @@
    ],
    "outros_links": [],
    "primeira_vez": "2026-12-04T17:39:06Z"
+  },
+  {
+   "id": "gupy-12699857",
+   "titulo": "Advogado(a) | Estratégico Cível",
+   "empresa": "QCA",
+   "cidade": "Recife",
+   "uf": "PE",
+   "modalidade": "Híbrido",
+   "tipo": "emprego",
+   "subtipo": "Associado",
+   "publicada": "2026-10-08",
+   "prazo": "2026-12-31",
+   "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTI2OTk4NTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+   "fonte": "Gupy",
+   "palavras": [
+    "advogado"
+   ],
+   "outros_links": [],
+   "primeira_vez": "2026-12-15T07:17:14Z"
   },
   {
    "id": "gupy-12699040",
@@ -7632,25 +7533,6 @@
    "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
-   "id": "gupy-12632504",
-   "titulo": "Advogado(a) | Estratégico Cível",
-   "empresa": "QCA",
-   "cidade": "Recife",
-   "uf": "PE",
-   "modalidade": "Híbrido",
-   "tipo": "emprego",
-   "subtipo": "Associado",
-   "publicada": "2026-09-29",
-   "prazo": "2026-12-20",
-   "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTI2MzI1MDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-12T03:00:39Z"
-  },
-  {
    "id": "gupy-12577626",
    "titulo": "Analista de Compliance Sr - JBS",
    "empresa": "JBS",
@@ -7765,6 +7647,25 @@
    "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
+   "id": "gupy-12524347",
+   "titulo": "Analista de Compliance Jr - Matriz Cuiabá",
+   "empresa": "Scheffer oficial",
+   "cidade": "Cuiabá",
+   "uf": "MT",
+   "modalidade": "Presencial",
+   "tipo": "emprego",
+   "subtipo": "Efetivo",
+   "publicada": "2026-09-18",
+   "prazo": "2027-01-29",
+   "link": "https://scheffer.gupy.io/job/eyJqb2JJZCI6MTI1MjQzNDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+   "fonte": "Gupy",
+   "palavras": [
+    "compliance"
+   ],
+   "outros_links": [],
+   "primeira_vez": "2026-12-15T07:17:14Z"
+  },
+  {
    "id": "gupy-12480529",
    "titulo": "ADVOGADO PL- Privacidade & Proteção de Dados",
    "empresa": "Stefanini Group",
@@ -7860,6 +7761,25 @@
    "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
+   "id": "gupy-12498811",
+   "titulo": "Advogado/ Advogada Corporativo Sênior",
+   "empresa": "ComBio",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "modalidade": "Híbrido",
+   "tipo": "emprego",
+   "subtipo": "Efetivo",
+   "publicada": "2026-09-15",
+   "prazo": "2027-01-30",
+   "link": "https://combioenergia.gupy.io/job/eyJqb2JJZCI6MTI0OTg4MTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+   "fonte": "Gupy",
+   "palavras": [
+    "advogado"
+   ],
+   "outros_links": [],
+   "primeira_vez": "2026-12-15T07:17:14Z"
+  },
+  {
    "id": "gupy-12494706",
    "titulo": "Advogado Júnior - Direito Bancário",
    "empresa": "Vigna Advogados Associados",
@@ -7907,7 +7827,7 @@
    "tipo": "emprego",
    "subtipo": "Efetivo",
    "publicada": "2026-09-08",
-   "prazo": "2026-12-14",
+   "prazo": "2027-01-14",
    "link": "https://simpar.gupy.io/job/eyJqb2JJZCI6MTIzODk2MDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
    "fonte": "Gupy",
    "palavras": [
@@ -8317,6 +8237,25 @@
    "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
+   "id": "gupy-11541284",
+   "titulo": "Advogado(a) Sênior - Contratos",
+   "empresa": "Clicksign",
+   "cidade": "",
+   "uf": "",
+   "modalidade": "Remoto",
+   "tipo": "emprego",
+   "subtipo": "Efetivo",
+   "publicada": "2026-06-24",
+   "prazo": "2027-01-31",
+   "link": "https://clicksign.gupy.io/job/eyJqb2JJZCI6MTE1NDEyODQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+   "fonte": "Gupy",
+   "palavras": [
+    "advogado"
+   ],
+   "outros_links": [],
+   "primeira_vez": "2026-12-15T07:17:14Z"
+  },
+  {
    "id": "gupy-11541198",
    "titulo": "Advogado(a) Pleno(a) | Trabalhista | Escritório de Advocacia | SP",
    "empresa": "NAUS Recrutamento e Consultoria",
@@ -8350,25 +8289,6 @@
    "fonte": "Gupy",
    "palavras": [
     "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
-   "id": "gupy-11474355",
-   "titulo": "ANALISTA DE COMPRAS, QUALIDADE E COMPLIANCE DE INSUMOS METALICOS",
-   "empresa": "Simec Cariacica",
-   "cidade": "Cariacica",
-   "uf": "ES",
-   "modalidade": "Presencial",
-   "tipo": "emprego",
-   "subtipo": "Efetivo",
-   "publicada": "2026-06-11",
-   "prazo": "2026-12-22",
-   "link": "https://gruposimec.gupy.io/job/eyJqb2JJZCI6MTE0NzQzNTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "compliance"
    ],
    "outros_links": [],
    "primeira_vez": "2026-12-04T17:39:06Z"
@@ -9210,25 +9130,6 @@
    "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
-   "id": "vagascom-2846633",
-   "titulo": "Advogado Jr.",
-   "empresa": "SANTHER - FABRICA DE PAPEL SANTA THEREZINHA",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "modalidade": "Não informada",
-   "tipo": "emprego",
-   "subtipo": "Júnior/Trainee",
-   "publicada": "",
-   "prazo": "",
-   "link": "https://www.vagas.com.br/vagas/v2846633/advogado-jr",
-   "fonte": "Vagas.com.br",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-12T03:00:39Z"
-  },
-  {
    "id": "vagascom-2844886",
    "titulo": "Advogado Sênior - Contencioso Corporativo",
    "empresa": "Norte Energia SA",
@@ -9240,6 +9141,25 @@
    "publicada": "",
    "prazo": "",
    "link": "https://www.vagas.com.br/vagas/v2844886/advogado-senior-contencioso-corporativo",
+   "fonte": "Vagas.com.br",
+   "palavras": [
+    "advogado"
+   ],
+   "outros_links": [],
+   "primeira_vez": "2026-12-12T03:00:39Z"
+  },
+  {
+   "id": "vagascom-2846633",
+   "titulo": "Advogado Jr.",
+   "empresa": "SANTHER - FABRICA DE PAPEL SANTA THEREZINHA",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "modalidade": "Não informada",
+   "tipo": "emprego",
+   "subtipo": "Júnior/Trainee",
+   "publicada": "",
+   "prazo": "",
+   "link": "https://www.vagas.com.br/vagas/v2846633/advogado-jr",
    "fonte": "Vagas.com.br",
    "palavras": [
     "advogado"
@@ -9265,63 +9185,6 @@
    ],
    "outros_links": [],
    "primeira_vez": "2026-12-11T03:00:45Z"
-  },
-  {
-   "id": "vagascom-2846195",
-   "titulo": "Pessoa Advogado(a) | Vaga Exclusiva Pcd",
-   "empresa": "Rio Mais Saneamento",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "modalidade": "Não informada",
-   "tipo": "emprego",
-   "subtipo": "Pleno",
-   "publicada": "",
-   "prazo": "",
-   "link": "https://www.vagas.com.br/vagas/v2846195/pessoa-advogado-a-vaga-exclusiva-pcd",
-   "fonte": "Vagas.com.br",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-07T23:32:15Z"
-  },
-  {
-   "id": "vagascom-2846016",
-   "titulo": "Advogado(a)",
-   "empresa": "Synchro",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "modalidade": "Não informada",
-   "tipo": "emprego",
-   "subtipo": "Júnior/Trainee",
-   "publicada": "",
-   "prazo": "",
-   "link": "https://www.vagas.com.br/vagas/v2846016/advogado-a",
-   "fonte": "Vagas.com.br",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-07T23:32:15Z"
-  },
-  {
-   "id": "vagascom-2846005",
-   "titulo": "Analista de Compliance Pleno",
-   "empresa": "MetrôRio",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "modalidade": "Não informada",
-   "tipo": "emprego",
-   "subtipo": "Pleno",
-   "publicada": "",
-   "prazo": "",
-   "link": "https://www.vagas.com.br/vagas/v2846005/analista-de-compliance-pleno",
-   "fonte": "Vagas.com.br",
-   "palavras": [
-    "compliance"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-07T23:32:15Z"
   }
  ]
 }
