@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-17T01:41:45Z",
+ "atualizado_em": "2026-12-17T16:14:38Z",
  "fontes": [
   {
    "nome": "Gupy",
    "ok": true,
-   "qtd": 482,
+   "qtd": 488,
    "erro": ""
   },
   {
    "nome": "Vagas.com.br",
    "ok": true,
-   "qtd": 31,
+   "qtd": 28,
    "erro": ""
   }
  ],
@@ -246,6 +246,102 @@
  ],
  "vagas": [
   {
+   "id": "gupy-13007530",
+   "titulo": "Advogado Pleno (Societário)",
+   "empresa": "Grupo MAG",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "modalidade": "Híbrido",
+   "tipo": "emprego",
+   "subtipo": "Efetivo",
+   "publicada": "2026-12-17",
+   "prazo": "2027-01-04",
+   "link": "https://grupomag.gupy.io/job/eyJqb2JJZCI6MTMwMDc1MzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+   "fonte": "Gupy",
+   "palavras": [
+    "advogado"
+   ],
+   "outros_links": [],
+   "primeira_vez": "2026-12-17T16:14:38Z"
+  },
+  {
+   "id": "gupy-13046049",
+   "titulo": "Advogado(a) Júnior - Contencioso Ativo | Automóvel.",
+   "empresa": "Almeida Santos Advogados",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "modalidade": "Híbrido",
+   "tipo": "emprego",
+   "subtipo": "Associado",
+   "publicada": "2026-12-17",
+   "prazo": "2027-01-04",
+   "link": "https://almeidasantos.gupy.io/job/eyJqb2JJZCI6MTMwNDYwNDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+   "fonte": "Gupy",
+   "palavras": [
+    "advogado"
+   ],
+   "outros_links": [],
+   "primeira_vez": "2026-12-17T16:14:38Z"
+  },
+  {
+   "id": "gupy-13042546",
+   "titulo": "Advogado(a) Sênior – Compliance e Governança Corporativa",
+   "empresa": "Rumo Logística",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "modalidade": "Híbrido",
+   "tipo": "emprego",
+   "subtipo": "Efetivo",
+   "publicada": "2026-12-17",
+   "prazo": "2026-12-25",
+   "link": "https://rumolog.gupy.io/job/eyJqb2JJZCI6MTMwNDI1NDYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+   "fonte": "Gupy",
+   "palavras": [
+    "advogado",
+    "compliance"
+   ],
+   "outros_links": [],
+   "primeira_vez": "2026-12-17T16:14:38Z"
+  },
+  {
+   "id": "gupy-13045740",
+   "titulo": "Analista de Auditoria/Compliance",
+   "empresa": "Contajá Contabilidade Online",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "modalidade": "Presencial",
+   "tipo": "emprego",
+   "subtipo": "Efetivo",
+   "publicada": "2026-12-17",
+   "prazo": "2027-01-31",
+   "link": "https://trabalhenacontaja.gupy.io/job/eyJqb2JJZCI6MTMwNDU3NDAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+   "fonte": "Gupy",
+   "palavras": [
+    "compliance"
+   ],
+   "outros_links": [],
+   "primeira_vez": "2026-12-17T16:14:38Z"
+  },
+  {
+   "id": "gupy-13046858",
+   "titulo": "Estágio Superior - Direito",
+   "empresa": "Camed Saúde",
+   "cidade": "Fortaleza",
+   "uf": "CE",
+   "modalidade": "Presencial",
+   "tipo": "estagio",
+   "subtipo": "Estágio",
+   "publicada": "2026-12-17",
+   "prazo": "2027-02-15",
+   "link": "https://camed.gupy.io/job/eyJqb2JJZCI6MTMwNDY4NTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+   "fonte": "Gupy",
+   "palavras": [
+    "estágio/trainee em Direito"
+   ],
+   "outros_links": [],
+   "primeira_vez": "2026-12-17T16:14:38Z"
+  },
+  {
    "id": "gupy-13041140",
    "titulo": "Assistente Jurídico",
    "empresa": "Stefanini Group",
@@ -285,7 +381,7 @@
   },
   {
    "id": "gupy-13007162",
-   "titulo": "Analista Compliance Sênior",
+   "titulo": "Analista Compliance Sênior | Regulatórios",
    "empresa": "Núclea",
    "cidade": "São Paulo",
    "uf": "SP",
@@ -295,30 +391,6 @@
    "publicada": "2026-12-16",
    "prazo": "2027-02-06",
    "link": "https://nuclea.gupy.io/job/eyJqb2JJZCI6MTMwMDcxNjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "compliance"
-   ],
-   "outros_links": [
-    {
-     "fonte": "Gupy (outra vaga igual)",
-     "link": "https://nuclea.gupy.io/job/eyJqb2JJZCI6MTI4NTM2MzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-    }
-   ],
-   "primeira_vez": "2026-12-17T01:41:45Z"
-  },
-  {
-   "id": "gupy-13043656",
-   "titulo": "Analista de Auditoria/Compliance",
-   "empresa": "Contajá Contabilidade Online",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "modalidade": "Híbrido",
-   "tipo": "emprego",
-   "subtipo": "Efetivo",
-   "publicada": "2026-12-16",
-   "prazo": "2027-01-31",
-   "link": "https://trabalhenacontaja.gupy.io/job/eyJqb2JJZCI6MTMwNDM2NTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
    "fonte": "Gupy",
    "palavras": [
     "compliance"
@@ -2563,25 +2635,6 @@
    "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
-   "id": "vagascom-2844931",
-   "titulo": "Advogada Plena",
-   "empresa": "BELINGER INC.",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "modalidade": "Não informada",
-   "tipo": "emprego",
-   "subtipo": "Pleno",
-   "publicada": "2026-12-03",
-   "prazo": "",
-   "link": "https://www.vagas.com.br/vagas/v2844931/advogada-plena",
-   "fonte": "Vagas.com.br",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
    "id": "vagascom-2845747",
    "titulo": "Advogado de Contencioso",
    "empresa": "Kasznar Leonardos",
@@ -2593,6 +2646,25 @@
    "publicada": "2026-12-03",
    "prazo": "",
    "link": "https://www.vagas.com.br/vagas/v2845747/advogado-de-contencioso",
+   "fonte": "Vagas.com.br",
+   "palavras": [
+    "advogado"
+   ],
+   "outros_links": [],
+   "primeira_vez": "2026-12-04T17:39:06Z"
+  },
+  {
+   "id": "vagascom-2844931",
+   "titulo": "Advogada Plena",
+   "empresa": "BELINGER INC.",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "modalidade": "Não informada",
+   "tipo": "emprego",
+   "subtipo": "Pleno",
+   "publicada": "2026-12-03",
+   "prazo": "",
+   "link": "https://www.vagas.com.br/vagas/v2844931/advogada-plena",
    "fonte": "Vagas.com.br",
    "palavras": [
     "advogado"
@@ -3837,12 +3909,7 @@
    "palavras": [
     "estágio/trainee em Direito"
    ],
-   "outros_links": [
-    {
-     "fonte": "Vagas.com.br (outra vaga igual)",
-     "link": "https://www.vagas.com.br/vagas/v2843456/estagio-em-direito-negociacao"
-    }
-   ],
+   "outros_links": [],
    "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
@@ -4334,6 +4401,25 @@
    "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
+   "id": "gupy-12841673",
+   "titulo": "Advogado Pleno - Cível Contencioso",
+   "empresa": "Faça parte do nosso time",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "modalidade": "Híbrido",
+   "tipo": "emprego",
+   "subtipo": "Sócio/parceiro",
+   "publicada": "2026-11-24",
+   "prazo": "2027-01-04",
+   "link": "https://vagasbrasil26.gupy.io/job/eyJqb2JJZCI6MTI4NDE2NzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+   "fonte": "Gupy",
+   "palavras": [
+    "advogado"
+   ],
+   "outros_links": [],
+   "primeira_vez": "2026-12-17T16:14:38Z"
+  },
+  {
    "id": "gupy-12939981",
    "titulo": "Advogado(a) Sênior Trabalhista | Ações estratégicas",
    "empresa": "Pellegrina & Monteiro Advogados",
@@ -4586,25 +4672,6 @@
    "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
-   "id": "gupy-12875515",
-   "titulo": "Advogado(a) Júnior | Societário",
-   "empresa": "CVC Corp",
-   "cidade": "Santo André",
-   "uf": "SP",
-   "modalidade": "Presencial",
-   "tipo": "emprego",
-   "subtipo": "Efetivo",
-   "publicada": "2026-11-23",
-   "prazo": "2027-01-31",
-   "link": "https://cvccorp.gupy.io/job/eyJqb2JJZCI6MTI4NzU1MTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
    "id": "gupy-12926002",
    "titulo": "Analista de Compliance Sênior - Investigações Corporativas",
    "empresa": "Construtora Tenda",
@@ -4698,6 +4765,25 @@
    ],
    "outros_links": [],
    "primeira_vez": "2026-12-04T17:39:06Z"
+  },
+  {
+   "id": "vagascom-2843136",
+   "titulo": "Diretor de Compliance e Integridade",
+   "empresa": "Confidencial",
+   "cidade": "Localização não informada",
+   "uf": "",
+   "modalidade": "Não informada",
+   "tipo": "emprego",
+   "subtipo": "Diretoria",
+   "publicada": "2026-11-19",
+   "prazo": "",
+   "link": "https://www.vagas.com.br/vagas/v2843136/diretor-de-compliance-e-integridade",
+   "fonte": "Vagas.com.br",
+   "palavras": [
+    "compliance"
+   ],
+   "outros_links": [],
+   "primeira_vez": "2026-12-17T16:14:38Z"
   },
   {
    "id": "gupy-12851417",
@@ -5455,6 +5541,25 @@
    ],
    "outros_links": [],
    "primeira_vez": "2026-12-04T17:39:06Z"
+  },
+  {
+   "id": "gupy-12853632",
+   "titulo": "Analista Compliance Sênior",
+   "empresa": "Núclea",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "modalidade": "Híbrido",
+   "tipo": "emprego",
+   "subtipo": "Efetivo",
+   "publicada": "2026-11-11",
+   "prazo": "2027-01-07",
+   "link": "https://nuclea.gupy.io/job/eyJqb2JJZCI6MTI4NTM2MzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+   "fonte": "Gupy",
+   "palavras": [
+    "compliance"
+   ],
+   "outros_links": [],
+   "primeira_vez": "2026-12-17T16:14:38Z"
   },
   {
    "id": "gupy-12870809",
@@ -6856,25 +6961,6 @@
    "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
-   "id": "gupy-12745569",
-   "titulo": "CAS | Analista de Compliance PL - Foco em Diligências e Background check",
-   "empresa": "Sicredi",
-   "cidade": "Porto Alegre",
-   "uf": "RS",
-   "modalidade": "Híbrido",
-   "tipo": "emprego",
-   "subtipo": "Efetivo",
-   "publicada": "2026-10-23",
-   "prazo": "2026-12-20",
-   "link": "https://sicredi.gupy.io/job/eyJqb2JJZCI6MTI3NDU1NjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "compliance"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
    "id": "gupy-12768545",
    "titulo": "Assistente Jurídico | Securitário",
    "empresa": "QCA",
@@ -7032,6 +7118,25 @@
    "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
+   "id": "gupy-12740377",
+   "titulo": "Advogado(a) – Cumprimento de Decisões Judiciais | TEA",
+   "empresa": "Almeida Santos Advogados",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "modalidade": "Híbrido",
+   "tipo": "emprego",
+   "subtipo": "Associado",
+   "publicada": "2026-10-16",
+   "prazo": "2027-01-04",
+   "link": "https://almeidasantos.gupy.io/job/eyJqb2JJZCI6MTI3NDAzNzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+   "fonte": "Gupy",
+   "palavras": [
+    "advogado"
+   ],
+   "outros_links": [],
+   "primeira_vez": "2026-12-17T16:14:38Z"
+  },
+  {
    "id": "gupy-12740455",
    "titulo": "Advogado(a) Pleno - Societário Companhias Abertas (São Paulo)",
    "empresa": "Stocche Forbes Advogados",
@@ -7108,23 +7213,23 @@
    "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
-   "id": "vagascom-2830944",
-   "titulo": "Advogado(a) Contratual & Societário",
-   "empresa": "Confidencial",
+   "id": "gupy-12729185",
+   "titulo": "Analista Jurídico – Societário, Compliance e Governança Corporativa",
+   "empresa": "Eztec Carreiras",
    "cidade": "São Paulo",
    "uf": "SP",
-   "modalidade": "Não informada",
+   "modalidade": "Presencial",
    "tipo": "emprego",
-   "subtipo": "Pleno",
-   "publicada": "2026-10-14",
-   "prazo": "",
-   "link": "https://www.vagas.com.br/vagas/v2830944/advogado-a-contratual-societario",
-   "fonte": "Vagas.com.br",
+   "subtipo": "Efetivo",
+   "publicada": "2026-10-15",
+   "prazo": "2027-02-01",
+   "link": "https://eztec.gupy.io/job/eyJqb2JJZCI6MTI3MjkxODUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+   "fonte": "Gupy",
    "palavras": [
-    "advogado"
+    "compliance"
    ],
    "outros_links": [],
-   "primeira_vez": "2026-12-15T07:17:14Z"
+   "primeira_vez": "2026-12-17T16:14:38Z"
   },
   {
    "id": "gupy-12725123",
@@ -7139,25 +7244,6 @@
    "prazo": "2027-01-18",
    "link": "https://juridico.gupy.io/job/eyJqb2JJZCI6MTI3MjUxMjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
    "fonte": "Gupy",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
-   "id": "vagascom-2839144",
-   "titulo": "Advogado Sênior",
-   "empresa": "Confidencial",
-   "cidade": "Barueri",
-   "uf": "SP",
-   "modalidade": "Não informada",
-   "tipo": "emprego",
-   "subtipo": "Sênior",
-   "publicada": "2026-10-13",
-   "prazo": "",
-   "link": "https://www.vagas.com.br/vagas/v2839144/advogado-senior",
-   "fonte": "Vagas.com.br",
    "palavras": [
     "advogado"
    ],
@@ -9121,25 +9207,6 @@
    ],
    "outros_links": [],
    "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
-   "id": "vagascom-2846633",
-   "titulo": "Advogado Jr.",
-   "empresa": "SANTHER - FABRICA DE PAPEL SANTA THEREZINHA",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "modalidade": "Não informada",
-   "tipo": "emprego",
-   "subtipo": "Júnior/Trainee",
-   "publicada": "",
-   "prazo": "",
-   "link": "https://www.vagas.com.br/vagas/v2846633/advogado-jr",
-   "fonte": "Vagas.com.br",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-12T03:00:39Z"
   },
   {
    "id": "vagascom-2846572",
