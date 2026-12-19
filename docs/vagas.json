@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-19T00:03:59Z",
+ "atualizado_em": "2026-12-19T15:20:35Z",
  "fontes": [
   {
    "nome": "Gupy",
@@ -10,7 +10,7 @@
   {
    "nome": "Vagas.com.br",
    "ok": true,
-   "qtd": 26,
+   "qtd": 27,
    "erro": ""
   }
  ],
@@ -684,25 +684,6 @@
    "prazo": "2027-02-15",
    "link": "https://cmmm.gupy.io/job/eyJqb2JJZCI6MTMwNDk3NTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
    "fonte": "Gupy",
-   "palavras": [
-    "estágio/trainee em Direito"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-18T00:09:24Z"
-  },
-  {
-   "id": "vagascom-2847529",
-   "titulo": "Estagiário de Direito",
-   "empresa": "Confidencial",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "modalidade": "Não informada",
-   "tipo": "estagio",
-   "subtipo": "Estágio",
-   "publicada": "2026-12-17",
-   "prazo": "",
-   "link": "https://www.vagas.com.br/vagas/v2847529/estagiario-de-direito",
-   "fonte": "Vagas.com.br",
    "palavras": [
     "estágio/trainee em Direito"
    ],
@@ -2952,25 +2933,6 @@
    "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
-   "id": "vagascom-2844931",
-   "titulo": "Advogada Plena",
-   "empresa": "BELINGER INC.",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "modalidade": "Não informada",
-   "tipo": "emprego",
-   "subtipo": "Pleno",
-   "publicada": "2026-12-03",
-   "prazo": "",
-   "link": "https://www.vagas.com.br/vagas/v2844931/advogada-plena",
-   "fonte": "Vagas.com.br",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
    "id": "vagascom-2845747",
    "titulo": "Advogado de Contencioso",
    "empresa": "Kasznar Leonardos",
@@ -2982,6 +2944,25 @@
    "publicada": "2026-12-03",
    "prazo": "",
    "link": "https://www.vagas.com.br/vagas/v2845747/advogado-de-contencioso",
+   "fonte": "Vagas.com.br",
+   "palavras": [
+    "advogado"
+   ],
+   "outros_links": [],
+   "primeira_vez": "2026-12-04T17:39:06Z"
+  },
+  {
+   "id": "vagascom-2844931",
+   "titulo": "Advogada Plena",
+   "empresa": "BELINGER INC.",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "modalidade": "Não informada",
+   "tipo": "emprego",
+   "subtipo": "Pleno",
+   "publicada": "2026-12-03",
+   "prazo": "",
+   "link": "https://www.vagas.com.br/vagas/v2844931/advogada-plena",
    "fonte": "Vagas.com.br",
    "palavras": [
     "advogado"
@@ -4788,6 +4769,25 @@
    ],
    "outros_links": [],
    "primeira_vez": "2026-12-04T17:39:06Z"
+  },
+  {
+   "id": "vagascom-2844334",
+   "titulo": "Analista Senior de Compliance da Qualidade",
+   "empresa": "UNIÃO QUÍMICA",
+   "cidade": "Guarulhos",
+   "uf": "SP",
+   "modalidade": "Não informada",
+   "tipo": "emprego",
+   "subtipo": "Sênior",
+   "publicada": "2026-11-23",
+   "prazo": "",
+   "link": "https://www.vagas.com.br/vagas/v2844334/analista-senior-de-compliance-da-qualidade",
+   "fonte": "Vagas.com.br",
+   "palavras": [
+    "compliance"
+   ],
+   "outros_links": [],
+   "primeira_vez": "2026-12-19T15:20:35Z"
   },
   {
    "id": "gupy-12933777",
@@ -9158,6 +9158,25 @@
    ],
    "outros_links": [],
    "primeira_vez": "2026-12-04T17:39:06Z"
+  },
+  {
+   "id": "vagascom-2847529",
+   "titulo": "Estagiário de Direito",
+   "empresa": "Confidencial",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "modalidade": "Não informada",
+   "tipo": "estagio",
+   "subtipo": "Estágio",
+   "publicada": "",
+   "prazo": "",
+   "link": "https://www.vagas.com.br/vagas/v2847529/estagiario-de-direito",
+   "fonte": "Vagas.com.br",
+   "palavras": [
+    "estágio/trainee em Direito"
+   ],
+   "outros_links": [],
+   "primeira_vez": "2026-12-18T00:09:24Z"
   },
   {
    "id": "vagascom-2847256",
