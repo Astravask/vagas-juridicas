@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-19T23:42:12Z",
+ "atualizado_em": "2026-12-20T15:31:10Z",
  "fontes": [
   {
    "nome": "Gupy",
    "ok": true,
-   "qtd": 488,
+   "qtd": 486,
    "erro": ""
   },
   {
    "nome": "Vagas.com.br",
    "ok": true,
-   "qtd": 27,
+   "qtd": 26,
    "erro": ""
   }
  ],
@@ -5085,30 +5085,6 @@
    "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
-   "id": "vagascom-2840050",
-   "titulo": "Estagiário Jurídico",
-   "empresa": "Confidencial",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "modalidade": "Não informada",
-   "tipo": "estagio",
-   "subtipo": "Estágio",
-   "publicada": "2026-11-19",
-   "prazo": "",
-   "link": "https://www.vagas.com.br/vagas/v2840050/estagiario-juridico",
-   "fonte": "Vagas.com.br",
-   "palavras": [
-    "estágio/trainee em Direito"
-   ],
-   "outros_links": [
-    {
-     "fonte": "Vagas.com.br (outra vaga igual)",
-     "link": "https://www.vagas.com.br/vagas/v2843923/estagiario-juridico"
-    }
-   ],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
    "id": "gupy-12906899",
    "titulo": "Advogado Ambiental Sênior",
    "empresa": "Raízen",
@@ -7145,25 +7121,6 @@
    "primeira_vez": "2026-12-18T16:02:08Z"
   },
   {
-   "id": "gupy-12755477",
-   "titulo": "Assistente Administrativo - Apoio ao Jurídico (Retomados)",
-   "empresa": "Bellinati Perez",
-   "cidade": "Curitiba",
-   "uf": "PR",
-   "modalidade": "Presencial",
-   "tipo": "emprego",
-   "subtipo": "Efetivo",
-   "publicada": "2026-10-20",
-   "prazo": "2026-12-19",
-   "link": "https://bellinatiperez.gupy.io/job/eyJqb2JJZCI6MTI3NTU0NzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "assistente jurídico"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
    "id": "gupy-12753757",
    "titulo": "Assistente Jurídico",
    "empresa": "Neohype Digital - Innovations",
@@ -7178,6 +7135,25 @@
    "fonte": "Gupy",
    "palavras": [
     "assistente jurídico"
+   ],
+   "outros_links": [],
+   "primeira_vez": "2026-12-04T17:39:06Z"
+  },
+  {
+   "id": "vagascom-2840050",
+   "titulo": "Estagiário Jurídico",
+   "empresa": "Confidencial",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "modalidade": "Não informada",
+   "tipo": "estagio",
+   "subtipo": "Estágio",
+   "publicada": "2026-10-20",
+   "prazo": "",
+   "link": "https://www.vagas.com.br/vagas/v2840050/estagiario-juridico",
+   "fonte": "Vagas.com.br",
+   "palavras": [
+    "estágio/trainee em Direito"
    ],
    "outros_links": [],
    "primeira_vez": "2026-12-04T17:39:06Z"
@@ -8014,25 +7990,6 @@
    "fonte": "Gupy",
    "palavras": [
     "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
-   "id": "gupy-12204347",
-   "titulo": "Assistente Jurídico",
-   "empresa": "EBM Desenvolvimento Imobiliário",
-   "cidade": "Goiânia",
-   "uf": "GO",
-   "modalidade": "Presencial",
-   "tipo": "emprego",
-   "subtipo": "Efetivo",
-   "publicada": "2026-08-31",
-   "prazo": "2026-12-19",
-   "link": "https://ebm.gupy.io/job/eyJqb2JJZCI6MTIyMDQzNDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "assistente jurídico"
    ],
    "outros_links": [],
    "primeira_vez": "2026-12-04T17:39:06Z"
