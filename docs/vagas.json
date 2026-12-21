@@ -1,10 +1,10 @@
 {
- "atualizado_em": "2026-12-20T15:31:10Z",
+ "atualizado_em": "2026-12-21T00:08:11Z",
  "fontes": [
   {
    "nome": "Gupy",
    "ok": true,
-   "qtd": 486,
+   "qtd": 482,
    "erro": ""
   },
   {
@@ -245,6 +245,25 @@
   }
  ],
  "vagas": [
+  {
+   "id": "gupy-13056902",
+   "titulo": "Estágio Administrativo | Controladoria Jurídica",
+   "empresa": "QCA",
+   "cidade": "Recife",
+   "uf": "PE",
+   "modalidade": "Híbrido",
+   "tipo": "estagio",
+   "subtipo": "Estágio",
+   "publicada": "2026-12-20",
+   "prazo": "2027-02-16",
+   "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTMwNTY5MDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+   "fonte": "Gupy",
+   "palavras": [
+    "estágio/trainee em Direito"
+   ],
+   "outros_links": [],
+   "primeira_vez": "2026-12-21T00:08:11Z"
+  },
   {
    "id": "gupy-13055063",
    "titulo": "Assistente Jurídico | Cacau Park",
@@ -2905,10 +2924,6 @@
     {
      "fonte": "Gupy (outra vaga igual)",
      "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTI3ODYxMzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-    },
-    {
-     "fonte": "Gupy (outra vaga igual)",
-     "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTI3NjM5NDYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
     }
    ],
    "primeira_vez": "2026-12-04T17:39:06Z"
@@ -3571,25 +3586,6 @@
    "publicada": "2026-11-30",
    "prazo": "2026-12-31",
    "link": "https://lazzosecondment.gupy.io/job/eyJqb2JJZCI6MTI5NjI5MzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
-   "id": "gupy-12964126",
-   "titulo": "Advogado (a) Sênior | Jurídico | Corporativo São Paulo",
-   "empresa": "Rede D'Or",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "modalidade": "Híbrido",
-   "tipo": "emprego",
-   "subtipo": "Efetivo",
-   "publicada": "2026-11-30",
-   "prazo": "2026-12-20",
-   "link": "https://rededor.gupy.io/job/eyJqb2JJZCI6MTI5NjQxMjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
    "fonte": "Gupy",
    "palavras": [
     "advogado"
@@ -4747,25 +4743,6 @@
    "fonte": "Gupy",
    "palavras": [
     "compliance"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
-   "id": "gupy-12926961",
-   "titulo": "Estágio - Jurídico",
-   "empresa": "Unimed Porto Alegre",
-   "cidade": "Porto Alegre",
-   "uf": "RS",
-   "modalidade": "Presencial",
-   "tipo": "estagio",
-   "subtipo": "Estágio",
-   "publicada": "2026-11-24",
-   "prazo": "2026-12-20",
-   "link": "https://unimedpoa.gupy.io/job/eyJqb2JJZCI6MTI5MjY5NjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "estágio/trainee em Direito"
    ],
    "outros_links": [],
    "primeira_vez": "2026-12-04T17:39:06Z"
@@ -7064,25 +7041,6 @@
    "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
-   "id": "gupy-12763998",
-   "titulo": "Jovem Aprendiz - Riscos & Compliance",
-   "empresa": "ITAPEVA Recuperação de Créditos",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "modalidade": "Presencial",
-   "tipo": "emprego",
-   "subtipo": "Aprendiz",
-   "publicada": "2026-10-21",
-   "prazo": "2026-12-20",
-   "link": "https://itapevarec.gupy.io/job/eyJqb2JJZCI6MTI3NjM5OTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "compliance"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
    "id": "gupy-12755311",
    "titulo": "Advogado(a) Pleno(a)/Sênior | Contratos Empresariais, Bancários e Financeiros | Escritório de Advocacia | Modelo Híbrido",
    "empresa": "NAUS Recrutamento e Consultoria",
@@ -7632,25 +7590,6 @@
    ],
    "outros_links": [],
    "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
-   "id": "gupy-12664313",
-   "titulo": "0821 - Assistente Jurídico - Juína / MT",
-   "empresa": "Sicredi",
-   "cidade": "Juína",
-   "uf": "MT",
-   "modalidade": "Presencial",
-   "tipo": "emprego",
-   "subtipo": "Efetivo",
-   "publicada": "2026-10-01",
-   "prazo": "2026-12-20",
-   "link": "https://sicredi.gupy.io/job/eyJqb2JJZCI6MTI2NjQzMTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "assistente jurídico"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-07T23:32:15Z"
   },
   {
    "id": "gupy-12658212",
