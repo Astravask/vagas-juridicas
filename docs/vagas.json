@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-23T16:59:39Z",
+ "atualizado_em": "2026-12-24T01:06:38Z",
  "fontes": [
   {
    "nome": "Gupy",
    "ok": true,
-   "qtd": 489,
+   "qtd": 491,
    "erro": ""
   },
   {
    "nome": "Vagas.com.br",
    "ok": true,
-   "qtd": 27,
+   "qtd": 28,
    "erro": ""
   }
  ],
@@ -246,6 +246,96 @@
  ],
  "vagas": [
   {
+   "id": "gupy-13073224",
+   "titulo": "Assistente Jurídico (a) | Bancário",
+   "empresa": "QCA",
+   "cidade": "Recife",
+   "uf": "PE",
+   "modalidade": "Híbrido",
+   "tipo": "emprego",
+   "subtipo": "Efetivo",
+   "publicada": "2026-12-23",
+   "prazo": "2027-02-21",
+   "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTMwNzMyMjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+   "fonte": "Gupy",
+   "palavras": [
+    "assistente jurídico"
+   ],
+   "outros_links": [
+    {
+     "fonte": "Gupy (outra vaga igual)",
+     "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTMwNzMwNjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+    },
+    {
+     "fonte": "Gupy (outra vaga igual)",
+     "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTE1NzY0MDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+    }
+   ],
+   "primeira_vez": "2026-12-24T01:06:38Z"
+  },
+  {
+   "id": "gupy-13069509",
+   "titulo": "Advogado(a) Pleno - Contratos",
+   "empresa": "Lazzo Secondment",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "modalidade": "Presencial",
+   "tipo": "emprego",
+   "subtipo": "Temporário",
+   "publicada": "2026-12-23",
+   "prazo": "2027-02-20",
+   "link": "https://lazzosecondment.gupy.io/job/eyJqb2JJZCI6MTMwNjk1MDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+   "fonte": "Gupy",
+   "palavras": [
+    "advogado"
+   ],
+   "outros_links": [
+    {
+     "fonte": "Gupy (outra vaga igual)",
+     "link": "https://lazzosecondment.gupy.io/job/eyJqb2JJZCI6MTI5NjI5MzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+    }
+   ],
+   "primeira_vez": "2026-12-24T01:06:38Z"
+  },
+  {
+   "id": "gupy-13073995",
+   "titulo": "Advogado(a) em Direito Digital, Proteção de Dados e Inteligência Artificial (Secondment)",
+   "empresa": "LBCA - Lee, Brock, Camargo Advogados",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "modalidade": "Híbrido",
+   "tipo": "emprego",
+   "subtipo": "Efetivo",
+   "publicada": "2026-12-23",
+   "prazo": "2027-01-21",
+   "link": "https://lbca.gupy.io/job/eyJqb2JJZCI6MTMwNzM5OTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+   "fonte": "Gupy",
+   "palavras": [
+    "advogado"
+   ],
+   "outros_links": [],
+   "primeira_vez": "2026-12-24T01:06:38Z"
+  },
+  {
+   "id": "vagascom-2848039",
+   "titulo": "Estágio Área de Direito Societário, Contratos e Mercado de Capitais",
+   "empresa": "Pironti e Moura Advogados Associados",
+   "cidade": "Curitiba",
+   "uf": "PR",
+   "modalidade": "Não informada",
+   "tipo": "estagio",
+   "subtipo": "Estágio",
+   "publicada": "2026-12-23",
+   "prazo": "",
+   "link": "https://www.vagas.com.br/vagas/v2848039/estagio-area-de-direito-societario-contratos-e-mercado-de-capitais",
+   "fonte": "Vagas.com.br",
+   "palavras": [
+    "estágio/trainee em Direito"
+   ],
+   "outros_links": [],
+   "primeira_vez": "2026-12-24T01:06:38Z"
+  },
+  {
    "id": "gupy-12627691",
    "titulo": "Advogado(a) Sênior - Life Science & Healthcare",
    "empresa": "Lefosse",
@@ -257,25 +347,6 @@
    "publicada": "2026-12-23",
    "prazo": "2027-01-25",
    "link": "https://lefosse.gupy.io/job/eyJqb2JJZCI6MTI2Mjc2OTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-23T16:59:39Z"
-  },
-  {
-   "id": "gupy-13072359",
-   "titulo": "Advogado(a) em Direito Digital, Proteção de Dados e Inteligência Artificial",
-   "empresa": "LBCA - Lee, Brock, Camargo Advogados",
-   "cidade": "",
-   "uf": "",
-   "modalidade": "Remoto",
-   "tipo": "emprego",
-   "subtipo": "Efetivo",
-   "publicada": "2026-12-23",
-   "prazo": "2027-01-22",
-   "link": "https://lbca.gupy.io/job/eyJqb2JJZCI6MTMwNzIzNTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
    "fonte": "Gupy",
    "palavras": [
     "advogado"
@@ -339,10 +410,6 @@
     {
      "fonte": "Gupy (outra vaga igual)",
      "link": "https://sanchezadv.gupy.io/job/eyJqb2JJZCI6MTI5NTA3NTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-    },
-    {
-     "fonte": "Gupy (outra vaga igual)",
-     "link": "https://sanchezadv.gupy.io/job/eyJqb2JJZCI6MTI5OTEwNTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
     },
     {
      "fonte": "Gupy (outra vaga igual)",
@@ -2110,25 +2177,6 @@
    "primeira_vez": "2026-12-12T03:00:39Z"
   },
   {
-   "id": "gupy-12982374",
-   "titulo": "Advogado(a) Sr - São Paulo/SP",
-   "empresa": "Vem Pra Vivo",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "modalidade": "Híbrido",
-   "tipo": "emprego",
-   "subtipo": "Efetivo",
-   "publicada": "2026-12-11",
-   "prazo": "2026-12-23",
-   "link": "https://vivo.gupy.io/job/eyJqb2JJZCI6MTI5ODIzNzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-12T03:00:39Z"
-  },
-  {
    "id": "gupy-13023909",
    "titulo": "Advogado(a) Sênior - Societário & Governança Corporativa - Jardim Paulista (574229)",
    "empresa": "GPA",
@@ -2851,25 +2899,6 @@
    "primeira_vez": "2026-12-08T21:42:13Z"
   },
   {
-   "id": "gupy-13004801",
-   "titulo": "Advogado(a) em Recuperação de Crédito",
-   "empresa": "LBCA - Lee, Brock, Camargo Advogados",
-   "cidade": "",
-   "uf": "",
-   "modalidade": "Remoto",
-   "tipo": "emprego",
-   "subtipo": "Efetivo",
-   "publicada": "2026-12-08",
-   "prazo": "2026-12-23",
-   "link": "https://lbca.gupy.io/job/eyJqb2JJZCI6MTMwMDQ4MDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-08T21:42:13Z"
-  },
-  {
    "id": "gupy-13004835",
    "titulo": "Advogado(a) Pleno - Consultivo Tributário (SP)",
    "empresa": "Silveiro Advogados",
@@ -3459,34 +3488,6 @@
    "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
-   "id": "gupy-12975767",
-   "titulo": "Advogado(a) | Bancário",
-   "empresa": "QCA",
-   "cidade": "João Pessoa",
-   "uf": "PB",
-   "modalidade": "Híbrido",
-   "tipo": "emprego",
-   "subtipo": "Efetivo",
-   "publicada": "2026-12-02",
-   "prazo": "2027-01-31",
-   "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTI5NzU3NjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [
-    {
-     "fonte": "Gupy (outra vaga igual)",
-     "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTI5NjI4NDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-    },
-    {
-     "fonte": "Gupy (outra vaga igual)",
-     "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTI5MDA0MTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-    }
-   ],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
    "id": "gupy-12938479",
    "titulo": "Advogado Júnior de Gestão Patrimonial, Família e Sucessões",
    "empresa": "Mattos Filho",
@@ -3967,6 +3968,30 @@
    "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
+   "id": "gupy-12962843",
+   "titulo": "Advogado(a) | Bancário",
+   "empresa": "QCA",
+   "cidade": "João Pessoa",
+   "uf": "PB",
+   "modalidade": "Híbrido",
+   "tipo": "emprego",
+   "subtipo": "Efetivo",
+   "publicada": "2026-11-30",
+   "prazo": "2027-01-29",
+   "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTI5NjI4NDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+   "fonte": "Gupy",
+   "palavras": [
+    "advogado"
+   ],
+   "outros_links": [
+    {
+     "fonte": "Gupy (outra vaga igual)",
+     "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTI5MDA0MTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+    }
+   ],
+   "primeira_vez": "2026-12-24T01:06:38Z"
+  },
+  {
    "id": "gupy-12946252",
    "titulo": "Estágio em Direito | Contencioso | São Paulo",
    "empresa": "Tegra Incorporadora",
@@ -3984,25 +4009,6 @@
    ],
    "outros_links": [],
    "primeira_vez": "2026-12-18T00:09:24Z"
-  },
-  {
-   "id": "gupy-12962930",
-   "titulo": "Advogado(a) Pleno – Contratos",
-   "empresa": "Lazzo Secondment",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "modalidade": "Híbrido",
-   "tipo": "emprego",
-   "subtipo": "Temporário",
-   "publicada": "2026-11-30",
-   "prazo": "2026-12-31",
-   "link": "https://lazzosecondment.gupy.io/job/eyJqb2JJZCI6MTI5NjI5MzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
    "id": "gupy-12960041",
@@ -4540,25 +4546,6 @@
    ],
    "outros_links": [],
    "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
-   "id": "gupy-11576407",
-   "titulo": "Assistente Jurídico (a) | Bancário",
-   "empresa": "QCA",
-   "cidade": "Recife",
-   "uf": "PE",
-   "modalidade": "Híbrido",
-   "tipo": "emprego",
-   "subtipo": "Efetivo",
-   "publicada": "2026-11-26",
-   "prazo": "2026-12-29",
-   "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTE1NzY0MDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "assistente jurídico"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-16T04:38:22Z"
   },
   {
    "id": "gupy-12952214",
@@ -6025,25 +6012,6 @@
    "primeira_vez": "2026-12-21T19:39:38Z"
   },
   {
-   "id": "gupy-12864487",
-   "titulo": "Advogado(a) Sócio(a) de Serviço - Saúde Suplementar",
-   "empresa": "vezzilapolla.legal",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "modalidade": "Híbrido",
-   "tipo": "emprego",
-   "subtipo": "Sócio/parceiro",
-   "publicada": "2026-11-10",
-   "prazo": "2027-01-09",
-   "link": "https://vlmadv.gupy.io/job/eyJqb2JJZCI6MTI4NjQ0ODcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-16T04:38:22Z"
-  },
-  {
    "id": "gupy-12868152",
    "titulo": "Advogado(a) Júnior - Trabalhista",
    "empresa": "BRZ Advogados",
@@ -6631,6 +6599,25 @@
    ],
    "outros_links": [],
    "primeira_vez": "2026-12-04T17:39:06Z"
+  },
+  {
+   "id": "gupy-12765504",
+   "titulo": "Advogado Pleno - Cível Contencioso (Passivo)",
+   "empresa": "Faça parte do nosso time",
+   "cidade": "Belo Horizonte",
+   "uf": "MG",
+   "modalidade": "Híbrido",
+   "tipo": "emprego",
+   "subtipo": "Sócio/parceiro",
+   "publicada": "2026-10-29",
+   "prazo": "2027-02-28",
+   "link": "https://limalobatocolen.gupy.io/job/eyJqb2JJZCI6MTI3NjU1MDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+   "fonte": "Gupy",
+   "palavras": [
+    "advogado"
+   ],
+   "outros_links": [],
+   "primeira_vez": "2026-12-24T01:06:38Z"
   },
   {
    "id": "gupy-12806212",
@@ -7959,6 +7946,30 @@
    "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
+   "id": "gupy-12420142",
+   "titulo": "ADVOGADO SR",
+   "empresa": "Stefanini Group",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "modalidade": "Presencial",
+   "tipo": "emprego",
+   "subtipo": "Efetivo",
+   "publicada": "2026-09-10",
+   "prazo": "2027-01-18",
+   "link": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI0MjAxNDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+   "fonte": "Gupy",
+   "palavras": [
+    "advogado"
+   ],
+   "outros_links": [
+    {
+     "fonte": "Gupy (outra vaga igual)",
+     "link": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI0MjAxNDYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+    }
+   ],
+   "primeira_vez": "2026-12-24T01:06:38Z"
+  },
+  {
    "id": "gupy-12416539",
    "titulo": "Assistente Administrativo Jurídico - Afirmativa para pessoas com deficiência",
    "empresa": "Construtora Tenda",
@@ -8014,6 +8025,25 @@
    ],
    "outros_links": [],
    "primeira_vez": "2026-12-04T17:39:06Z"
+  },
+  {
+   "id": "gupy-11749226",
+   "titulo": "Advogado(a) Sênior - Tributário (Consultivo)",
+   "empresa": "Lefosse",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "modalidade": "Presencial",
+   "tipo": "emprego",
+   "subtipo": "Efetivo",
+   "publicada": "2026-09-04",
+   "prazo": "2027-01-25",
+   "link": "https://lefosse.gupy.io/job/eyJqb2JJZCI6MTE3NDkyMjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+   "fonte": "Gupy",
+   "palavras": [
+    "advogado"
+   ],
+   "outros_links": [],
+   "primeira_vez": "2026-12-24T01:06:38Z"
   },
   {
    "id": "gupy-12221033",
