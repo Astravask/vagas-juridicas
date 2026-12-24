@@ -1,10 +1,10 @@
 {
- "atualizado_em": "2026-12-24T01:06:38Z",
+ "atualizado_em": "2026-12-24T16:59:13Z",
  "fontes": [
   {
    "nome": "Gupy",
    "ok": true,
-   "qtd": 491,
+   "qtd": 492,
    "erro": ""
   },
   {
@@ -245,6 +245,77 @@
   }
  ],
  "vagas": [
+  {
+   "id": "gupy-13075649",
+   "titulo": "Assistente Jurídico (a) | Consumidor",
+   "empresa": "QCA",
+   "cidade": "Salvador",
+   "uf": "BA",
+   "modalidade": "Híbrido",
+   "tipo": "emprego",
+   "subtipo": "Efetivo",
+   "publicada": "2026-12-24",
+   "prazo": "2027-02-22",
+   "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTMwNzU2NDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+   "fonte": "Gupy",
+   "palavras": [
+    "assistente jurídico"
+   ],
+   "outros_links": [
+    {
+     "fonte": "Gupy (outra vaga igual)",
+     "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTMwMjQ1ODIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+    },
+    {
+     "fonte": "Gupy (outra vaga igual)",
+     "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTIxNDA4NjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+    }
+   ],
+   "primeira_vez": "2026-12-24T16:59:13Z"
+  },
+  {
+   "id": "gupy-13015488",
+   "titulo": "Advogado Pleno | Cível Contencioso",
+   "empresa": "Faça parte do nosso time",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "modalidade": "Híbrido",
+   "tipo": "emprego",
+   "subtipo": "Sócio/parceiro",
+   "publicada": "2026-12-24",
+   "prazo": "2027-02-08",
+   "link": "https://vagasbrasil26.gupy.io/job/eyJqb2JJZCI6MTMwMTU0ODgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+   "fonte": "Gupy",
+   "palavras": [
+    "advogado"
+   ],
+   "outros_links": [
+    {
+     "fonte": "Gupy (outra vaga igual)",
+     "link": "https://vagasbrasil26.gupy.io/job/eyJqb2JJZCI6MTI4NDE2NzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+    }
+   ],
+   "primeira_vez": "2026-12-24T16:59:13Z"
+  },
+  {
+   "id": "gupy-12979645",
+   "titulo": "Analista Compliance Sr. (Temporária)",
+   "empresa": "CAIXA Vida e Previdência",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "modalidade": "Híbrido",
+   "tipo": "emprego",
+   "subtipo": "Temporário",
+   "publicada": "2026-12-24",
+   "prazo": "2027-02-08",
+   "link": "https://caixavidaeprevidencia.gupy.io/job/eyJqb2JJZCI6MTI5Nzk2NDUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+   "fonte": "Gupy",
+   "palavras": [
+    "compliance"
+   ],
+   "outros_links": [],
+   "primeira_vez": "2026-12-24T16:59:13Z"
+  },
   {
    "id": "gupy-13073224",
    "titulo": "Assistente Jurídico (a) | Bancário",
@@ -721,23 +792,36 @@
    "primeira_vez": "2026-12-22T17:22:26Z"
   },
   {
-   "id": "vagascom-2847917",
-   "titulo": "Estagiário(a) Jurídico",
-   "empresa": "Hospital IGESP",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "modalidade": "Não informada",
-   "tipo": "estagio",
-   "subtipo": "Estágio",
-   "publicada": "2026-12-22",
-   "prazo": "",
-   "link": "https://www.vagas.com.br/vagas/v2847917/estagiario-a-juridico",
-   "fonte": "Vagas.com.br",
+   "id": "gupy-13062577",
+   "titulo": "Advogado(a) | Bancário",
+   "empresa": "QCA",
+   "cidade": "Salvador",
+   "uf": "BA",
+   "modalidade": "Híbrido",
+   "tipo": "emprego",
+   "subtipo": "Efetivo",
+   "publicada": "2026-12-21",
+   "prazo": "2027-02-19",
+   "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTMwNjI1NzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+   "fonte": "Gupy",
    "palavras": [
-    "estágio/trainee em Direito"
+    "advogado"
    ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-22T17:22:26Z"
+   "outros_links": [
+    {
+     "fonte": "Gupy (outra vaga igual)",
+     "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTMwNjIyODgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+    },
+    {
+     "fonte": "Gupy (outra vaga igual)",
+     "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTI5ODI4MjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+    },
+    {
+     "fonte": "Gupy (outra vaga igual)",
+     "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTI3ODU3NjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+    }
+   ],
+   "primeira_vez": "2026-12-24T16:59:13Z"
   },
   {
    "id": "gupy-13063302",
@@ -775,46 +859,6 @@
     "advogado"
    ],
    "outros_links": [],
-   "primeira_vez": "2026-12-22T02:31:45Z"
-  },
-  {
-   "id": "gupy-13062993",
-   "titulo": "Advogado(a) | Bancário",
-   "empresa": "QCA",
-   "cidade": "Salvador",
-   "uf": "BA",
-   "modalidade": "Híbrido",
-   "tipo": "emprego",
-   "subtipo": "Efetivo",
-   "publicada": "2026-12-21",
-   "prazo": "2027-02-19",
-   "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTMwNjI5OTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [
-    {
-     "fonte": "Gupy (outra vaga igual)",
-     "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTMwNjI4OTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-    },
-    {
-     "fonte": "Gupy (outra vaga igual)",
-     "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTMwNjI1NzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-    },
-    {
-     "fonte": "Gupy (outra vaga igual)",
-     "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTMwNjIyODgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-    },
-    {
-     "fonte": "Gupy (outra vaga igual)",
-     "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTI5ODI4MjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-    },
-    {
-     "fonte": "Gupy (outra vaga igual)",
-     "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTI3ODU3NjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-    }
-   ],
    "primeira_vez": "2026-12-22T02:31:45Z"
   },
   {
@@ -1760,6 +1804,25 @@
    "primeira_vez": "2026-12-16T19:45:34Z"
   },
   {
+   "id": "vagascom-2847256",
+   "titulo": "Estágio Jurídico",
+   "empresa": "Stellantis Saúde",
+   "cidade": "Betim",
+   "uf": "MG",
+   "modalidade": "Não informada",
+   "tipo": "estagio",
+   "subtipo": "Estágio",
+   "publicada": "2026-12-16",
+   "prazo": "",
+   "link": "https://www.vagas.com.br/vagas/v2847256/estagio-juridico",
+   "fonte": "Vagas.com.br",
+   "palavras": [
+    "estágio/trainee em Direito"
+   ],
+   "outros_links": [],
+   "primeira_vez": "2026-12-16T19:45:34Z"
+  },
+  {
    "id": "gupy-13037886",
    "titulo": "Advogado (a) Sócio(a) de Serviço - Bancário",
    "empresa": "vezzilapolla.legal",
@@ -2151,30 +2214,6 @@
     }
    ],
    "primeira_vez": "2026-12-22T17:22:26Z"
-  },
-  {
-   "id": "gupy-13024582",
-   "titulo": "Assistente Jurídico (a) | Consumidor",
-   "empresa": "QCA",
-   "cidade": "Salvador",
-   "uf": "BA",
-   "modalidade": "Híbrido",
-   "tipo": "emprego",
-   "subtipo": "Efetivo",
-   "publicada": "2026-12-11",
-   "prazo": "2027-02-09",
-   "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTMwMjQ1ODIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "assistente jurídico"
-   ],
-   "outros_links": [
-    {
-     "fonte": "Gupy (outra vaga igual)",
-     "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTIxNDA4NjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-    }
-   ],
-   "primeira_vez": "2026-12-12T03:00:39Z"
   },
   {
    "id": "gupy-13023909",
@@ -3070,25 +3109,6 @@
    "primeira_vez": "2026-12-07T23:32:15Z"
   },
   {
-   "id": "vagascom-2846195",
-   "titulo": "Pessoa Advogado(a) | Vaga Exclusiva Pcd",
-   "empresa": "Rio Mais Saneamento",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "modalidade": "Não informada",
-   "tipo": "emprego",
-   "subtipo": "Pleno",
-   "publicada": "2026-12-07",
-   "prazo": "",
-   "link": "https://www.vagas.com.br/vagas/v2846195/pessoa-advogado-a-vaga-exclusiva-pcd",
-   "fonte": "Vagas.com.br",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-07T23:32:15Z"
-  },
-  {
    "id": "vagascom-2846016",
    "titulo": "Advogado(a)",
    "empresa": "Synchro",
@@ -3100,6 +3120,25 @@
    "publicada": "2026-12-07",
    "prazo": "",
    "link": "https://www.vagas.com.br/vagas/v2846016/advogado-a",
+   "fonte": "Vagas.com.br",
+   "palavras": [
+    "advogado"
+   ],
+   "outros_links": [],
+   "primeira_vez": "2026-12-07T23:32:15Z"
+  },
+  {
+   "id": "vagascom-2846195",
+   "titulo": "Pessoa Advogado(a) | Vaga Exclusiva Pcd",
+   "empresa": "Rio Mais Saneamento",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "modalidade": "Não informada",
+   "tipo": "emprego",
+   "subtipo": "Pleno",
+   "publicada": "2026-12-07",
+   "prazo": "",
+   "link": "https://www.vagas.com.br/vagas/v2846195/pessoa-advogado-a-vaga-exclusiva-pcd",
    "fonte": "Vagas.com.br",
    "palavras": [
     "advogado"
@@ -3431,25 +3470,6 @@
    "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
-   "id": "vagascom-2845747",
-   "titulo": "Advogado de Contencioso",
-   "empresa": "Kasznar Leonardos",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "modalidade": "Não informada",
-   "tipo": "emprego",
-   "subtipo": "Júnior/Trainee",
-   "publicada": "2026-12-03",
-   "prazo": "",
-   "link": "https://www.vagas.com.br/vagas/v2845747/advogado-de-contencioso",
-   "fonte": "Vagas.com.br",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
    "id": "vagascom-2844931",
    "titulo": "Advogada Plena",
    "empresa": "BELINGER INC.",
@@ -3461,6 +3481,25 @@
    "publicada": "2026-12-03",
    "prazo": "",
    "link": "https://www.vagas.com.br/vagas/v2844931/advogada-plena",
+   "fonte": "Vagas.com.br",
+   "palavras": [
+    "advogado"
+   ],
+   "outros_links": [],
+   "primeira_vez": "2026-12-04T17:39:06Z"
+  },
+  {
+   "id": "vagascom-2845747",
+   "titulo": "Advogado de Contencioso",
+   "empresa": "Kasznar Leonardos",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "modalidade": "Não informada",
+   "tipo": "emprego",
+   "subtipo": "Júnior/Trainee",
+   "publicada": "2026-12-03",
+   "prazo": "",
+   "link": "https://www.vagas.com.br/vagas/v2845747/advogado-de-contencioso",
    "fonte": "Vagas.com.br",
    "palavras": [
     "advogado"
@@ -4954,25 +4993,6 @@
    ],
    "outros_links": [],
    "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
-   "id": "gupy-12841673",
-   "titulo": "Advogado Pleno - Cível Contencioso",
-   "empresa": "Faça parte do nosso time",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "modalidade": "Híbrido",
-   "tipo": "emprego",
-   "subtipo": "Sócio/parceiro",
-   "publicada": "2026-11-24",
-   "prazo": "2027-01-04",
-   "link": "https://vagasbrasil26.gupy.io/job/eyJqb2JJZCI6MTI4NDE2NzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-17T16:14:38Z"
   },
   {
    "id": "gupy-12939981",
@@ -8550,7 +8570,7 @@
    "tipo": "estagio",
    "subtipo": "Estágio",
    "publicada": "2025-04-22",
-   "prazo": "2026-12-31",
+   "prazo": "2028-01-01",
    "link": "https://daniel-ip.gupy.io/job/eyJqb2JJZCI6OTAwNDAwNiwic291cmNlIjoiZ3VweV9wb3J0YWwifQ==?jobBoardSource=gupy_portal",
    "fonte": "Gupy",
    "palavras": [
@@ -9130,6 +9150,25 @@
    "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
+   "id": "vagascom-2847917",
+   "titulo": "Estagiário(a) Jurídico",
+   "empresa": "Hospital IGESP",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "modalidade": "Não informada",
+   "tipo": "estagio",
+   "subtipo": "Estágio",
+   "publicada": "",
+   "prazo": "",
+   "link": "https://www.vagas.com.br/vagas/v2847917/estagiario-a-juridico",
+   "fonte": "Vagas.com.br",
+   "palavras": [
+    "estágio/trainee em Direito"
+   ],
+   "outros_links": [],
+   "primeira_vez": "2026-12-22T17:22:26Z"
+  },
+  {
    "id": "vagascom-2847529",
    "titulo": "Estagiário de Direito",
    "empresa": "Confidencial",
@@ -9147,25 +9186,6 @@
    ],
    "outros_links": [],
    "primeira_vez": "2026-12-18T00:09:24Z"
-  },
-  {
-   "id": "vagascom-2847256",
-   "titulo": "Estágio Jurídico",
-   "empresa": "Stellantis Saúde",
-   "cidade": "Betim",
-   "uf": "MG",
-   "modalidade": "Não informada",
-   "tipo": "estagio",
-   "subtipo": "Estágio",
-   "publicada": "",
-   "prazo": "",
-   "link": "https://www.vagas.com.br/vagas/v2847256/estagio-juridico",
-   "fonte": "Vagas.com.br",
-   "palavras": [
-    "estágio/trainee em Direito"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-16T19:45:34Z"
   }
  ]
 }
