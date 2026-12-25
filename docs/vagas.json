@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-25T01:02:08Z",
+ "atualizado_em": "2026-12-25T17:00:18Z",
  "fontes": [
   {
    "nome": "Gupy",
@@ -10,7 +10,7 @@
   {
    "nome": "Vagas.com.br",
    "ok": true,
-   "qtd": 28,
+   "qtd": 27,
    "erro": ""
   }
  ],
@@ -383,25 +383,6 @@
    "fonte": "Gupy",
    "palavras": [
     "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-24T01:06:38Z"
-  },
-  {
-   "id": "vagascom-2848039",
-   "titulo": "Estágio Área de Direito Societário, Contratos e Mercado de Capitais",
-   "empresa": "Pironti e Moura Advogados Associados",
-   "cidade": "Curitiba",
-   "uf": "PR",
-   "modalidade": "Não informada",
-   "tipo": "estagio",
-   "subtipo": "Estágio",
-   "publicada": "2026-12-23",
-   "prazo": "",
-   "link": "https://www.vagas.com.br/vagas/v2848039/estagio-area-de-direito-societario-contratos-e-mercado-de-capitais",
-   "fonte": "Vagas.com.br",
-   "palavras": [
-    "estágio/trainee em Direito"
    ],
    "outros_links": [],
    "primeira_vez": "2026-12-24T01:06:38Z"
@@ -1435,6 +1416,25 @@
    "prazo": "2027-02-15",
    "link": "https://cmmm.gupy.io/job/eyJqb2JJZCI6MTMwNDk3NTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
    "fonte": "Gupy",
+   "palavras": [
+    "estágio/trainee em Direito"
+   ],
+   "outros_links": [],
+   "primeira_vez": "2026-12-18T00:09:24Z"
+  },
+  {
+   "id": "vagascom-2847529",
+   "titulo": "Estagiário de Direito",
+   "empresa": "Confidencial",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "modalidade": "Não informada",
+   "tipo": "estagio",
+   "subtipo": "Estágio",
+   "publicada": "2026-12-17",
+   "prazo": "",
+   "link": "https://www.vagas.com.br/vagas/v2847529/estagiario-de-direito",
+   "fonte": "Vagas.com.br",
    "palavras": [
     "estágio/trainee em Direito"
    ],
@@ -7586,25 +7586,6 @@
    "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
-   "id": "vagascom-2837720",
-   "titulo": "Estágio em Direito | Região Emea (Europe, Middle East And Africa)",
-   "empresa": "Kasznar Leonardos",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "modalidade": "Não informada",
-   "tipo": "estagio",
-   "subtipo": "Estágio",
-   "publicada": "2026-10-02",
-   "prazo": "",
-   "link": "https://www.vagas.com.br/vagas/v2837720/estagio-em-direito-regiao-emea-europe-middle-east-and-africa",
-   "fonte": "Vagas.com.br",
-   "palavras": [
-    "estágio/trainee em Direito"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
    "id": "gupy-12658212",
    "titulo": "Analista de Compliance Pleno - São Paulo",
    "empresa": "Vagas Confidenciais",
@@ -9093,6 +9074,25 @@
    "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
+   "id": "vagascom-2848039",
+   "titulo": "Estágio Área de Direito Societário, Contratos e Mercado de Capitais",
+   "empresa": "Pironti e Moura Advogados Associados",
+   "cidade": "Curitiba",
+   "uf": "PR",
+   "modalidade": "Não informada",
+   "tipo": "estagio",
+   "subtipo": "Estágio",
+   "publicada": "",
+   "prazo": "",
+   "link": "https://www.vagas.com.br/vagas/v2848039/estagio-area-de-direito-societario-contratos-e-mercado-de-capitais",
+   "fonte": "Vagas.com.br",
+   "palavras": [
+    "estágio/trainee em Direito"
+   ],
+   "outros_links": [],
+   "primeira_vez": "2026-12-24T01:06:38Z"
+  },
+  {
    "id": "vagascom-2847917",
    "titulo": "Estagiário(a) Jurídico",
    "empresa": "Hospital IGESP",
@@ -9110,25 +9110,6 @@
    ],
    "outros_links": [],
    "primeira_vez": "2026-12-22T17:22:26Z"
-  },
-  {
-   "id": "vagascom-2847529",
-   "titulo": "Estagiário de Direito",
-   "empresa": "Confidencial",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "modalidade": "Não informada",
-   "tipo": "estagio",
-   "subtipo": "Estágio",
-   "publicada": "",
-   "prazo": "",
-   "link": "https://www.vagas.com.br/vagas/v2847529/estagiario-de-direito",
-   "fonte": "Vagas.com.br",
-   "palavras": [
-    "estágio/trainee em Direito"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-18T00:09:24Z"
   }
  ]
 }
