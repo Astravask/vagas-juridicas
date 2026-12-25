@@ -1,10 +1,10 @@
 {
- "atualizado_em": "2026-12-24T16:59:13Z",
+ "atualizado_em": "2026-12-25T01:02:08Z",
  "fontes": [
   {
    "nome": "Gupy",
    "ok": true,
-   "qtd": 492,
+   "qtd": 489,
    "erro": ""
   },
   {
@@ -1328,25 +1328,6 @@
    "primeira_vez": "2026-12-18T16:02:08Z"
   },
   {
-   "id": "gupy-13048661",
-   "titulo": "ADVOGADO (A) II",
-   "empresa": "Energisa",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "modalidade": "Presencial",
-   "tipo": "emprego",
-   "subtipo": "Efetivo",
-   "publicada": "2026-12-17",
-   "prazo": "2026-12-24",
-   "link": "https://grupoenergisa.gupy.io/job/eyJqb2JJZCI6MTMwNDg2NjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-18T00:09:24Z"
-  },
-  {
    "id": "gupy-12889674",
    "titulo": "Advogado(a) Sênior",
    "empresa": "Suhai Seguradora",
@@ -2425,25 +2406,6 @@
    "primeira_vez": "2026-12-12T03:00:39Z"
   },
   {
-   "id": "gupy-13017590",
-   "titulo": "Estágio Jurídico Tributário - Vaga Afirmativa para pessoas Pretas, Pardas e/ou Indígenas",
-   "empresa": "BAT Brasil",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "modalidade": "Híbrido",
-   "tipo": "estagio",
-   "subtipo": "Estágio",
-   "publicada": "2026-12-10",
-   "prazo": "2026-12-24",
-   "link": "https://bat.gupy.io/job/eyJqb2JJZCI6MTMwMTc1OTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "estágio/trainee em Direito"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-18T00:09:24Z"
-  },
-  {
    "id": "gupy-1000020866",
    "titulo": "ESTAGIO PÓS GRADUAÇÃO EM DIREITO - CONTROLADORIA JURIDICA",
    "empresa": "MARGARETH FREITAS SOCIEDADE INDIVIDUAL DE ADVOCACIA",
@@ -2474,25 +2436,6 @@
    "publicada": "2026-12-10",
    "prazo": "2027-01-31",
    "link": "https://uol.gupy.io/job/eyJqb2JJZCI6MTE3NDgwMTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-11T03:00:45Z"
-  },
-  {
-   "id": "gupy-13017967",
-   "titulo": "Advogado(a) Cível Pleno",
-   "empresa": "Raízen",
-   "cidade": "Piracicaba",
-   "uf": "SP",
-   "modalidade": "Presencial",
-   "tipo": "emprego",
-   "subtipo": "Efetivo",
-   "publicada": "2026-12-10",
-   "prazo": "2026-12-24",
-   "link": "https://genteraizen.gupy.io/job/eyJqb2JJZCI6MTMwMTc5NjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
    "fonte": "Gupy",
    "palavras": [
     "advogado"
