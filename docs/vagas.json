@@ -1,10 +1,10 @@
 {
- "atualizado_em": "2026-12-25T17:00:18Z",
+ "atualizado_em": "2026-12-26T00:51:36Z",
  "fontes": [
   {
    "nome": "Gupy",
    "ok": true,
-   "qtd": 489,
+   "qtd": 477,
    "erro": ""
   },
   {
@@ -265,10 +265,6 @@
     {
      "fonte": "Gupy (outra vaga igual)",
      "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTMwMjQ1ODIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-    },
-    {
-     "fonte": "Gupy (outra vaga igual)",
-     "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTIxNDA4NjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
     }
    ],
    "primeira_vez": "2026-12-24T16:59:13Z"
@@ -430,10 +426,6 @@
     {
      "fonte": "Gupy (outra vaga igual)",
      "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTI5NjE1OTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-    },
-    {
-     "fonte": "Gupy (outra vaga igual)",
-     "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTI3ODYxMzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
     }
    ],
    "primeira_vez": "2026-12-23T16:59:39Z"
@@ -796,10 +788,6 @@
     {
      "fonte": "Gupy (outra vaga igual)",
      "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTI5ODI4MjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-    },
-    {
-     "fonte": "Gupy (outra vaga igual)",
-     "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTI3ODU3NjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
     }
    ],
    "primeira_vez": "2026-12-24T16:59:13Z"
@@ -1475,26 +1463,6 @@
    "fonte": "Gupy",
    "palavras": [
     "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-17T16:14:38Z"
-  },
-  {
-   "id": "gupy-13042546",
-   "titulo": "Advogado(a) Sênior – Compliance e Governança Corporativa",
-   "empresa": "Rumo Logística",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "modalidade": "Híbrido",
-   "tipo": "emprego",
-   "subtipo": "Efetivo",
-   "publicada": "2026-12-17",
-   "prazo": "2026-12-25",
-   "link": "https://rumolog.gupy.io/job/eyJqb2JJZCI6MTMwNDI1NDYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "advogado",
-    "compliance"
    ],
    "outros_links": [],
    "primeira_vez": "2026-12-17T16:14:38Z"
@@ -4729,25 +4697,6 @@
    "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
-   "id": "gupy-12946508",
-   "titulo": "Advogado Cível Estratégico",
-   "empresa": "SiqueiraCastro",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "modalidade": "Híbrido",
-   "tipo": "emprego",
-   "subtipo": "Sócio/parceiro",
-   "publicada": "2026-11-25",
-   "prazo": "2026-12-25",
-   "link": "https://siqueiracastro.gupy.io/job/eyJqb2JJZCI6MTI5NDY1MDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
    "id": "gupy-12904646",
    "titulo": "Advogado Sênior - Contencioso Cível",
    "empresa": "Machado Meyer Advogados",
@@ -4873,25 +4822,6 @@
    "publicada": "2026-11-25",
    "prazo": "2027-01-24",
    "link": "https://alupar.gupy.io/job/eyJqb2JJZCI6MTI5NDYyNjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "compliance"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
-   "id": "gupy-12944076",
-   "titulo": "Analista de Compliance Sr",
-   "empresa": "Unimed CNU",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "modalidade": "Híbrido",
-   "tipo": "emprego",
-   "subtipo": "Efetivo",
-   "publicada": "2026-11-25",
-   "prazo": "2026-12-25",
-   "link": "https://unimedcnu.gupy.io/job/eyJqb2JJZCI6MTI5NDQwNzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
    "fonte": "Gupy",
    "palavras": [
     "compliance"
@@ -5169,25 +5099,6 @@
    ],
    "outros_links": [],
    "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
-   "id": "gupy-12851417",
-   "titulo": "[ Programa de Estágio ] Jurídico Banco Comercial",
-   "empresa": "Quem somos",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "modalidade": "Híbrido",
-   "tipo": "estagio",
-   "subtipo": "Estágio",
-   "publicada": "2026-11-19",
-   "prazo": "2026-12-25",
-   "link": "https://abcbrasil.gupy.io/job/eyJqb2JJZCI6MTI4NTE0MTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "estágio/trainee em Direito"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-07T23:32:15Z"
   },
   {
    "id": "gupy-12923470",
@@ -6864,12 +6775,7 @@
    "palavras": [
     "assistente jurídico"
    ],
-   "outros_links": [
-    {
-     "fonte": "Gupy (outra vaga igual)",
-     "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTI3ODQ3MTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-    }
-   ],
+   "outros_links": [],
    "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
@@ -6909,49 +6815,6 @@
    ],
    "outros_links": [],
    "primeira_vez": "2026-12-11T03:00:45Z"
-  },
-  {
-   "id": "gupy-12785158",
-   "titulo": "Assistente Jurídico | Bancário",
-   "empresa": "QCA",
-   "cidade": "Recife",
-   "uf": "PE",
-   "modalidade": "Híbrido",
-   "tipo": "emprego",
-   "subtipo": "Associado",
-   "publicada": "2026-10-26",
-   "prazo": "2026-12-25",
-   "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTI3ODUxNTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "assistente jurídico"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
-   "id": "gupy-12784304",
-   "titulo": "Assistente Jurídico | Consumidor",
-   "empresa": "QCA",
-   "cidade": "Recife",
-   "uf": "PE",
-   "modalidade": "Híbrido",
-   "tipo": "emprego",
-   "subtipo": "Efetivo",
-   "publicada": "2026-10-26",
-   "prazo": "2026-12-25",
-   "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTI3ODQzMDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "assistente jurídico"
-   ],
-   "outros_links": [
-    {
-     "fonte": "Gupy (outra vaga igual)",
-     "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTI3ODM4OTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-    }
-   ],
-   "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
    "id": "gupy-12782805",
