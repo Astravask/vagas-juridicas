@@ -1,10 +1,10 @@
 {
- "atualizado_em": "2026-12-26T15:59:30Z",
+ "atualizado_em": "2026-12-27T00:19:18Z",
  "fontes": [
   {
    "nome": "Gupy",
    "ok": true,
-   "qtd": 477,
+   "qtd": 475,
    "erro": ""
   },
   {
@@ -3020,25 +3020,6 @@
    "primeira_vez": "2026-12-07T23:32:15Z"
   },
   {
-   "id": "vagascom-2846195",
-   "titulo": "Pessoa Advogado(a) | Vaga Exclusiva Pcd",
-   "empresa": "Rio Mais Saneamento",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "modalidade": "Não informada",
-   "tipo": "emprego",
-   "subtipo": "Pleno",
-   "publicada": "2026-12-07",
-   "prazo": "",
-   "link": "https://www.vagas.com.br/vagas/v2846195/pessoa-advogado-a-vaga-exclusiva-pcd",
-   "fonte": "Vagas.com.br",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-07T23:32:15Z"
-  },
-  {
    "id": "vagascom-2846016",
    "titulo": "Advogado(a)",
    "empresa": "Synchro",
@@ -3050,6 +3031,25 @@
    "publicada": "2026-12-07",
    "prazo": "",
    "link": "https://www.vagas.com.br/vagas/v2846016/advogado-a",
+   "fonte": "Vagas.com.br",
+   "palavras": [
+    "advogado"
+   ],
+   "outros_links": [],
+   "primeira_vez": "2026-12-07T23:32:15Z"
+  },
+  {
+   "id": "vagascom-2846195",
+   "titulo": "Pessoa Advogado(a) | Vaga Exclusiva Pcd",
+   "empresa": "Rio Mais Saneamento",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "modalidade": "Não informada",
+   "tipo": "emprego",
+   "subtipo": "Pleno",
+   "publicada": "2026-12-07",
+   "prazo": "",
+   "link": "https://www.vagas.com.br/vagas/v2846195/pessoa-advogado-a-vaga-exclusiva-pcd",
    "fonte": "Vagas.com.br",
    "palavras": [
     "advogado"
@@ -3381,25 +3381,6 @@
    "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
-   "id": "vagascom-2845747",
-   "titulo": "Advogado de Contencioso",
-   "empresa": "Kasznar Leonardos",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "modalidade": "Não informada",
-   "tipo": "emprego",
-   "subtipo": "Júnior/Trainee",
-   "publicada": "2026-12-03",
-   "prazo": "",
-   "link": "https://www.vagas.com.br/vagas/v2845747/advogado-de-contencioso",
-   "fonte": "Vagas.com.br",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
    "id": "vagascom-2844931",
    "titulo": "Advogada Plena",
    "empresa": "BELINGER INC.",
@@ -3411,6 +3392,25 @@
    "publicada": "2026-12-03",
    "prazo": "",
    "link": "https://www.vagas.com.br/vagas/v2844931/advogada-plena",
+   "fonte": "Vagas.com.br",
+   "palavras": [
+    "advogado"
+   ],
+   "outros_links": [],
+   "primeira_vez": "2026-12-04T17:39:06Z"
+  },
+  {
+   "id": "vagascom-2845747",
+   "titulo": "Advogado de Contencioso",
+   "empresa": "Kasznar Leonardos",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "modalidade": "Não informada",
+   "tipo": "emprego",
+   "subtipo": "Júnior/Trainee",
+   "publicada": "2026-12-03",
+   "prazo": "",
+   "link": "https://www.vagas.com.br/vagas/v2845747/advogado-de-contencioso",
    "fonte": "Vagas.com.br",
    "palavras": [
     "advogado"
@@ -6095,25 +6095,6 @@
    "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
-   "id": "gupy-12789144",
-   "titulo": "Advogado(a) Trabalhista",
-   "empresa": "Fragata e Antunes Advogados",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "modalidade": "Híbrido",
-   "tipo": "emprego",
-   "subtipo": "Associado",
-   "publicada": "2026-11-05",
-   "prazo": "2026-12-26",
-   "link": "https://fragataeantunes.gupy.io/job/eyJqb2JJZCI6MTI3ODkxNDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-16T19:45:34Z"
-  },
-  {
    "id": "gupy-12827678",
    "titulo": "Advogado(a) Jr. | Contratos",
    "empresa": "Vagas Banco Sofisa",
@@ -6758,25 +6739,6 @@
    ],
    "outros_links": [],
    "primeira_vez": "2026-12-22T17:22:26Z"
-  },
-  {
-   "id": "gupy-12794043",
-   "titulo": "Assistente Jurídico | Bancário",
-   "empresa": "QCA",
-   "cidade": "João Pessoa",
-   "uf": "PB",
-   "modalidade": "Híbrido",
-   "tipo": "emprego",
-   "subtipo": "Efetivo",
-   "publicada": "2026-10-27",
-   "prazo": "2026-12-26",
-   "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTI3OTQwNDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "assistente jurídico"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
    "id": "gupy-12784158",
