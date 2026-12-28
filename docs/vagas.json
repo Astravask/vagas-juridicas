@@ -1,10 +1,10 @@
 {
- "atualizado_em": "2026-12-27T16:46:30Z",
+ "atualizado_em": "2026-12-28T00:32:10Z",
  "fontes": [
   {
    "nome": "Gupy",
    "ok": true,
-   "qtd": 475,
+   "qtd": 471,
    "erro": ""
   },
   {
@@ -2000,25 +2000,6 @@
    "publicada": "2026-12-14",
    "prazo": "2027-01-26",
    "link": "https://digio.gupy.io/job/eyJqb2JJZCI6MTI4OTg2NTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-15T07:17:14Z"
-  },
-  {
-   "id": "gupy-13029987",
-   "titulo": "Advogado(a) PL",
-   "empresa": "Ipiranga",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "modalidade": "Híbrido",
-   "tipo": "emprego",
-   "subtipo": "Efetivo",
-   "publicada": "2026-12-14",
-   "prazo": "2026-12-27",
-   "link": "https://ipiranga.gupy.io/job/eyJqb2JJZCI6MTMwMjk5ODcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
    "fonte": "Gupy",
    "palavras": [
     "advogado"
@@ -6627,63 +6608,6 @@
    "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
-   "id": "gupy-12802100",
-   "titulo": "ADVOGADO ESPECIALISTA EM CONTRATOS E REFORMA TRIBUTÁRIA - TEMPORÁRIO (6 MESES)",
-   "empresa": "GRUPO BFFC",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "modalidade": "Presencial",
-   "tipo": "emprego",
-   "subtipo": "Temporário",
-   "publicada": "2026-10-28",
-   "prazo": "2026-12-27",
-   "link": "https://bffc.gupy.io/job/eyJqb2JJZCI6MTI4MDIxMDAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
-   "id": "gupy-12799329",
-   "titulo": "ADVOGADO SR - CAMBORIU/SC",
-   "empresa": "Aegea Saneamento",
-   "cidade": "Camboriú",
-   "uf": "SC",
-   "modalidade": "Presencial",
-   "tipo": "emprego",
-   "subtipo": "Efetivo",
-   "publicada": "2026-10-28",
-   "prazo": "2026-12-27",
-   "link": "https://aegea.gupy.io/job/eyJqb2JJZCI6MTI3OTkzMjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
-   "id": "gupy-12797882",
-   "titulo": "Advogado (a) Pleno | Tributário",
-   "empresa": "Confidencial",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "modalidade": "Híbrido",
-   "tipo": "emprego",
-   "subtipo": "Efetivo",
-   "publicada": "2026-10-28",
-   "prazo": "2026-12-27",
-   "link": "https://tconfidencials.gupy.io/job/eyJqb2JJZCI6MTI3OTc4ODIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
    "id": "gupy-12798029",
    "titulo": "Analista Tax Digital / Tax Compliance - Rio de Janeiro",
    "empresa": "BIP Brasil",
@@ -8357,7 +8281,7 @@
    "tipo": "emprego",
    "subtipo": "Banco de talentos",
    "publicada": "2024-09-30",
-   "prazo": "",
+   "prazo": "1970-01-01",
    "link": "https://soutocorrea.gupy.io/job/eyJqb2JJZCI6Nzg4OTY1NSwic291cmNlIjoiZ3VweV9wb3J0YWwifQ==?jobBoardSource=gupy_portal",
    "fonte": "Gupy",
    "palavras": [
