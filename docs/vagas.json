@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-31T01:29:04Z",
+ "atualizado_em": "2026-12-31T17:41:36Z",
  "fontes": [
   {
    "nome": "Gupy",
    "ok": true,
-   "qtd": 434,
+   "qtd": 435,
    "erro": ""
   },
   {
    "nome": "Vagas.com.br",
    "ok": true,
-   "qtd": 26,
+   "qtd": 27,
    "erro": ""
   }
  ],
@@ -245,6 +245,25 @@
   }
  ],
  "vagas": [
+  {
+   "id": "gupy-13088582",
+   "titulo": "ANALISTA DE COMPLIANCE",
+   "empresa": "Tambasa Atacadistas",
+   "cidade": "Contagem",
+   "uf": "MG",
+   "modalidade": "Presencial",
+   "tipo": "emprego",
+   "subtipo": "Efetivo",
+   "publicada": "2026-12-31",
+   "prazo": "2027-02-28",
+   "link": "https://tambasa.gupy.io/job/eyJqb2JJZCI6MTMwODg1ODIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+   "fonte": "Gupy",
+   "palavras": [
+    "compliance"
+   ],
+   "outros_links": [],
+   "primeira_vez": "2026-12-31T17:41:36Z"
+  },
   {
    "id": "gupy-13089699",
    "titulo": "0914 - Sicredi Celeiro Centro Oeste | Assistente Jurídico - São Gabriel do Oeste - MS (Sede)",
@@ -507,25 +526,6 @@
    "fonte": "Gupy",
    "palavras": [
     "compliance"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-29T17:40:54Z"
-  },
-  {
-   "id": "vagascom-2848227",
-   "titulo": "Advogado Pleno",
-   "empresa": "BRASIL TERMINAL PORTUÁRIO",
-   "cidade": "Santos",
-   "uf": "SP",
-   "modalidade": "Não informada",
-   "tipo": "emprego",
-   "subtipo": "Pleno",
-   "publicada": "2026-12-29",
-   "prazo": "",
-   "link": "https://www.vagas.com.br/vagas/v2848227/advogado-pleno",
-   "fonte": "Vagas.com.br",
-   "palavras": [
-    "advogado"
    ],
    "outros_links": [],
    "primeira_vez": "2026-12-29T17:40:54Z"
@@ -835,6 +835,25 @@
    "fonte": "Gupy",
    "palavras": [
     "advogado"
+   ],
+   "outros_links": [],
+   "primeira_vez": "2026-12-24T01:06:38Z"
+  },
+  {
+   "id": "vagascom-2848039",
+   "titulo": "Estágio Área de Direito Societário, Contratos e Mercado de Capitais",
+   "empresa": "Pironti e Moura Advogados Associados",
+   "cidade": "Curitiba",
+   "uf": "PR",
+   "modalidade": "Não informada",
+   "tipo": "estagio",
+   "subtipo": "Estágio",
+   "publicada": "2026-12-23",
+   "prazo": "",
+   "link": "https://www.vagas.com.br/vagas/v2848039/estagio-area-de-direito-societario-contratos-e-mercado-de-capitais",
+   "fonte": "Vagas.com.br",
+   "palavras": [
+    "estágio/trainee em Direito"
    ],
    "outros_links": [],
    "primeira_vez": "2026-12-24T01:06:38Z"
@@ -3221,25 +3240,6 @@
    "primeira_vez": "2026-12-07T23:32:15Z"
   },
   {
-   "id": "vagascom-2846195",
-   "titulo": "Pessoa Advogado(a) | Vaga Exclusiva Pcd",
-   "empresa": "Rio Mais Saneamento",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "modalidade": "Não informada",
-   "tipo": "emprego",
-   "subtipo": "Pleno",
-   "publicada": "2026-12-07",
-   "prazo": "",
-   "link": "https://www.vagas.com.br/vagas/v2846195/pessoa-advogado-a-vaga-exclusiva-pcd",
-   "fonte": "Vagas.com.br",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-07T23:32:15Z"
-  },
-  {
    "id": "vagascom-2846016",
    "titulo": "Advogado(a)",
    "empresa": "Synchro",
@@ -3251,6 +3251,25 @@
    "publicada": "2026-12-07",
    "prazo": "",
    "link": "https://www.vagas.com.br/vagas/v2846016/advogado-a",
+   "fonte": "Vagas.com.br",
+   "palavras": [
+    "advogado"
+   ],
+   "outros_links": [],
+   "primeira_vez": "2026-12-07T23:32:15Z"
+  },
+  {
+   "id": "vagascom-2846195",
+   "titulo": "Pessoa Advogado(a) | Vaga Exclusiva Pcd",
+   "empresa": "Rio Mais Saneamento",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "modalidade": "Não informada",
+   "tipo": "emprego",
+   "subtipo": "Pleno",
+   "publicada": "2026-12-07",
+   "prazo": "",
+   "link": "https://www.vagas.com.br/vagas/v2846195/pessoa-advogado-a-vaga-exclusiva-pcd",
    "fonte": "Vagas.com.br",
    "palavras": [
     "advogado"
@@ -3808,6 +3827,25 @@
    ],
    "outros_links": [],
    "primeira_vez": "2026-12-04T17:39:06Z"
+  },
+  {
+   "id": "vagascom-2845399",
+   "titulo": "Analista de Comércio Exterior Jr. (Trade Compliance)",
+   "empresa": "Hyundai Mobis Brasil",
+   "cidade": "Piracicaba",
+   "uf": "SP",
+   "modalidade": "Não informada",
+   "tipo": "emprego",
+   "subtipo": "Júnior/Trainee",
+   "publicada": "2026-12-01",
+   "prazo": "",
+   "link": "https://www.vagas.com.br/vagas/v2845399/analista-de-comercio-exterior-jr-trade-compliance",
+   "fonte": "Vagas.com.br",
+   "palavras": [
+    "compliance"
+   ],
+   "outros_links": [],
+   "primeira_vez": "2026-12-31T17:41:36Z"
   },
   {
    "id": "gupy-12968759",
@@ -8311,6 +8349,25 @@
    "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
+   "id": "vagascom-2848227",
+   "titulo": "Advogado Pleno",
+   "empresa": "BRASIL TERMINAL PORTUÁRIO",
+   "cidade": "Santos",
+   "uf": "SP",
+   "modalidade": "Não informada",
+   "tipo": "emprego",
+   "subtipo": "Pleno",
+   "publicada": "",
+   "prazo": "",
+   "link": "https://www.vagas.com.br/vagas/v2848227/advogado-pleno",
+   "fonte": "Vagas.com.br",
+   "palavras": [
+    "advogado"
+   ],
+   "outros_links": [],
+   "primeira_vez": "2026-12-29T17:40:54Z"
+  },
+  {
    "id": "vagascom-2848197",
    "titulo": "Advogado(a) - 122971",
    "empresa": "Confidencial",
@@ -8328,25 +8385,6 @@
    ],
    "outros_links": [],
    "primeira_vez": "2026-12-28T20:35:42Z"
-  },
-  {
-   "id": "vagascom-2848039",
-   "titulo": "Estágio Área de Direito Societário, Contratos e Mercado de Capitais",
-   "empresa": "Pironti e Moura Advogados Associados",
-   "cidade": "Curitiba",
-   "uf": "PR",
-   "modalidade": "Não informada",
-   "tipo": "estagio",
-   "subtipo": "Estágio",
-   "publicada": "",
-   "prazo": "",
-   "link": "https://www.vagas.com.br/vagas/v2848039/estagio-area-de-direito-societario-contratos-e-mercado-de-capitais",
-   "fonte": "Vagas.com.br",
-   "palavras": [
-    "estágio/trainee em Direito"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-24T01:06:38Z"
   }
  ]
 }
