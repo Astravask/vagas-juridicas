@@ -1,10 +1,10 @@
 {
- "atualizado_em": "2026-12-30T17:26:04Z",
+ "atualizado_em": "2026-12-31T01:29:04Z",
  "fontes": [
   {
    "nome": "Gupy",
    "ok": true,
-   "qtd": 448,
+   "qtd": 434,
    "erro": ""
   },
   {
@@ -245,6 +245,82 @@
   }
  ],
  "vagas": [
+  {
+   "id": "gupy-13089699",
+   "titulo": "0914 - Sicredi Celeiro Centro Oeste | Assistente Jurídico - São Gabriel do Oeste - MS (Sede)",
+   "empresa": "Sicredi",
+   "cidade": "São Gabriel do Oeste",
+   "uf": "MS",
+   "modalidade": "Presencial",
+   "tipo": "emprego",
+   "subtipo": "Efetivo",
+   "publicada": "2026-12-30",
+   "prazo": "2027-01-29",
+   "link": "https://sicredi.gupy.io/job/eyJqb2JJZCI6MTMwODk2OTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+   "fonte": "Gupy",
+   "palavras": [
+    "assistente jurídico"
+   ],
+   "outros_links": [],
+   "primeira_vez": "2026-12-31T01:29:04Z"
+  },
+  {
+   "id": "gupy-12882390",
+   "titulo": "Advogado(a) Pleno Consultivo e Contratos",
+   "empresa": "Suhai Seguradora",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "modalidade": "Híbrido",
+   "tipo": "emprego",
+   "subtipo": "Efetivo",
+   "publicada": "2026-12-30",
+   "prazo": "2027-01-18",
+   "link": "https://suhaiseguradora.gupy.io/job/eyJqb2JJZCI6MTI4ODIzOTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+   "fonte": "Gupy",
+   "palavras": [
+    "advogado"
+   ],
+   "outros_links": [],
+   "primeira_vez": "2026-12-31T01:29:04Z"
+  },
+  {
+   "id": "gupy-1000021362",
+   "titulo": "Advogado(a) - Consultor(a) Documental",
+   "empresa": "ValidareMED",
+   "cidade": "",
+   "uf": "",
+   "modalidade": "Remoto",
+   "tipo": "emprego",
+   "subtipo": "PJ",
+   "publicada": "2026-12-30",
+   "prazo": "2027-01-29",
+   "link": "https://vaga-ja.com/vagas/telemed-academy/advogadoa-consultora-documental-1?jobBoardSource=gupy_portal",
+   "fonte": "Gupy",
+   "palavras": [
+    "advogado"
+   ],
+   "outros_links": [],
+   "primeira_vez": "2026-12-31T01:29:04Z"
+  },
+  {
+   "id": "gupy-13088673",
+   "titulo": "Estágio em Direito - Contencioso Cível (3° ao 5° Semestre)",
+   "empresa": "LBCA - Lee, Brock, Camargo Advogados",
+   "cidade": "",
+   "uf": "",
+   "modalidade": "Remoto",
+   "tipo": "estagio",
+   "subtipo": "Estágio",
+   "publicada": "2026-12-30",
+   "prazo": "2027-01-08",
+   "link": "https://lbca.gupy.io/job/eyJqb2JJZCI6MTMwODg2NzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+   "fonte": "Gupy",
+   "palavras": [
+    "estágio/trainee em Direito"
+   ],
+   "outros_links": [],
+   "primeira_vez": "2026-12-31T01:29:04Z"
+  },
   {
    "id": "gupy-13083635",
    "titulo": "Assistente Jurídico",
@@ -543,25 +619,6 @@
    ],
    "outros_links": [],
    "primeira_vez": "2026-12-29T03:27:16Z"
-  },
-  {
-   "id": "gupy-13029234",
-   "titulo": "ADVOGADO(A) PLENO",
-   "empresa": "Ibema",
-   "cidade": "Curitiba",
-   "uf": "PR",
-   "modalidade": "Híbrido",
-   "tipo": "emprego",
-   "subtipo": "Efetivo",
-   "publicada": "2026-12-28",
-   "prazo": "2027-02-12",
-   "link": "https://ibema.gupy.io/job/eyJqb2JJZCI6MTMwMjkyMzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-28T20:35:42Z"
   },
   {
    "id": "gupy-13052923",
@@ -1156,6 +1213,38 @@
    "primeira_vez": "2026-12-22T17:22:26Z"
   },
   {
+   "id": "gupy-13063087",
+   "titulo": "Estágio em Direito | Securitário",
+   "empresa": "QCA",
+   "cidade": "Recife",
+   "uf": "PE",
+   "modalidade": "Híbrido",
+   "tipo": "estagio",
+   "subtipo": "Estágio",
+   "publicada": "2026-12-21",
+   "prazo": "2027-02-19",
+   "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTMwNjMwODcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+   "fonte": "Gupy",
+   "palavras": [
+    "estágio/trainee em Direito"
+   ],
+   "outros_links": [
+    {
+     "fonte": "Gupy (outra vaga igual)",
+     "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTMwNTY4NTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+    },
+    {
+     "fonte": "Gupy (outra vaga igual)",
+     "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTMwNDE0ODQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+    },
+    {
+     "fonte": "Gupy (outra vaga igual)",
+     "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTMwMDkxODMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+    }
+   ],
+   "primeira_vez": "2026-12-31T01:29:04Z"
+  },
+  {
    "id": "gupy-13062577",
    "titulo": "Advogado(a) | Bancário",
    "empresa": "QCA",
@@ -1219,46 +1308,6 @@
     "advogado"
    ],
    "outros_links": [],
-   "primeira_vez": "2026-12-22T02:31:45Z"
-  },
-  {
-   "id": "gupy-13063153",
-   "titulo": "Estágio em Direito | Securitário",
-   "empresa": "QCA",
-   "cidade": "Recife",
-   "uf": "PE",
-   "modalidade": "Híbrido",
-   "tipo": "estagio",
-   "subtipo": "Estágio",
-   "publicada": "2026-12-21",
-   "prazo": "2027-02-19",
-   "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTMwNjMxNTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "estágio/trainee em Direito"
-   ],
-   "outros_links": [
-    {
-     "fonte": "Gupy (outra vaga igual)",
-     "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTMwNjMwODcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-    },
-    {
-     "fonte": "Gupy (outra vaga igual)",
-     "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTMwNTY4NTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-    },
-    {
-     "fonte": "Gupy (outra vaga igual)",
-     "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTMwNDE0ODQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-    },
-    {
-     "fonte": "Gupy (outra vaga igual)",
-     "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTMwMDkxODMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-    },
-    {
-     "fonte": "Gupy (outra vaga igual)",
-     "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTE1NTA2MDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-    }
-   ],
    "primeira_vez": "2026-12-22T02:31:45Z"
   },
   {
@@ -1376,10 +1425,6 @@
     {
      "fonte": "Gupy (outra vaga igual)",
      "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTMwNjIwNTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
-    },
-    {
-     "fonte": "Gupy (outra vaga igual)",
-     "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTMwMzk0NjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
     },
     {
      "fonte": "Gupy (outra vaga igual)",
@@ -2720,25 +2765,6 @@
    "primeira_vez": "2026-12-11T03:00:45Z"
   },
   {
-   "id": "gupy-13015361",
-   "titulo": "ADVOGADO (A) III",
-   "empresa": "Voltz, a Fintech da Energisa",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "modalidade": "Híbrido",
-   "tipo": "emprego",
-   "subtipo": "Efetivo",
-   "publicada": "2026-12-10",
-   "prazo": "2026-12-30",
-   "link": "https://voltz.gupy.io/job/eyJqb2JJZCI6MTMwMTUzNjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-11T03:00:45Z"
-  },
-  {
    "id": "gupy-1000020867",
    "titulo": "Estágio em Direito - Acordos Trabalhistas e Atendimento Jurídico",
    "empresa": "Empresa Confidencial",
@@ -2815,25 +2841,6 @@
    "primeira_vez": "2026-12-15T07:17:14Z"
   },
   {
-   "id": "gupy-13011117",
-   "titulo": "Assistente Administrativo - Jurídico",
-   "empresa": "Usina Santa Adélia",
-   "cidade": "Jaboticabal",
-   "uf": "SP",
-   "modalidade": "Presencial",
-   "tipo": "emprego",
-   "subtipo": "Efetivo",
-   "publicada": "2026-12-09",
-   "prazo": "2026-12-31",
-   "link": "https://usinasantaadelia.gupy.io/job/eyJqb2JJZCI6MTMwMTExMTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "assistente jurídico"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-10T00:32:55Z"
-  },
-  {
    "id": "gupy-13010516",
    "titulo": "Assistente Jurídico - Foco em Relacionamento com Cliente",
    "empresa": "GrupoVillela | Gestão de Carreiras",
@@ -2845,25 +2852,6 @@
    "publicada": "2026-12-09",
    "prazo": "2027-01-09",
    "link": "https://villelabrasilbank.gupy.io/job/eyJqb2JJZCI6MTMwMTA1MTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "assistente jurídico"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-10T00:32:55Z"
-  },
-  {
-   "id": "gupy-12994324",
-   "titulo": "Assistente Jurídico- Contratos 12/2026_01/2027",
-   "empresa": "Microset Tecnologia",
-   "cidade": "Ribeirão Preto",
-   "uf": "SP",
-   "modalidade": "Presencial",
-   "tipo": "emprego",
-   "subtipo": "Efetivo",
-   "publicada": "2026-12-09",
-   "prazo": "2026-12-30",
-   "link": "https://vagasmicroset.gupy.io/job/eyJqb2JJZCI6MTI5OTQzMjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
    "fonte": "Gupy",
    "palavras": [
     "assistente jurídico"
@@ -3613,25 +3601,6 @@
    "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
-   "id": "gupy-12977248",
-   "titulo": "Assistente Jurídico Jr",
-   "empresa": "Confidencial",
-   "cidade": "Porto Alegre",
-   "uf": "RS",
-   "modalidade": "Híbrido",
-   "tipo": "emprego",
-   "subtipo": "Efetivo",
-   "publicada": "2026-12-02",
-   "prazo": "2026-12-30",
-   "link": "https://escritorio-confidencial.gupy.io/job/eyJqb2JJZCI6MTI5NzcyNDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "assistente jurídico"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
    "id": "gupy-12938479",
    "titulo": "Advogado Júnior de Gestão Patrimonial, Família e Sucessões",
    "empresa": "Mattos Filho",
@@ -3922,44 +3891,6 @@
    "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
-   "id": "gupy-12967982",
-   "titulo": "Advogado(a) Pleno Contencioso Cível e Direito Digital",
-   "empresa": "LBCA - Lee, Brock, Camargo Advogados",
-   "cidade": "",
-   "uf": "",
-   "modalidade": "Remoto",
-   "tipo": "emprego",
-   "subtipo": "Efetivo",
-   "publicada": "2026-12-01",
-   "prazo": "2026-12-30",
-   "link": "https://lbca.gupy.io/job/eyJqb2JJZCI6MTI5Njc5ODIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
-   "id": "gupy-12965232",
-   "titulo": "Advogado(a) Sênior",
-   "empresa": "Cacau Show",
-   "cidade": "Itapevi",
-   "uf": "SP",
-   "modalidade": "Presencial",
-   "tipo": "emprego",
-   "subtipo": "Efetivo",
-   "publicada": "2026-12-01",
-   "prazo": "2026-12-30",
-   "link": "https://cacaushow.gupy.io/job/eyJqb2JJZCI6MTI5NjUyMzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
    "id": "gupy-12968073",
    "titulo": "ANALISTA DE COMPLIANCE PL - CANAL DE DENÚNCIA",
    "empresa": "Cogna Educação",
@@ -4226,25 +4157,6 @@
    "fonte": "Gupy",
    "palavras": [
     "compliance"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
-   "id": "gupy-12961977",
-   "titulo": "Estágio em Direito | Direito Público",
-   "empresa": "QCA",
-   "cidade": "Recife",
-   "uf": "PE",
-   "modalidade": "Híbrido",
-   "tipo": "estagio",
-   "subtipo": "Estágio",
-   "publicada": "2026-11-30",
-   "prazo": "2027-01-29",
-   "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTI5NjE5NzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "estágio/trainee em Direito"
    ],
    "outros_links": [],
    "primeira_vez": "2026-12-04T17:39:06Z"
@@ -4701,25 +4613,6 @@
    "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
-   "id": "gupy-12943950",
-   "titulo": "Advogado(a) Junior Contencioso Cível e Direito Digital",
-   "empresa": "LBCA - Lee, Brock, Camargo Advogados",
-   "cidade": "",
-   "uf": "",
-   "modalidade": "Remoto",
-   "tipo": "emprego",
-   "subtipo": "Efetivo",
-   "publicada": "2026-11-25",
-   "prazo": "2026-12-30",
-   "link": "https://lbca.gupy.io/job/eyJqb2JJZCI6MTI5NDM5NTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-21T19:39:38Z"
-  },
-  {
    "id": "gupy-12944969",
    "titulo": "Assistente Jurídico - Controladoria Jurídica (Exclusivo para PCD)",
    "empresa": "Pague Menos | Vagas na Matriz Administrativa em Fortaleza - CE",
@@ -4984,25 +4877,6 @@
    ],
    "outros_links": [],
    "primeira_vez": "2026-12-30T17:26:04Z"
-  },
-  {
-   "id": "gupy-12927301",
-   "titulo": "Advogado(a) Pleno/Sênior Contencioso Cível e Direito Digital",
-   "empresa": "LBCA - Lee, Brock, Camargo Advogados",
-   "cidade": "",
-   "uf": "",
-   "modalidade": "Remoto",
-   "tipo": "emprego",
-   "subtipo": "Efetivo",
-   "publicada": "2026-11-23",
-   "prazo": "2026-12-30",
-   "link": "https://lbca.gupy.io/job/eyJqb2JJZCI6MTI5MjczMDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-21T19:39:38Z"
   },
   {
    "id": "gupy-12933777",
@@ -5519,25 +5393,6 @@
    "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
-   "id": "gupy-12891534",
-   "titulo": "Pessoa Advogada Jr.",
-   "empresa": "EUCATEX",
-   "cidade": "Salto",
-   "uf": "SP",
-   "modalidade": "Presencial",
-   "tipo": "emprego",
-   "subtipo": "Efetivo",
-   "publicada": "2026-11-13",
-   "prazo": "2026-12-30",
-   "link": "https://eucatex.gupy.io/job/eyJqb2JJZCI6MTI4OTE1MzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-18T00:09:24Z"
-  },
-  {
    "id": "gupy-12892536",
    "titulo": "Advogado(a) Júnior - Contencioso de Volume",
    "empresa": "Campos Mello Advogados",
@@ -5707,25 +5562,6 @@
    ],
    "outros_links": [],
    "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
-   "id": "gupy-12871009",
-   "titulo": "Advogado(a) Sênior Especialista em Direito Cível",
-   "empresa": "LBCA - Lee, Brock, Camargo Advogados",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "modalidade": "Híbrido",
-   "tipo": "emprego",
-   "subtipo": "Sócio/parceiro",
-   "publicada": "2026-11-11",
-   "prazo": "2026-12-30",
-   "link": "https://lbca.gupy.io/job/eyJqb2JJZCI6MTI4NzEwMDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-21T19:39:38Z"
   },
   {
    "id": "gupy-12853632",
@@ -6721,25 +6557,6 @@
    "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
-   "id": "gupy-12734502",
-   "titulo": "Advogado(a) | Trabalhista",
-   "empresa": "Bichara Advogados",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "modalidade": "Presencial",
-   "tipo": "emprego",
-   "subtipo": "Efetivo",
-   "publicada": "2026-10-16",
-   "prazo": "2026-12-30",
-   "link": "https://bichara-advogados.gupy.io/job/eyJqb2JJZCI6MTI3MzQ1MDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
    "id": "vagascom-2839743",
    "titulo": "Estágio de Direito Contencioso",
    "empresa": "Kasznar Leonardos",
@@ -7525,25 +7342,6 @@
    "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
-   "id": "gupy-12075582",
-   "titulo": "Advogado Pleno | Contencioso Tributário",
-   "empresa": "Confidencial",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "modalidade": "Presencial",
-   "tipo": "emprego",
-   "subtipo": "Associado",
-   "publicada": "2026-08-14",
-   "prazo": "2026-12-30",
-   "link": "https://vagasconfidential.gupy.io/job/eyJqb2JJZCI6MTIwNzU1ODIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
    "id": "gupy-12044760",
    "titulo": "Advogado (a) Novos Negócios Cível",
    "empresa": "Caique Castro, Sociedade de Advocacia",
@@ -7620,23 +7418,23 @@
    "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
-   "id": "gupy-11599695",
-   "titulo": "Advogado(a) Pleno | Contencioso Cível e Arbitragem",
-   "empresa": "Confidencial",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
+   "id": "gupy-11597410",
+   "titulo": "Advogado(a) Júnior  Empresarial (SP ou BH)",
+   "empresa": "Bichara Advogados",
+   "cidade": "São Paulo",
+   "uf": "SP",
    "modalidade": "Presencial",
    "tipo": "emprego",
-   "subtipo": "Sócio/parceiro",
-   "publicada": "2026-07-16",
-   "prazo": "2026-12-30",
-   "link": "https://vagasconfidential.gupy.io/job/eyJqb2JJZCI6MTE1OTk2OTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+   "subtipo": "Efetivo",
+   "publicada": "2026-07-14",
+   "prazo": "2027-03-01",
+   "link": "https://bichara-advogados.gupy.io/job/eyJqb2JJZCI6MTE1OTc0MTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
    "fonte": "Gupy",
    "palavras": [
     "advogado"
    ],
    "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
+   "primeira_vez": "2026-12-31T01:29:04Z"
   },
   {
    "id": "gupy-11605050",
@@ -7745,25 +7543,6 @@
    "publicada": "2026-06-08",
    "prazo": "2027-04-30",
    "link": "https://caiquecastro.gupy.io/job/eyJqb2JJZCI6MTE0NDk4MzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "fonte": "Gupy",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
-   "id": "gupy-11259225",
-   "titulo": "Advogado Pleno – Governança de Dados",
-   "empresa": "BYD Brasil",
-   "cidade": "Camaçari",
-   "uf": "BA",
-   "modalidade": "Presencial",
-   "tipo": "emprego",
-   "subtipo": "Efetivo",
-   "publicada": "2026-05-08",
-   "prazo": "2026-12-30",
-   "link": "https://bydbrasil.gupy.io/job/eyJqb2JJZCI6MTEyNTkyMjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
    "fonte": "Gupy",
    "palavras": [
     "advogado"
