@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2027-01-01T01:46:58Z",
+ "atualizado_em": "2027-01-01T17:54:39Z",
  "fontes": [
   {
    "nome": "Gupy",
@@ -10,7 +10,7 @@
   {
    "nome": "Vagas.com.br",
    "ok": true,
-   "qtd": 27,
+   "qtd": 23,
    "erro": ""
   }
  ],
@@ -3235,25 +3235,6 @@
    "primeira_vez": "2026-12-07T23:32:15Z"
   },
   {
-   "id": "vagascom-2846195",
-   "titulo": "Pessoa Advogado(a) | Vaga Exclusiva Pcd",
-   "empresa": "Rio Mais Saneamento",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "modalidade": "Não informada",
-   "tipo": "emprego",
-   "subtipo": "Pleno",
-   "publicada": "2026-12-07",
-   "prazo": "",
-   "link": "https://www.vagas.com.br/vagas/v2846195/pessoa-advogado-a-vaga-exclusiva-pcd",
-   "fonte": "Vagas.com.br",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-07T23:32:15Z"
-  },
-  {
    "id": "vagascom-2846016",
    "titulo": "Advogado(a)",
    "empresa": "Synchro",
@@ -3265,6 +3246,25 @@
    "publicada": "2026-12-07",
    "prazo": "",
    "link": "https://www.vagas.com.br/vagas/v2846016/advogado-a",
+   "fonte": "Vagas.com.br",
+   "palavras": [
+    "advogado"
+   ],
+   "outros_links": [],
+   "primeira_vez": "2026-12-07T23:32:15Z"
+  },
+  {
+   "id": "vagascom-2846195",
+   "titulo": "Pessoa Advogado(a) | Vaga Exclusiva Pcd",
+   "empresa": "Rio Mais Saneamento",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "modalidade": "Não informada",
+   "tipo": "emprego",
+   "subtipo": "Pleno",
+   "publicada": "2026-12-07",
+   "prazo": "",
+   "link": "https://www.vagas.com.br/vagas/v2846195/pessoa-advogado-a-vaga-exclusiva-pcd",
    "fonte": "Vagas.com.br",
    "palavras": [
     "advogado"
@@ -5825,25 +5825,6 @@
    "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
-   "id": "vagascom-2841703",
-   "titulo": "Advogado Societário e Governança Pleno",
-   "empresa": "Confidencial",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "modalidade": "Não informada",
-   "tipo": "emprego",
-   "subtipo": "Pleno",
-   "publicada": "2026-11-03",
-   "prazo": "",
-   "link": "https://www.vagas.com.br/vagas/v2841703/advogado-societario-e-governanca-pleno",
-   "fonte": "Vagas.com.br",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
    "id": "gupy-12532352",
    "titulo": "Analista Compliance Pl (PLD/FT)",
    "empresa": "CAIXA Vida e Previdência",
@@ -6053,25 +6034,6 @@
    "primeira_vez": "2026-12-15T07:17:14Z"
   },
   {
-   "id": "vagascom-2840962",
-   "titulo": "Advogado de Marcas",
-   "empresa": "Kasznar Leonardos",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "modalidade": "Não informada",
-   "tipo": "emprego",
-   "subtipo": "Pleno",
-   "publicada": "2026-10-26",
-   "prazo": "",
-   "link": "https://www.vagas.com.br/vagas/v2840962/advogado-de-marcas",
-   "fonte": "Vagas.com.br",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-11T03:00:45Z"
-  },
-  {
    "id": "gupy-12782805",
    "titulo": "Banco de Talentos | Advogado | SkillCerto",
    "empresa": "Skill Consultoria Empresarial",
@@ -6170,25 +6132,6 @@
    ],
    "outros_links": [],
    "primeira_vez": "2026-12-19T00:03:59Z"
-  },
-  {
-   "id": "vagascom-2840050",
-   "titulo": "Estagiário Jurídico",
-   "empresa": "Confidencial",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "modalidade": "Não informada",
-   "tipo": "estagio",
-   "subtipo": "Estágio",
-   "publicada": "2026-10-20",
-   "prazo": "",
-   "link": "https://www.vagas.com.br/vagas/v2840050/estagiario-juridico",
-   "fonte": "Vagas.com.br",
-   "palavras": [
-    "estágio/trainee em Direito"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
    "id": "gupy-12740377",
