@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2027-01-02T01:48:37Z",
+ "atualizado_em": "2027-01-02T16:44:43Z",
  "fontes": [
   {
    "nome": "Gupy",
@@ -10,7 +10,7 @@
   {
    "nome": "Vagas.com.br",
    "ok": true,
-   "qtd": 23,
+   "qtd": 18,
    "erro": ""
   }
  ],
@@ -3805,25 +3805,6 @@
    "primeira_vez": "2026-12-04T17:39:06Z"
   },
   {
-   "id": "vagascom-2845399",
-   "titulo": "Analista de Comércio Exterior Jr. (Trade Compliance)",
-   "empresa": "Hyundai Mobis Brasil",
-   "cidade": "Piracicaba",
-   "uf": "SP",
-   "modalidade": "Não informada",
-   "tipo": "emprego",
-   "subtipo": "Júnior/Trainee",
-   "publicada": "2026-12-01",
-   "prazo": "",
-   "link": "https://www.vagas.com.br/vagas/v2845399/analista-de-comercio-exterior-jr-trade-compliance",
-   "fonte": "Vagas.com.br",
-   "palavras": [
-    "compliance"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-31T17:41:36Z"
-  },
-  {
    "id": "gupy-12968759",
    "titulo": "Advogado(a) Pleno",
    "empresa": "Shoulder",
@@ -3898,63 +3879,6 @@
    "prazo": "2027-01-20",
    "link": "https://aproximageracao.gupy.io/job/eyJqb2JJZCI6MTI4OTExMDUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
    "fonte": "Gupy",
-   "palavras": [
-    "estágio/trainee em Direito"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
-   "id": "vagascom-2845290",
-   "titulo": "Advogado Senior (tributario/Civil)",
-   "empresa": "União Química Farmacêutica Nacional S/A",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "modalidade": "Não informada",
-   "tipo": "emprego",
-   "subtipo": "Sênior",
-   "publicada": "2026-12-01",
-   "prazo": "",
-   "link": "https://www.vagas.com.br/vagas/v2845290/advogado-senior-tributario-civil",
-   "fonte": "Vagas.com.br",
-   "palavras": [
-    "advogado"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
-   "id": "vagascom-2845279",
-   "titulo": "Estágio Área Jurídica - Presencial Curitiba",
-   "empresa": "Grupo empresarial - Infraestrutura",
-   "cidade": "Curitiba",
-   "uf": "PR",
-   "modalidade": "Não informada",
-   "tipo": "estagio",
-   "subtipo": "Estágio",
-   "publicada": "2026-12-01",
-   "prazo": "",
-   "link": "https://www.vagas.com.br/vagas/v2845279/estagio-area-juridica-presencial-curitiba",
-   "fonte": "Vagas.com.br",
-   "palavras": [
-    "estágio/trainee em Direito"
-   ],
-   "outros_links": [],
-   "primeira_vez": "2026-12-04T17:39:06Z"
-  },
-  {
-   "id": "vagascom-2845355",
-   "titulo": "Estágio em Direito |  América Latina",
-   "empresa": "Kasznar Leonardos",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "modalidade": "Não informada",
-   "tipo": "estagio",
-   "subtipo": "Estágio",
-   "publicada": "2026-12-01",
-   "prazo": "",
-   "link": "https://www.vagas.com.br/vagas/v2845355/estagio-em-direito-america-latina",
-   "fonte": "Vagas.com.br",
    "palavras": [
     "estágio/trainee em Direito"
    ],
